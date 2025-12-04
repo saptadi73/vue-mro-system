@@ -28,10 +28,26 @@
       <div
         class="mt-8 ml-3 overflow-hidden flex items-center hover:bg-slate-100 active:border-l-2 active:border-blue-800 cursor-pointer"
       >
-        <div class="material-icons text-[#e52bf1]">dashboard</div>
-        <span class="ml-5 text-blue-600" v-if="(isiSideBar = true)"
-          >Dashboard</span
-        >
+        <router-link to="/" class="flex items-center w-full">
+          <div class="material-icons text-[#e52bf1]">dashboard</div>
+          <span class="ml-5 text-blue-600" v-if="(isiSideBar = true)"
+            >Dashboard</span
+          >
+        </router-link>
+      </div>
+
+      <!-- MRO Dashboard -->
+      <div
+        class="ml-3 mt-4 overflow-hidden flex items-center hover:bg-slate-100 active:border-l-2 active:border-blue-800 cursor-pointer"
+      >
+        <router-link to="/mro-dashboard" class="flex items-center w-full">
+          <div class="material-icons text-[#e52bf1]">
+            <span class="material-symbols-outlined">analytics</span>
+          </div>
+          <span class="ml-5 text-blue-600" v-if="(isiSideBar = true)"
+            >MRO Dashboard</span
+          >
+        </router-link>
       </div>
 
       <!-- menu Profile -->
@@ -192,6 +208,50 @@
       </ul>
       
 
+      <!-- menu Aircraft -->
+      <div
+        class="flex items-center cursor-pointer ml-3 mt-4 hover:bg-slate-100"
+      >
+        <div class="material-icons text-[#e52bf1]" :onclick="openSideBar">
+          <span class="material-symbols-outlined">
+            airplanemode_active
+          </span>
+        </div>
+        <div
+          v-if="(isiSideBar = true)"
+          id="menu_aircraft"
+          data-dropdown-toggle="sub_menu_aircraft"
+          class="overflow-hidden ml-3 flex items-center active:border-l-2 active:border-blue-800 cursor-pointer"
+        >
+          <div class="flex justify-between items-center w-40">
+            <span class="ml-2 text-blue-600">Aircraft</span
+            ><span class="material-icons text-blue-600 right-2"
+              >arrow_drop_down</span
+            >
+          </div>
+        </div>
+      </div>
+      <ul
+        id="sub_menu_aircraft"
+        class="hidden z-10 overflow-hidden text-[#0824a1] bg-blue-200 rounded-md"
+        aria-labelledby="menu_aircraft"
+      >
+        <li class="hover:bg-slate-100 hover:font-semibold p-1 ml-2">
+          <router-link to="/aircraft/list">Aircraft List</router-link>
+        </li>
+        <li class="hover:bg-slate-100 hover:font-semibold p-1 ml-2">
+          <router-link to="/aircraft/components">Components</router-link>
+        </li>
+        <li class="hover:bg-slate-100 hover:font-semibold p-1 ml-2">
+          <router-link to="/aircraft/calendar">Maintenance Calendar</router-link>
+        </li>
+        <li class="hover:bg-slate-100 hover:font-semibold p-1 ml-2">
+          <router-link to="/maintenance-request/list">Maintenance Request</router-link>
+        </li>
+        <li class="hover:bg-slate-100 hover:font-semibold p-1 ml-2">
+          <router-link to="/workorder/list">Work Orders</router-link>
+        </li>
+      </ul>
       
     </div>
     <!-- End of Sidebar -->

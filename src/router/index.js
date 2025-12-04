@@ -6,7 +6,16 @@ const router = createRouter({
     {
       path: "/",
       name: "home",
-      component: () => import("../views/MainDashboard.vue"),
+      component: () => import("../views/MainMRODashboard.vue"),
+      meta: {
+            requiresAuth: true,
+            allowedRoles: ["admin","officer"],
+          },
+    },
+    {
+      path: "/mro-dashboard",
+      name: "mro_dashboard",
+      component: () => import("../views/MainMRODashboard.vue"),
       meta: {
             requiresAuth: true,
             allowedRoles: ["admin","officer"],
@@ -254,6 +263,240 @@ const router = createRouter({
       component: () => import("../user/loginUser.vue"),
     },
     {
+      path: "/aircraft",
+      name: "aircraft",
+      redirect: "/aircraft/list",
+      component: () => import("../views/MainAircraftView.vue"),
+      children: [
+        {
+          path: "list",
+          name: "aircraft_list",
+          component: () => import("../aircraft/AircraftTableView.vue"),
+          meta: {
+            requiresAuth: true,
+            allowedRoles: ["admin", "officer"],
+          },
+        },
+        {
+          path: "new",
+          name: "aircraft_new",
+          component: () => import("../aircraft/AircraftFormInput.vue"),
+        },
+        {
+          path: "calendar",
+          name: "aircraft_calendar",
+          component: () => import("../aircraft/MaintenanceCalendarDashboard.vue"),
+          meta: {
+            requiresAuth: true,
+            allowedRoles: ["admin", "officer"],
+          },
+        },
+        {
+          path: "components",
+          name: "aircraft_components",
+          component: () => import("../aircraft/ComponentTableView.vue"),
+          meta: {
+            requiresAuth: true,
+            allowedRoles: ["admin", "officer"],
+          },
+        },
+        {
+          path: "components/new",
+          name: "aircraft_component_new",
+          component: () => import("../aircraft/ComponentFormInput.vue"),
+          meta: {
+            requiresAuth: true,
+            allowedRoles: ["admin"],
+          },
+        },
+        {
+          path: "components/edit/:id",
+          name: "aircraft_component_edit",
+          component: () => import("../aircraft/ComponentFormInput.vue"),
+          meta: {
+            requiresAuth: true,
+            allowedRoles: ["admin"],
+          },
+        },
+        {
+          path: "components/:id/history",
+          name: "aircraft_component_history",
+          component: () => import("../aircraft/ComponentHistoryView.vue"),
+          meta: {
+            requiresAuth: true,
+            allowedRoles: ["admin", "officer"],
+          },
+        },
+        {
+          path: "profile/:id?",
+          name: "aircraft_profile",
+          component: () => import("../aircraft/AircraftProfileView.vue"),
+          meta: {
+            requiresAuth: true,
+            allowedRoles: ["admin", "officer"],
+          },
+        },
+        {
+          path: "new",
+          name: "aircraft_new",
+          component: () => import("../aircraft/AircraftFormInput.vue"),
+          meta: {
+            requiresAuth: true,
+            allowedRoles: ["admin"],
+          },
+        },
+        {
+          path: "edit/:id",
+          name: "aircraft_edit",
+          component: () => import("../aircraft/AircraftFormInput.vue"),
+          meta: {
+            requiresAuth: true,
+            allowedRoles: ["admin"],
+          },
+        },
+        {
+          path: ":id/mpd",
+          name: "aircraft_mpd",
+          component: () => import("../aircraft/MaintenanceProgramView.vue"),
+          meta: {
+            requiresAuth: true,
+            allowedRoles: ["admin", "officer"],
+          },
+        },
+        {
+          path: ":id/pirep",
+          name: "aircraft_pirep",
+          component: () => import("../aircraft/PilotReportView.vue"),
+          meta: {
+            requiresAuth: true,
+            allowedRoles: ["admin", "officer"],
+          },
+        },
+        {
+          path: ":id/pirep/:reportId",
+          name: "aircraft_pirep_form",
+          component: () => import("../aircraft/PilotReportFormInput.vue"),
+          meta: {
+            requiresAuth: true,
+            allowedRoles: ["admin", "officer"],
+          },
+        },
+        {
+          path: ":id/maintenance-report",
+          name: "aircraft_maintenance_report",
+          component: () => import("../aircraft/MaintenanceReportView.vue"),
+          meta: {
+            requiresAuth: true,
+            allowedRoles: ["admin", "officer"],
+          },
+        },
+        {
+          path: ":id/maintenance-report/:reportId",
+          name: "aircraft_maintenance_report_form",
+          component: () => import("../aircraft/MaintenanceReportFormInput.vue"),
+          meta: {
+            requiresAuth: true,
+            allowedRoles: ["admin", "officer"],
+          },
+        },
+        {
+          path: ":id/maintenance-schedule",
+          name: "aircraft_maintenance_schedule",
+          component: () => import("../aircraft/MaintenanceScheduleView.vue"),
+          meta: {
+            requiresAuth: true,
+            allowedRoles: ["admin", "officer"],
+          },
+        },
+      ],
+    },
+    {
+      path: "/maintenance-request",
+      name: "maintenance_request",
+      redirect: "/maintenance-request/list",
+      component: () => import("../views/MainAircraftView.vue"),
+      children: [
+        {
+          path: "list",
+          name: "maintenance_request_list",
+          component: () => import("../maintenance-request/MaintenanceRequestView.vue"),
+          meta: {
+            requiresAuth: true,
+            allowedRoles: ["admin", "officer"],
+          },
+        },
+        {
+          path: "new",
+          name: "maintenance_request_new",
+          component: () => import("../maintenance-request/NewMaintenanceRequestForm.vue"),
+          meta: {
+            requiresAuth: true,
+            allowedRoles: ["admin", "officer"],
+          },
+        },
+        {
+          path: "edit/:requestId",
+          name: "maintenance_request_edit",
+          component: () => import("../maintenance-request/MaintenanceRequestFormInput.vue"),
+          meta: {
+            requiresAuth: true,
+            allowedRoles: ["admin", "officer"],
+          },
+        },
+      ],
+    },
+    {
+      path: "/marep",
+      name: "marep",
+      redirect: "/marep/new",
+      children: [
+        {
+          path: "new",
+          name: "marep_from_workorder",
+          component: () => import("../aircraft/MaintenanceReportFormInput.vue"),
+          meta: {
+            requiresAuth: true,
+            allowedRoles: ["admin", "officer"],
+          },
+        },
+      ],
+    },
+    {
+      path: "/workorder",
+      name: "workorder",
+      redirect: "/workorder/list",
+      component: () => import("../views/MainAircraftView.vue"),
+      children: [
+        {
+          path: "list",
+          name: "workorder_list",
+          component: () => import("../workorder/WorkOrderTableView.vue"),
+          meta: {
+            requiresAuth: true,
+            allowedRoles: ["admin", "officer"],
+          },
+        },
+        {
+          path: "new",
+          name: "workorder_new",
+          component: () => import("../workorder/WorkOrderFormInput.vue"),
+          meta: {
+            requiresAuth: true,
+            allowedRoles: ["admin"],
+          },
+        },
+        {
+          path: "edit/:id",
+          name: "workorder_edit",
+          component: () => import("../workorder/WorkOrderFormInput.vue"),
+          meta: {
+            requiresAuth: true,
+            allowedRoles: ["admin"],
+          },
+        },
+      ],
+    },
+    {
       path: "/anggaran",
       name: "anggaran",
       component: () => import("../views/MainAnggaranPageView.vue"),
@@ -398,7 +641,7 @@ const router = createRouter({
     {
       path: "/dashboard",
       name: "dashboard",
-      component: () => import("../views/MainDashboard.vue"),
+      component: () => import("../views/MainMRODashboard.vue"),
       meta: { requiresAuth: true },
     },
     {

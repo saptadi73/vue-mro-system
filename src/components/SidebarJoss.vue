@@ -20,15 +20,15 @@
       <div
         class="flex items-center bg-gradient-to-r from-purple-200 to-white rounded-r-lg space-x-2"
       >
-        <img src="../assets/logo_rukun.png" class="w-10 h-10" />
+        <img src="../assets/images/logo/logo_mro.png" class="w-10 h-10" />
         <h1 v-if="isiSidebar" class="font-Poppins ml-5 text-xl">
-          <span class="font-semibold text-[#ca13c5]">WARGA</span
-          ><span class="font-semibold text-[#2b94f1]">RTRW</span>
+          <span class="font-semibold text-[#033b3c]">MRO</span
+          ><span class="font-semibold text-[#2b94f1]">SYSTEM</span>
         </h1>
       </div>
       <div class="flex items-center cursor-pointer ml-3 mt-6">
         <router-link to="/dashboard">
-          <span class="material-icons text-[#e52bf1] w-12 h-12">dashboard</span>
+          <span class="material-icons text-[#033b3c] w-12 h-12">dashboard</span>
           <span v-if="isiSidebar" class="text-blue-600 text-base"
             >Dashboard</span
           ></router-link
@@ -40,7 +40,7 @@
             @click="toggleSubmenu(menu)"
             class="flex items-center cursor-pointer ml-3 mt-4"
           >
-            <span class="material-icons text-[#e52bf1]">{{ menu.icon }}</span>
+            <span class="material-icons text-[#033b3c]">{{ menu.icon }}</span>
             <span v-if="isiSidebar" class="ml-2 text-blue-600">{{
               menu.title
             }}</span>
@@ -82,94 +82,55 @@ export default {
       isiSidebar: false,
       menus: [
         {
-          title: "Profile",
-          icon: "settings_accessibility",
+          title: "Aircraft",
+          icon: "flight",
           submenu: [
             {
-              name: "Profile RT/RW",
-              path: "/profile/input",
+              name: "Aircraft List",
+              path: "/aircraft/list",
             },
             {
-              name: "Isi Map Wilayah",
-              path: "/profile/input/polygon",
-            },
-            {
-              name: "Pendaftaran User",
-              path: "/profile/register/user",
+              name: "Aircraft Registration",
+              path: "/aircraft/new",
             },
           ],
           open: false,
         },
         {
-          title: "Warga",
-          path: "/warga",
-          icon: "group",
+          title: "Maintenance",
+          path: "/maintenance-request",
+          icon: "settings",
           submenu: [
             {
-              name: "Isi Blok/No. Baru",
-              path: "/warga/input/blok",
+              name: "List",
+              path: "/maintenance-request/list",
+            },
+             {
+              name: "Maintenance Calendar",
+              path: "/aircraft/calendar",
             },
             {
-              name: "Daftar KK",
-              path: "/warga/daftar/kk",
-            },
-            {
-              name: "Isi Jenis Pekerjaan",
-              path: "/warga/input/pekerjaan",
-            },
-            {
-              name: "Isi Status Warga",
-              path: "/warga/input/status",
-            },
-            {
-              name: "Registrasi Jenis Warga",
-              path: "/warga/input/type",
+              name: "New Request",
+              path: "/maintenance-request/new",
             },
           ],
           open: false,
         },
         {
-          title: "Iuran Warga",
-          path: "/iuran",
-          icon: "wallet",
+          title: "Work Orders",
+          path: "/workorder",
+          icon: "receipt",
           submenu: [
             {
-              path: "/iuran/bayar/iuran",
-              name: "Bayar Iuran Warga",
+              path: "/workorder/list",
+              name: "Work Order List",
             },
             {
-              name: "Tambah Jenis iuran",
-              path: "/iuran/input/jenis",
-            },
-            {
-              name: "Warga iuran",
-              path: "/iuran/warga/sudah",
-            },
-            {
-              name: "Warga Belum Iuran",
-              path: "/iuran/warga/belum",
+              name: "Component",
+              path: "/aircraft/components",
             },
           ],
           open: false,
-        },
-        {
-          title: "Arus Kas Umum",
-          path: "/anggaran",
-          icon: "account_balance",
-          submenu: [
-            {
-              name: "Pencatatan Kas",
-              path: "/anggaran/input/anggaran",
-            },
-            {
-              name: "Isi Jenis Pemasukan",
-              path: "/anggaran/input/jenis/anggaran/masuk",
-            },
-            {
-              name: "Isi Jenis Pengeluaran",
-              path: "/anggaran/input/jenis/anggaran/keluar",
-            },
-          ],
         },
       ],
     };

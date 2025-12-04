@@ -15,11 +15,11 @@
             ><div class="flex justify-between items-center gap-1">
               <div>
                 <img
-                src="../assets/orang_peci.jpg"
+                src="../assets/images/aircraft/icon_pesawat.jpg"
                 class="h-6 w-6 outline-1 ml-1 outline-black rounded-full"
               />
               </div>
-              <div class="ml-2 text-slate-500 font-Roboto text-xs">Manajemen Keuangan Warga Lingkup RT/RW</div>
+              <div class="ml-2 text-slate-500 font-Roboto text-xs">MRO</div>
             </div>
               
             </a>
@@ -97,7 +97,7 @@
             <a
               class="font-medium text-gray-600 hover:text-gray-400 focus:outline-none focus:text-gray-400 dark:text-neutral-400 dark:hover:text-neutral-500 dark:focus:text-neutral-500"
               href="/laporan"
-              >Laporan</a
+              >Report</a
             >
           </div>
         </div>
