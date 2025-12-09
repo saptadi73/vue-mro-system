@@ -204,13 +204,10 @@
           <thead class="bg-gradient-to-r from-emerald-600 to-teal-600 text-white">
             <tr>
               <th class="px-4 py-3 text-left text-sm font-semibold">WO Number</th>
-              <th class="px-4 py-3 text-left text-sm font-semibold">Aircraft</th>
               <th class="px-4 py-3 text-left text-sm font-semibold">Description</th>
               <th class="px-4 py-3 text-left text-sm font-semibold">Type</th>
               <th class="px-4 py-3 text-left text-sm font-semibold">Priority</th>
-              <th class="px-4 py-3 text-left text-sm font-semibold">Assigned To</th>
               <th class="px-4 py-3 text-left text-sm font-semibold">Status</th>
-              <th class="px-4 py-3 text-left text-sm font-semibold">Est. Hours</th>
               <th class="px-4 py-3 text-right text-sm font-semibold">Estimated Cost</th>
               <th class="px-4 py-3 text-center text-sm font-semibold">Actions</th>
             </tr>
@@ -225,7 +222,6 @@
                 <div class="font-medium text-gray-900">{{ wo.request_number }}</div>
                 <div class="text-xs text-gray-500">{{ formatDate(wo.create_date) }}</div>
               </td>
-              <td class="px-4 py-3 text-sm text-gray-700">AC #{{ wo.aircraft_id }}</td>
               <td class="px-4 py-3">
                 <div class="font-medium text-gray-900 max-w-xs truncate">{{ wo.short_description }}</div>
                 <div class="text-xs text-gray-500">ATA {{ wo.ata_chapter }}</div>
@@ -240,13 +236,11 @@
                   {{ wo.priority.toUpperCase() }}
                 </span>
               </td>
-              <td class="px-4 py-3 text-sm text-gray-700">{{ wo.assigned_to }}</td>
               <td class="px-4 py-3">
                 <span :class="getStatusClass(wo.status)" class="px-2 py-1 rounded-full text-xs font-medium">
                   {{ formatStatus(wo.status) }}
                 </span>
               </td>
-              <td class="px-4 py-3 text-sm text-gray-700">{{ wo.estimated_hours }}h</td>
               <td class="px-4 py-3 text-right">
                 <div class="font-semibold text-gray-900">${{ wo.cost_breakdown.total_estimated.toLocaleString('en-US', { minimumFractionDigits: 0, maximumFractionDigits: 0 }) }}</div>
                 <div class="text-xs text-gray-500">Parts: ${{ wo.cost_breakdown.parts_cost.toLocaleString('en-US', { minimumFractionDigits: 0, maximumFractionDigits: 0 }) }}</div>

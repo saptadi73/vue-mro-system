@@ -53,15 +53,11 @@
 
               <!-- Aircraft -->
               <div>
-                <label class="block text-sm font-medium text-gray-700 mb-2">
-                  Aircraft <span class="text-red-500">*</span>
-                </label>
-                <input
-                  v-model.number="formData.aircraft_id"
-                  type="number"
-                  required
-                  placeholder="Aircraft ID"
-                  class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-emerald-500 focus:border-transparent"
+                <AircraftInput
+                  v-model="formData.aircraft_id"
+                  label="Aircraft *"
+                  placeholder="Cari aircraft (tail number, model, operator...)"
+                  @aircraft-selected="handleAircraftSelected"
                 />
               </div>
 
@@ -387,6 +383,7 @@
 import { ref, computed, watch, onMounted } from 'vue';
 import { useRouter, useRoute } from 'vue-router';
 import workOrderData from '../assets/data/workorder_dummy_50.json';
+import AircraftInput from '../components/AircraftInput.vue';
 
 const router = useRouter();
 const route = useRoute();
@@ -499,6 +496,14 @@ onMounted(() => {
 });
 
 // Handlers
+const handleAircraftSelected = (aircraft) => {
+  // Update short_description if aircraft is selected
+  if (aircraft) {
+    const woType = formData.value.wo_type || 'work order';
+    formData.value.short_description = `${woType.replace(/_/g, ' ').toUpperCase()} for aircraft ${aircraft.tail_number} (${aircraft.model_name})`;
+  }
+};
+
 const handleSubmit = () => {
   // Validate required fields
   if (!formData.value.request_number || !formData.value.aircraft_id || 
