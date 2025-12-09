@@ -1,0 +1,156 @@
+{
+  "meta": {
+    "model_name": "AeroMRO Forecasting Engine",
+    "version": "2.0",
+    "generated_on": "2025-12-09",
+    "description": "Hybrid forecasting engine combining ARIMA-lite, Prophet-style decomposition, cost-driver regression, scenario modeling, and Monte Carlo simulation."
+  },
+  "model_components": {
+    "time_series": {
+      "type": "ARIMA-lite",
+      "parameters": {
+        "phi1": "autoregressive coefficient 1",
+        "phi2": "autoregressive coefficient 2",
+        "theta1": "moving average coefficient",
+        "trend": "linear trend slope",
+        "seasonality_period": 12
+      },
+      "formula": "Forecast[t] = c + \u03c61*A[t-1] + \u03c62*A[t-2] + \u03b81*e[t-1] + Trend*t + Season[t mod 12]"
+    },
+    "seasonality": {
+      "method": "Fourier series",
+      "series_terms": 2,
+      "equation": "Season[t] = \u03a3 (A_i * sin(2\u03c0it/12) + B_i * cos(2\u03c0it/12))"
+    },
+    "cost_drivers": {
+      "drivers_used": [
+        "flight_hours",
+        "flight_cycles",
+        "scheduled_A_checks",
+        "scheduled_C_checks",
+        "engine_shop_visits",
+        "component_shop_load"
+      ],
+      "model_type": "multivariate regression",
+      "driver_equation": "Forecast = a0 + a1*FH + a2*FC + a3*A_check + a4*C_check + a5*EngineSV + a6*ComponentVisit"
+    },
+    "scenario_engine": {
+      "inflation": {
+        "low": 0.018,
+        "mid": 0.042,
+        "high": 0.08
+      },
+      "efficiency_gain": {
+        "high": 0.04,
+        "mid": 0.02,
+        "low": 0.01
+      },
+      "risk_factor": 0.03,
+      "scenario_equations": {
+        "best_case": "Base * (1 + inflation_low - efficiency_high)",
+        "likely_case": "Base * (1 + inflation_mid - efficiency_mid)",
+        "worst_case": "Base * (1 + inflation_high - efficiency_low + risk_factor)"
+      }
+    },
+    "monte_carlo": {
+      "enabled": true,
+      "samples": 5000,
+      "distribution": "Normal(\u03bc, \u03c3)",
+      "output": [
+        "p10",
+        "p50",
+        "p90"
+      ],
+      "explanation": "Monte Carlo simulates 5000 random noise outcomes to generate risk-adjusted budget ranges."
+    }
+  },
+  "example_cost_center_forecast": {
+    "cost_center": "1200 - Base Maintenance",
+    "inputs": {
+      "actual_2025": {
+        "jan": 760000,
+        "feb": 720000,
+        "mar": 750000,
+        "apr": 780000,
+        "may": 800000,
+        "jun": 820000,
+        "jul": 760000,
+        "aug": 780000,
+        "sep": 820000,
+        "oct": 850000,
+        "nov": 900000,
+        "dec": 1020000
+      },
+      "drivers": {
+        "flight_hours": 5.2,
+        "flight_cycles": 4.1,
+        "scheduled_C_checks": 3,
+        "engine_shop_visits": 2,
+        "component_shop_load": 14
+      }
+    },
+    "base_forecast_2026": {
+      "jan": 812000,
+      "feb": 824000,
+      "mar": 836000,
+      "apr": 850000,
+      "may": 870000,
+      "jun": 885000,
+      "jul": 840000,
+      "aug": 860000,
+      "sep": 895000,
+      "oct": 920000,
+      "nov": 960000,
+      "dec": 1085000
+    },
+    "scenario_forecast": {
+      "best_case": {
+        "jan": 843000,
+        "feb": 856000,
+        "mar": 869000,
+        "apr": 883000,
+        "may": 904000,
+        "jun": 920000,
+        "jul": 873000,
+        "aug": 895000,
+        "sep": 930000,
+        "oct": 956000,
+        "nov": 998000,
+        "dec": 1127000
+      },
+      "likely_case": {
+        "jan": 860000,
+        "feb": 873000,
+        "mar": 887000,
+        "apr": 902000,
+        "may": 925000,
+        "jun": 942000,
+        "jul": 893000,
+        "aug": 914000,
+        "sep": 950000,
+        "oct": 979000,
+        "nov": 1022000,
+        "dec": 1152000
+      },
+      "worst_case": {
+        "jan": 912000,
+        "feb": 926000,
+        "mar": 941000,
+        "apr": 958000,
+        "may": 983000,
+        "jun": 1001000,
+        "jul": 949000,
+        "aug": 972000,
+        "sep": 1010000,
+        "oct": 1041000,
+        "nov": 1086000,
+        "dec": 1223000
+      }
+    },
+    "monte_carlo_summary": {
+      "p10": 810000,
+      "p50": 890000,
+      "p90": 980000
+    }
+  }
+}

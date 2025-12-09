@@ -525,6 +525,39 @@ const router = createRouter({
       ],
     },
     {
+      path: "/financial",
+      name: "financial",
+      redirect: "/financial/list",
+      component: () => import("../views/MainAircraftView.vue"),
+      children: [
+        {
+          path: "list",
+          name: "financial_reports",
+          component: () => import("../financial/FinancialReportView.vue"),
+          meta: {
+            requiresAuth: true,
+            allowedRoles: ["admin", "officer"],
+          },
+        },
+      ],
+    },
+    {
+      path: "/budget-management",
+      name: "budget_management",
+      component: () => import("../views/MainAircraftView.vue"),
+      meta: {
+        requiresAuth: true,
+        allowedRoles: ["admin", "officer"],
+      },
+      children: [
+        {
+          path: "view",
+          name: "budget_management_view",
+          component: () => import("../views/MainBudgetManagementView.vue"),
+        },
+      ],
+    },
+    {
       path: "/marep",
       name: "marep",
       redirect: "/marep/new",

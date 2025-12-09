@@ -168,6 +168,22 @@ export default {
           ],
           open: false,
         },
+        {
+          title: "Financial Reports",
+          path: "/financial",
+          icon: "assessment",
+          submenu: [
+            {
+              path: "/financial/list",
+              name: "View Reports",
+            },
+             {
+              path: "/budget-management/view",
+              name: "Budget & Forecasting",
+            },
+          ],
+          open: false,
+        },
       ],
     };
   },
