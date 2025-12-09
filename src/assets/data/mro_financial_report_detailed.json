@@ -1,0 +1,721 @@
+{
+  "meta": {
+    "company": "AeroMRO Systems Ltd",
+    "period": "FY 2025",
+    "generated_on": "2025-12-09"
+  },
+  "profit_and_loss": {
+    "revenue": {
+      "heavy_maintenance": {
+        "checks": {
+          "A-check": 3200000,
+          "C-check": 7800000,
+          "IL-check": 1500000
+        },
+        "total": 12500000
+      },
+      "line_maintenance": {
+        "scheduled": 1400000,
+        "unscheduled_AOG": 1000000,
+        "total": 2400000
+      },
+      "component_repair": {
+        "hydraulic_shop": 1200000,
+        "avionics_shop": 900000,
+        "wheel_brake": 1000000,
+        "total": 3100000
+      },
+      "engine_shop_visit": {
+        "HPC_module": 6500000,
+        "HPT_module": 5000000,
+        "LLP_replacement": 7000000,
+        "total": 18500000
+      },
+      "materials_markup": 2200000,
+      "other_services": {
+        "NDT": 250000,
+        "borescope_inspection": 150000,
+        "documentation": 350000,
+        "total": 750000
+      },
+      "total_revenue": 39250000
+    },
+    "cogs": {
+      "direct_materials": {
+        "rotables": 4800000,
+        "expendables": 2000000,
+        "consumables": 2000000,
+        "total": 8800000
+      },
+      "outsourced_repairs": {
+        "vendor_repairs": 2500000,
+        "bench_tests": 900000,
+        "certification": 800000,
+        "total": 4200000
+      },
+      "direct_labour": 6100000,
+      "rotable_pool_cost": 1500000,
+      "total_cogs": 20600000
+    },
+    "gross_profit": 18650000,
+    "operating_expenses": {
+      "labour_internal": {
+        "technician_salaries": 3200000,
+        "engineer_salaries": 2000000,
+        "benefits": 500000,
+        "total": 5700000
+      },
+      "facility_costs": {
+        "hangar_power": 800000,
+        "hangar_rent": 1000000,
+        "facility_repair": 300000,
+        "total": 2100000
+      },
+      "tooling_and_gse": {
+        "tool_purchase": 500000,
+        "tool_calibration": 180000,
+        "gse_maintenance": 300000,
+        "total": 980000
+      },
+      "it_and_software": {
+        "amos_license": 250000,
+        "server_cost": 150000,
+        "cloud_services": 150000,
+        "total": 550000
+      },
+      "regulatory_and_compliance": 310000,
+      "training_costs": 220000,
+      "insurance": 780000,
+      "travel_and_aog_support": 470000,
+      "administration": 690000,
+      "total_opex": 11570000
+    },
+    "operating_income": 7080000,
+    "other_income": {
+      "scrap_material_sales": 45000,
+      "lease_income": 200000,
+      "total": 245000
+    },
+    "finance_cost": {
+      "loan_interest": 250000,
+      "lease_interest": 140000,
+      "total": 390000
+    },
+    "net_income_before_tax": 6935000,
+    "tax_expense": 1387000,
+    "net_income": 5548000
+  },
+  "general_ledger": [
+    {
+      "gl_id": 1,
+      "account": "1000-Cash & Bank",
+      "description": "Opening cash balance",
+      "debit": 18400000,
+      "credit": 0,
+      "date": "2025-01-01"
+    },
+    {
+      "gl_id": 2,
+      "account": "1200-Accounts Receivable",
+      "description": "Opening AR balance",
+      "debit": 22400000,
+      "credit": 0,
+      "date": "2025-01-01"
+    },
+    {
+      "gl_id": 3,
+      "account": "1300-Inventory Rotables",
+      "description": "Opening inventory",
+      "debit": 9800000,
+      "credit": 0,
+      "date": "2025-01-01"
+    },
+    {
+      "gl_id": 4,
+      "account": "1400-Inventory Expendables",
+      "description": "Opening expendables",
+      "debit": 2100000,
+      "credit": 0,
+      "date": "2025-01-01"
+    },
+    {
+      "gl_id": 5,
+      "account": "1500-Prepaid Expenses",
+      "description": "Prepaid expenses",
+      "debit": 550000,
+      "credit": 0,
+      "date": "2025-01-01"
+    },
+    {
+      "gl_id": 6,
+      "account": "1600-Tools & Equipment",
+      "description": "Tools and equipment",
+      "debit": 7300000,
+      "credit": 0,
+      "date": "2025-01-01"
+    },
+    {
+      "gl_id": 7,
+      "account": "1700-GSE Equipment",
+      "description": "Ground support equipment",
+      "debit": 4500000,
+      "credit": 0,
+      "date": "2025-01-01"
+    },
+    {
+      "gl_id": 8,
+      "account": "1800-Facility Assets",
+      "description": "Facility assets",
+      "debit": 12800000,
+      "credit": 0,
+      "date": "2025-01-01"
+    },
+    {
+      "gl_id": 9,
+      "account": "1850-Accumulated Depreciation",
+      "description": "Accumulated depreciation",
+      "debit": 0,
+      "credit": 6400000,
+      "date": "2025-01-01"
+    },
+    {
+      "gl_id": 10,
+      "account": "2100-Accounts Payable",
+      "description": "Opening AP balance",
+      "debit": 0,
+      "credit": 5400000,
+      "date": "2025-01-01"
+    },
+    {
+      "gl_id": 11,
+      "account": "2200-Accrued Expenses",
+      "description": "Accrued expenses",
+      "debit": 0,
+      "credit": 2100000,
+      "date": "2025-01-01"
+    },
+    {
+      "gl_id": 12,
+      "account": "2300-Short Term Loans",
+      "description": "Short term loans",
+      "debit": 0,
+      "credit": 3800000,
+      "date": "2025-01-01"
+    },
+    {
+      "gl_id": 13,
+      "account": "2400-Long Term Loan",
+      "description": "Long term loan",
+      "debit": 0,
+      "credit": 12500000,
+      "date": "2025-01-01"
+    },
+    {
+      "gl_id": 14,
+      "account": "2500-Lease Liabilities",
+      "description": "Lease liabilities",
+      "debit": 0,
+      "credit": 6500000,
+      "date": "2025-01-01"
+    },
+    {
+      "gl_id": 15,
+      "account": "3000-Share Capital",
+      "description": "Share capital",
+      "debit": 0,
+      "credit": 20000000,
+      "date": "2025-01-01"
+    },
+    {
+      "gl_id": 16,
+      "account": "3100-Retained Earnings",
+      "description": "Retained earnings",
+      "debit": 0,
+      "credit": 5548000,
+      "date": "2025-01-01"
+    },
+    {
+      "gl_id": 17,
+      "account": "4000-Maintenance Revenue",
+      "description": "Heavy maintenance revenue",
+      "debit": 0,
+      "credit": 12500000,
+      "date": "2025-01-15"
+    },
+    {
+      "gl_id": 18,
+      "account": "4100-Line Maintenance Revenue",
+      "description": "Line maintenance revenue",
+      "debit": 0,
+      "credit": 2400000,
+      "date": "2025-02-10"
+    },
+    {
+      "gl_id": 19,
+      "account": "4200-Component Repair Revenue",
+      "description": "Component repair revenue",
+      "debit": 0,
+      "credit": 3100000,
+      "date": "2025-03-05"
+    },
+    {
+      "gl_id": 20,
+      "account": "4300-Engine Shop Revenue",
+      "description": "Engine shop revenue",
+      "debit": 0,
+      "credit": 18500000,
+      "date": "2025-04-20"
+    },
+    {
+      "gl_id": 21,
+      "account": "4400-Materials Markup Revenue",
+      "description": "Materials markup",
+      "debit": 0,
+      "credit": 2200000,
+      "date": "2025-05-12"
+    },
+    {
+      "gl_id": 22,
+      "account": "4500-Other Services Revenue",
+      "description": "Other services",
+      "debit": 0,
+      "credit": 750000,
+      "date": "2025-06-08"
+    },
+    {
+      "gl_id": 23,
+      "account": "5000-Direct Materials",
+      "description": "Direct materials expense",
+      "debit": 8800000,
+      "credit": 0,
+      "date": "2025-07-15"
+    },
+    {
+      "gl_id": 24,
+      "account": "5100-Outsourced Repairs",
+      "description": "Outsourced repairs expense",
+      "debit": 4200000,
+      "credit": 0,
+      "date": "2025-08-10"
+    },
+    {
+      "gl_id": 25,
+      "account": "5200-Direct Labour",
+      "description": "Direct labour expense",
+      "debit": 6100000,
+      "credit": 0,
+      "date": "2025-09-05"
+    },
+    {
+      "gl_id": 26,
+      "account": "5300-Rotable Pool Cost",
+      "description": "Rotable pool cost",
+      "debit": 1500000,
+      "credit": 0,
+      "date": "2025-10-01"
+    },
+    {
+      "gl_id": 27,
+      "account": "6000-Labour Internal",
+      "description": "Technician salaries",
+      "debit": 3200000,
+      "credit": 0,
+      "date": "2025-10-15"
+    },
+    {
+      "gl_id": 28,
+      "account": "6000-Labour Internal",
+      "description": "Engineer salaries",
+      "debit": 2000000,
+      "credit": 0,
+      "date": "2025-10-15"
+    },
+    {
+      "gl_id": 29,
+      "account": "6000-Labour Internal",
+      "description": "Benefits",
+      "debit": 500000,
+      "credit": 0,
+      "date": "2025-10-15"
+    },
+    {
+      "gl_id": 30,
+      "account": "6100-Facility Costs",
+      "description": "Hangar and power",
+      "debit": 1800000,
+      "credit": 0,
+      "date": "2025-10-20"
+    },
+    {
+      "gl_id": 31,
+      "account": "6100-Facility Costs",
+      "description": "Facility repair",
+      "debit": 300000,
+      "credit": 0,
+      "date": "2025-10-20"
+    },
+    {
+      "gl_id": 32,
+      "account": "6200-Tooling & GSE",
+      "description": "Tool and equipment",
+      "debit": 980000,
+      "credit": 0,
+      "date": "2025-10-25"
+    },
+    {
+      "gl_id": 33,
+      "account": "6300-IT & Software",
+      "description": "IT and software costs",
+      "debit": 550000,
+      "credit": 0,
+      "date": "2025-11-01"
+    },
+    {
+      "gl_id": 34,
+      "account": "6400-Regulatory Compliance",
+      "description": "Regulatory compliance",
+      "debit": 310000,
+      "credit": 0,
+      "date": "2025-11-05"
+    },
+    {
+      "gl_id": 35,
+      "account": "6500-Training Costs",
+      "description": "Training costs",
+      "debit": 220000,
+      "credit": 0,
+      "date": "2025-11-10"
+    },
+    {
+      "gl_id": 36,
+      "account": "6600-Insurance",
+      "description": "Insurance expense",
+      "debit": 780000,
+      "credit": 0,
+      "date": "2025-11-15"
+    },
+    {
+      "gl_id": 37,
+      "account": "6700-Travel & AOG",
+      "description": "Travel and AOG support",
+      "debit": 470000,
+      "credit": 0,
+      "date": "2025-11-20"
+    },
+    {
+      "gl_id": 38,
+      "account": "6800-Administration",
+      "description": "Administration expense",
+      "debit": 690000,
+      "credit": 0,
+      "date": "2025-11-25"
+    },
+    {
+      "gl_id": 39,
+      "account": "7000-Other Income",
+      "description": "Scrap material sales",
+      "debit": 0,
+      "credit": 45000,
+      "date": "2025-12-01"
+    },
+    {
+      "gl_id": 40,
+      "account": "7100-Lease Income",
+      "description": "Lease income",
+      "debit": 0,
+      "credit": 200000,
+      "date": "2025-12-01"
+    },
+    {
+      "gl_id": 41,
+      "account": "8000-Interest Expense",
+      "description": "Loan interest",
+      "debit": 250000,
+      "credit": 0,
+      "date": "2025-12-05"
+    },
+    {
+      "gl_id": 42,
+      "account": "8100-Lease Interest",
+      "description": "Lease interest",
+      "debit": 140000,
+      "credit": 0,
+      "date": "2025-12-05"
+    },
+    {
+      "gl_id": 43,
+      "account": "9000-Tax Expense",
+      "description": "Income tax expense",
+      "debit": 1387000,
+      "credit": 0,
+      "date": "2025-12-08"
+    },
+    {
+      "gl_id": 44,
+      "account": "9100-Net Income",
+      "description": "Year-to-date net income",
+      "debit": 0,
+      "credit": 5548000,
+      "date": "2025-12-09"
+    }
+  ],
+  "balance_sheet": {
+    "assets": {
+      "current_assets": {
+        "cash_and_bank": 18400000,
+        "accounts_receivable": 22400000,
+        "inventory_rotables": 9800000,
+        "inventory_expendables": 2100000,
+        "prepaid_expenses": 550000,
+        "total_current_assets": 53250000
+      },
+      "fixed_assets": {
+        "tools_equipment": 7300000,
+        "gse_equipment": 4500000,
+        "facility_assets": 12800000,
+        "accumulated_depreciation": -6400000,
+        "net_fixed_assets": 18200000
+      },
+      "total_assets": 71450000
+    },
+    "liabilities": {
+      "current_liabilities": {
+        "accounts_payable": 5400000,
+        "accrued_expenses": 2100000,
+        "short_term_loans": 3800000,
+        "total_current_liabilities": 11300000
+      },
+      "long_term_liabilities": {
+        "long_term_loan": 12500000,
+        "lease_liabilities": 6500000,
+        "total_long_term_liabilities": 19000000
+      },
+      "total_liabilities": 30300000
+    },
+    "equity": {
+      "share_capital": 20000000,
+      "retained_earnings": 5548000,
+      "current_year_profit": 15602000,
+      "total_equity": 41150000
+    }
+  },
+  "aging_receivables": [
+    {
+      "customer": "ANA (All Nippon Airways)",
+      "aircraft_tail": "PK-BD",
+      "aircraft_model": "Boeing 777-300ER",
+      "invoice_no": "INV-2025-AR001",
+      "amount": 185623,
+      "days_outstanding": 12,
+      "bucket": "0-30"
+    },
+    {
+      "customer": "Singapore Airlines",
+      "aircraft_tail": "PK-GIC",
+      "aircraft_model": "Airbus A350-900",
+      "invoice_no": "INV-2025-AR002",
+      "amount": 245789,
+      "days_outstanding": 18,
+      "bucket": "0-30"
+    },
+    {
+      "customer": "Garuda Indonesia",
+      "aircraft_tail": "PK-GPA",
+      "aircraft_model": "Boeing 777-300ER",
+      "invoice_no": "INV-2025-AR003",
+      "amount": 160149,
+      "days_outstanding": 42,
+      "bucket": "31-60"
+    },
+    {
+      "customer": "Lion Air",
+      "aircraft_tail": "PK-LIP",
+      "aircraft_model": "Boeing 737-900",
+      "invoice_no": "INV-2025-AR004",
+      "amount": 109033,
+      "days_outstanding": 78,
+      "bucket": "61-90"
+    },
+    {
+      "customer": "Batik Air",
+      "aircraft_tail": "PK-LCE",
+      "aircraft_model": "Airbus A320-200",
+      "invoice_no": "INV-2025-AR005",
+      "amount": 152569,
+      "days_outstanding": 95,
+      "bucket": "90+"
+    },
+    {
+      "customer": "Sriwijaya Air",
+      "aircraft_tail": "PK-CIH",
+      "aircraft_model": "Boeing 737-500",
+      "invoice_no": "INV-2025-AR006",
+      "amount": 92378,
+      "days_outstanding": 108,
+      "bucket": "90+"
+    },
+    {
+      "customer": "AirAsia",
+      "aircraft_tail": "PK-AZR",
+      "aircraft_model": "Airbus A320-200",
+      "invoice_no": "INV-2025-AR007",
+      "amount": 30762,
+      "days_outstanding": 25,
+      "bucket": "0-30"
+    },
+    {
+      "customer": "Cathay Pacific",
+      "aircraft_tail": "B-LJG",
+      "aircraft_model": "Boeing 777-300",
+      "invoice_no": "INV-2025-AR008",
+      "amount": 161567,
+      "days_outstanding": 67,
+      "bucket": "31-60"
+    },
+    {
+      "customer": "Malaysia Airlines",
+      "aircraft_tail": "9M-MTA",
+      "aircraft_model": "Boeing 787-800",
+      "invoice_no": "INV-2025-AR009",
+      "amount": 39511,
+      "days_outstanding": 89,
+      "bucket": "61-90"
+    },
+    {
+      "customer": "Thai Airways",
+      "aircraft_tail": "HS-TKA",
+      "aircraft_model": "Airbus A330-300",
+      "invoice_no": "INV-2025-AR010",
+      "amount": 141773,
+      "days_outstanding": 120,
+      "bucket": "90+"
+    },
+    {
+      "customer": "Vietnam Airlines",
+      "aircraft_tail": "VN-A392",
+      "aircraft_model": "Airbus A350-900",
+      "invoice_no": "INV-2025-AR011",
+      "amount": 128456,
+      "days_outstanding": 35,
+      "bucket": "31-60"
+    },
+    {
+      "customer": "Philippine Airlines",
+      "aircraft_tail": "PR-PGM",
+      "aircraft_model": "Boeing 777-300",
+      "invoice_no": "INV-2025-AR012",
+      "amount": 175234,
+      "days_outstanding": 72,
+      "bucket": "61-90"
+    },
+    {
+      "customer": "Japan Airlines",
+      "aircraft_tail": "JA8941",
+      "aircraft_model": "Boeing 777-200",
+      "invoice_no": "INV-2025-AR013",
+      "amount": 203456,
+      "days_outstanding": 132,
+      "bucket": "90+"
+    },
+    {
+      "customer": "Korean Air",
+      "aircraft_tail": "HL7641",
+      "aircraft_model": "Boeing 747-8F",
+      "invoice_no": "INV-2025-AR014",
+      "amount": 145678,
+      "days_outstanding": 8,
+      "bucket": "0-30"
+    },
+    {
+      "customer": "China Southern Airlines",
+      "aircraft_tail": "B-6123",
+      "aircraft_model": "Airbus A380-800",
+      "invoice_no": "INV-2025-AR015",
+      "amount": 289564,
+      "days_outstanding": 115,
+      "bucket": "90+"
+    }
+  ],
+  "aging_payables": [
+    {
+      "vendor": "Satair",
+      "vendor_name": "Satair Group",
+      "invoice_no": "POINV-2025-001",
+      "amount": 185623,
+      "days_outstanding": 15,
+      "bucket": "0-30"
+    },
+    {
+      "vendor": "GMF",
+      "vendor_name": "GMF Aeroasia",
+      "invoice_no": "POINV-2025-002",
+      "amount": 245789,
+      "days_outstanding": 22,
+      "bucket": "0-30"
+    },
+    {
+      "vendor": "Satair",
+      "vendor_name": "Satair Group",
+      "invoice_no": "POINV-2025-003",
+      "amount": 160149,
+      "days_outstanding": 67,
+      "bucket": "31-60"
+    },
+    {
+      "vendor": "ST Aerospace",
+      "vendor_name": "ST Aerospace",
+      "invoice_no": "POINV-2025-004",
+      "amount": 109033,
+      "days_outstanding": 124,
+      "bucket": "90+"
+    },
+    {
+      "vendor": "AAR Corp",
+      "vendor_name": "AAR Corp",
+      "invoice_no": "POINV-2025-005",
+      "amount": 152569,
+      "days_outstanding": 144,
+      "bucket": "90+"
+    },
+    {
+      "vendor": "AAR Corp",
+      "vendor_name": "AAR Corp",
+      "invoice_no": "POINV-2025-006",
+      "amount": 92378,
+      "days_outstanding": 126,
+      "bucket": "90+"
+    },
+    {
+      "vendor": "Honeywell Aerospace",
+      "vendor_name": "Honeywell International",
+      "invoice_no": "POINV-2025-007",
+      "amount": 30762,
+      "days_outstanding": 38,
+      "bucket": "31-60"
+    },
+    {
+      "vendor": "GMF",
+      "vendor_name": "GMF Aeroasia",
+      "invoice_no": "POINV-2025-008",
+      "amount": 161567,
+      "days_outstanding": 152,
+      "bucket": "90+"
+    },
+    {
+      "vendor": "Honeywell Aerospace",
+      "vendor_name": "Honeywell International",
+      "invoice_no": "POINV-2025-009",
+      "amount": 39511,
+      "days_outstanding": 109,
+      "bucket": "90+"
+    },
+    {
+      "vendor": "Wencor",
+      "vendor_name": "Wencor Group",
+      "invoice_no": "POINV-2025-010",
+      "amount": 141773,
+      "days_outstanding": 143,
+      "bucket": "90+"
+    }
+  ]
+}

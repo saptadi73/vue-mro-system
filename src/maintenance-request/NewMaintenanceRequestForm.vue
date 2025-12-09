@@ -288,6 +288,61 @@
                 </select>
               </div>
 
+              <!-- MRO Service Selection -->
+              <div class="md:col-span-2">
+                <label class="block text-sm font-medium text-gray-700 mb-2">
+                  Recommended MRO Service
+                </label>
+                <select
+                  v-model="selectedServiceId"
+                  @change="onServiceChange"
+                  class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-transparent"
+                >
+                  <option value="">-- Browse Available Services (Optional) --</option>
+                  <optgroup v-for="category in serviceCategories" :key="category" :label="category">
+                    <option 
+                      v-for="service in getServicesByCategory(category)" 
+                      :key="service.id" 
+                      :value="service.id"
+                    >
+                      {{ service.service_code }} - {{ service.service_name }}
+                    </option>
+                  </optgroup>
+                </select>
+                
+                <!-- Service Info Card -->
+                <div v-if="selectedService" class="mt-3 p-4 bg-gradient-to-r from-blue-50 to-purple-50 rounded-lg border border-blue-200">
+                  <div class="flex justify-between items-start mb-3">
+                    <div>
+                      <p class="text-sm font-semibold text-gray-900">{{ selectedService.service_name }}</p>
+                      <p class="text-xs text-gray-600 mt-1">{{ selectedService.service_code }} - {{ selectedService.category }}</p>
+                    </div>
+                    <div class="text-right">
+                      <p class="text-xs text-gray-600">Estimated Cost</p>
+                      <p class="text-lg font-bold text-blue-600">${{ selectedService.base_price_usd.toLocaleString() }}</p>
+                    </div>
+                  </div>
+                  <div class="grid grid-cols-3 gap-3 text-xs">
+                    <div class="bg-white rounded p-2">
+                      <p class="text-gray-600">Labor Hours</p>
+                      <p class="font-semibold text-gray-900">{{ selectedService.labor_hours }} hrs</p>
+                    </div>
+                    <div class="bg-white rounded p-2">
+                      <p class="text-gray-600">Duration</p>
+                      <p class="font-semibold text-gray-900">{{ selectedService.estimated_duration_days }} days</p>
+                    </div>
+                    <div class="bg-white rounded p-2">
+                      <p class="text-gray-600">Warranty</p>
+                      <p class="font-semibold text-gray-900">{{ selectedService.warranty_months }} mos</p>
+                    </div>
+                  </div>
+                  <div class="mt-2 text-xs">
+                    <span class="inline-block bg-green-100 text-green-800 px-2 py-1 rounded mr-1">{{ selectedService.skill_level }}</span>
+                    <span class="inline-block bg-yellow-100 text-yellow-800 px-2 py-1 rounded">ATA {{ selectedService.ata_chapter }}</span>
+                  </div>
+                </div>
+              </div>
+
               <!-- Due Date -->
               <div>
                 <label class="block text-sm font-medium text-gray-700 mb-2">
@@ -300,8 +355,148 @@
                   class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-transparent"
                 />
               </div>
+            </div>
+          </div>
 
-              <!-- Estimated Manhours -->
+          <!-- Cost Estimation Section -->
+          <div class="mb-6">
+            <h2 class="text-xl font-bold text-gray-900 mb-4 flex items-center gap-2">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-green-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+              </svg>
+              Cost Estimation
+            </h2>
+
+            <!-- Cost Input Fields -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">
+              <!-- Labor Hours -->
+              <div>
+                <label class="block text-sm font-medium text-gray-700 mb-2">
+                  Estimated Labor Hours
+                </label>
+                <input
+                  v-model.number="formData.estimated_manhours"
+                  type="number"
+                  step="0.5"
+                  placeholder="e.g., 24"
+                  class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-transparent"
+                />
+              </div>
+
+              <!-- Labor Rate per Hour -->
+              <div>
+                <label class="block text-sm font-medium text-gray-700 mb-2">
+                  Labor Rate per Hour (USD)
+                </label>
+                <input
+                  v-model.number="costEstimation.laborRate"
+                  type="number"
+                  step="1"
+                  placeholder="e.g., 125"
+                  class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-transparent"
+                />
+              </div>
+
+              <!-- Estimated Parts Cost -->
+              <div>
+                <label class="block text-sm font-medium text-gray-700 mb-2">
+                  Estimated Parts Cost (USD)
+                </label>
+                <input
+                  v-model.number="costEstimation.partsCost"
+                  type="number"
+                  step="100"
+                  placeholder="e.g., 5000"
+                  class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-transparent"
+                />
+              </div>
+
+              <!-- Overhead Percentage -->
+              <div>
+                <label class="block text-sm font-medium text-gray-700 mb-2">
+                  Overhead (%)
+                </label>
+                <input
+                  v-model.number="costEstimation.overheadPercent"
+                  type="number"
+                  step="1"
+                  placeholder="e.g., 15"
+                  class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-transparent"
+                />
+              </div>
+            </div>
+
+            <!-- Cost Breakdown Display -->
+            <div class="bg-gradient-to-br from-green-50 to-emerald-50 rounded-lg p-5 border-2 border-green-200">
+              <h3 class="text-lg font-semibold text-gray-900 mb-4">Cost Breakdown</h3>
+              <div class="space-y-3">
+                <!-- Labor Cost -->
+                <div class="flex justify-between items-center pb-2 border-b border-green-200">
+                  <div class="flex items-center gap-2">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-blue-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z" />
+                    </svg>
+                    <span class="text-sm font-medium text-gray-700">
+                      Labor Cost ({{ formData.estimated_manhours || 0 }} hrs × ${{ costEstimation.laborRate }})
+                    </span>
+                  </div>
+                  <span class="text-lg font-bold text-blue-600">${{ calculatedCosts.laborCost.toLocaleString('en-US', {minimumFractionDigits: 2, maximumFractionDigits: 2}) }}</span>
+                </div>
+
+                <!-- Parts Cost -->
+                <div class="flex justify-between items-center pb-2 border-b border-green-200">
+                  <div class="flex items-center gap-2">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-purple-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z" />
+                    </svg>
+                    <span class="text-sm font-medium text-gray-700">Parts & Materials</span>
+                  </div>
+                  <span class="text-lg font-bold text-purple-600">${{ calculatedCosts.partsCost.toLocaleString('en-US', {minimumFractionDigits: 2, maximumFractionDigits: 2}) }}</span>
+                </div>
+
+                <!-- Overhead -->
+                <div class="flex justify-between items-center pb-2 border-b border-green-200">
+                  <div class="flex items-center gap-2">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-orange-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
+                    </svg>
+                    <span class="text-sm font-medium text-gray-700">Overhead ({{ costEstimation.overheadPercent }}%)</span>
+                  </div>
+                  <span class="text-lg font-bold text-orange-600">${{ calculatedCosts.overheadCost.toLocaleString('en-US', {minimumFractionDigits: 2, maximumFractionDigits: 2}) }}</span>
+                </div>
+
+                <!-- Total Estimate -->
+                <div class="flex justify-between items-center pt-3 bg-white rounded-lg p-3 shadow-sm">
+                  <span class="text-base font-bold text-gray-900 flex items-center gap-2">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-green-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z" />
+                    </svg>
+                    Total Estimated Cost
+                  </span>
+                  <span class="text-2xl font-bold text-green-600">${{ calculatedCosts.totalCost.toLocaleString('en-US', {minimumFractionDigits: 2, maximumFractionDigits: 2}) }}</span>
+                </div>
+              </div>
+
+              <!-- Quick Info -->
+              <div class="mt-4 p-3 bg-blue-50 rounded-lg border border-blue-200">
+                <p class="text-xs text-blue-800">
+                  <strong>Note:</strong> This is an preliminary estimate. Actual costs may vary based on inspection findings, parts availability, and labor efficiency. Service-based estimates include materials as indicated.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Additional Information Section -->
+          <div class="mb-6">
+            <h2 class="text-xl font-bold text-gray-900 mb-4 flex items-center gap-2">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-purple-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+              </svg>
+              Additional Information
+            </h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+              <!-- Priority -->
               <div>
                 <label class="block text-sm font-medium text-gray-700 mb-2">
                   Estimated Manhours
@@ -443,12 +638,28 @@
 import { ref, computed, onMounted } from 'vue';
 import { useRouter } from 'vue-router';
 import { useAircraftStore } from '../stores/aircraft';
+import mroServices from '../assets/data/mro_services_dummy.json';
 
 const router = useRouter();
 const aircraftStore = useAircraftStore();
 
 // State
 const selectedAircraftId = ref('');
+const selectedServiceId = ref('');
+
+// MRO Services computed
+const serviceCategories = computed(() => {
+  return [...new Set(mroServices.map(s => s.category))].sort();
+});
+
+const getServicesByCategory = (category) => {
+  return mroServices.filter(s => s.category === category);
+};
+
+const selectedService = computed(() => {
+  if (!selectedServiceId.value) return null;
+  return mroServices.find(s => s.id === parseInt(selectedServiceId.value));
+});
 
 // Get aircraft list from store
 const aircraftList = computed(() => {
@@ -498,6 +709,59 @@ const onAircraftChange = () => {
     if (selectedAircraft.value.location_aircraft) {
       formData.value.hangar_location = selectedAircraft.value.location_aircraft;
     }
+  }
+};
+
+// Cost estimation data
+const costEstimation = ref({
+  laborRate: 125, // Default labor rate per hour
+  partsCost: 0,
+  overheadPercent: 15
+});
+
+// Calculated costs
+const calculatedCosts = computed(() => {
+  const manhours = formData.value.estimated_manhours || 0;
+  const laborRate = costEstimation.value.laborRate || 0;
+  const partsCost = costEstimation.value.partsCost || 0;
+  const overheadPercent = costEstimation.value.overheadPercent || 0;
+  
+  const laborCost = manhours * laborRate;
+  const subtotal = laborCost + partsCost;
+  const overheadCost = subtotal * (overheadPercent / 100);
+  const totalCost = subtotal + overheadCost;
+  
+  return {
+    laborCost,
+    partsCost,
+    overheadCost,
+    totalCost
+  };
+});
+
+// Handle service selection change
+const onServiceChange = () => {
+  if (selectedService.value) {
+    // Auto-populate fields from selected service
+    formData.value.ata_chapter = selectedService.value.ata_chapter;
+    formData.value.estimated_manhours = selectedService.value.labor_hours;
+    formData.value.maintenance_type = selectedService.value.service_type;
+    formData.value.skill_required = selectedService.value.skill_level;
+    
+    // Auto-populate cost estimation from service
+    costEstimation.value.laborRate = selectedService.value.labor_rate_per_hour;
+    if (!selectedService.value.materials_included) {
+      // Estimate parts cost as 30% of base price for services without materials
+      costEstimation.value.partsCost = Math.round(selectedService.value.base_price_usd * 0.3);
+    } else {
+      costEstimation.value.partsCost = 0; // Materials included in service
+    }
+    
+    // Calculate due date based on service duration
+    const now = new Date();
+    const dueDate = new Date(now.getTime() + selectedService.value.estimated_duration_days * 24 * 60 * 60 * 1000);
+    const offset = dueDate.getTimezoneOffset() * 60000;
+    formData.value.due_date = new Date(dueDate - offset).toISOString().slice(0, 16);
   }
 };
 

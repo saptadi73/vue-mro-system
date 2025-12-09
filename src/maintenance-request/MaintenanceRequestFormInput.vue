@@ -6,7 +6,7 @@
         <div class="flex justify-between items-center">
           <div>
             <h1 class="text-3xl font-bold bg-gradient-to-r from-red-600 to-pink-600 bg-clip-text text-transparent">
-              {{ isEdit ? 'Edit' : 'New' }} Maintenance Request
+              {{ isView ? 'View' : isEdit ? 'Edit' : 'New' }} Maintenance Request
             </h1>
             <p class="text-gray-600 mt-1">{{ aircraftInfo }}</p>
           </div>
@@ -45,7 +45,8 @@
                   v-model="formData.request_date"
                   type="datetime-local"
                   required
-                  class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-transparent"
+                  :disabled="isView"
+                  class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-transparent disabled:bg-gray-100"
                 />
               </div>
 
@@ -58,12 +59,13 @@
                   v-model="formData.reported_by"
                   type="text"
                   required
+                  :disabled="isView"
                   placeholder="e.g., FO John Doe"
-                  class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-transparent"
+                  class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-transparent disabled:bg-gray-100"
                 />
               </div>
 
-              <!-- Aircraft ID (Read-only if from modal) -->
+              <!-- Aircraft ID (Read-only) -->
               <div>
                 <label class="block text-sm font-medium text-gray-700 mb-2">
                   Aircraft <span class="text-red-500">*</span>
@@ -71,7 +73,7 @@
                 <input
                   v-model="aircraftDisplay"
                   type="text"
-                  :disabled="!!aircraftFromModal"
+                  disabled
                   class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-transparent disabled:bg-gray-100"
                 />
               </div>
@@ -84,7 +86,8 @@
                 <select
                   v-model="formData.priority"
                   required
-                  class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-transparent"
+                  :disabled="isView"
+                  class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-transparent disabled:bg-gray-100"
                 >
                   <option value="">Select Priority</option>
                   <option value="AOG">AOG (Aircraft on Ground)</option>
@@ -116,8 +119,9 @@
                   v-model="formData.defect_description"
                   required
                   rows="3"
+                  :disabled="isView"
                   placeholder="Describe the defect in detail..."
-                  class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-transparent"
+                  class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-transparent disabled:bg-gray-100"
                 ></textarea>
               </div>
 
@@ -130,7 +134,8 @@
                   <select
                     v-model="formData.severity"
                     required
-                    class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-transparent"
+                    :disabled="isView"
+                    class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-transparent disabled:bg-gray-100"
                   >
                     <option value="">Select Severity</option>
                     <option value="critical">Critical</option>
@@ -146,7 +151,8 @@
                   </label>
                   <select
                     v-model="formData.defect_category"
-                    class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-transparent"
+                    :disabled="isView"
+                    class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-transparent disabled:bg-gray-100"
                   >
                     <option value="">Select Category</option>
                     <option value="malfunction">Malfunction</option>
@@ -163,7 +169,8 @@
                   </label>
                   <select
                     v-model="formData.flight_phase"
-                    class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-transparent"
+                    :disabled="isView"
+                    class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-transparent disabled:bg-gray-100"
                   >
                     <option value="">Select Phase</option>
                     <option value="pre-flight">Pre-flight</option>
@@ -187,8 +194,9 @@
                   <input
                     v-model="formData.ata_chapter"
                     type="text"
+                    :disabled="isView"
                     placeholder="e.g., 71"
-                    class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-transparent"
+                    class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-transparent disabled:bg-gray-100"
                   />
                 </div>
                 <div>
@@ -198,8 +206,9 @@
                   <input
                     v-model="formData.location"
                     type="text"
+                    :disabled="isView"
                     placeholder="e.g., Hangar 3 CGK"
-                    class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-transparent"
+                    class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-transparent disabled:bg-gray-100"
                   />
                 </div>
               </div>
@@ -223,7 +232,8 @@
                 </label>
                 <select
                   v-model="formData.maintenance_type"
-                  class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-transparent"
+                  :disabled="isView"
+                  class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-transparent disabled:bg-gray-100"
                 >
                   <option value="">Select Type</option>
                   <option value="replacement">Replacement</option>
@@ -242,7 +252,8 @@
                   v-model="formData.due_date"
                   type="datetime-local"
                   required
-                  class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-transparent"
+                  :disabled="isView"
+                  class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-transparent disabled:bg-gray-100"
                 />
               </div>
 
@@ -255,8 +266,9 @@
                   v-model.number="formData.estimated_manhours"
                   type="number"
                   step="0.5"
+                  :disabled="isView"
                   placeholder="e.g., 8.5"
-                  class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-transparent"
+                  class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-transparent disabled:bg-gray-100"
                 />
               </div>
 
@@ -267,7 +279,8 @@
                 </label>
                 <select
                   v-model="formData.skill_required"
-                  class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-transparent"
+                  :disabled="isView"
+                  class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-transparent disabled:bg-gray-100"
                 >
                   <option value="">Select Skill</option>
                   <option value="powerplant">Powerplant</option>
@@ -286,8 +299,9 @@
                 <input
                   v-model="formData.team"
                   type="text"
+                  :disabled="isView"
                   placeholder="e.g., Team Alpha"
-                  class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-transparent"
+                  class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-transparent disabled:bg-gray-100"
                 />
               </div>
 
@@ -299,8 +313,9 @@
                 <input
                   v-model="formData.hangar_location"
                   type="text"
+                  :disabled="isView"
                   placeholder="e.g., Line Station DPS"
-                  class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-transparent"
+                  class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-transparent disabled:bg-gray-100"
                 />
               </div>
             </div>
@@ -313,9 +328,10 @@
               @click="handleBack"
               class="px-6 py-3 border border-gray-300 text-gray-700 rounded-xl hover:bg-gray-50 transition-colors"
             >
-              Cancel
+              {{ isView ? 'Close' : 'Cancel' }}
             </button>
             <button
+              v-if="!isView"
               type="submit"
               class="px-6 py-3 bg-gradient-to-r from-red-600 to-pink-600 text-white rounded-xl hover:shadow-xl transform hover:scale-105 transition-all duration-200"
             >
@@ -332,29 +348,41 @@
 import { ref, computed, onMounted } from 'vue';
 import { useRoute, useRouter } from 'vue-router';
 import { useAircraftStore } from '../stores/aircraft';
+import maintenanceRequestData from '../assets/data/maintenance_request_dummy_50.json';
 
 const route = useRoute();
 const router = useRouter();
 const aircraftStore = useAircraftStore();
 
-// Get aircraft ID from route query (from MAREP/PIREP modal)
-const aircraftFromModal = computed(() => route.query.aircraft_id ? parseInt(route.query.aircraft_id) : null);
-const isEdit = computed(() => route.params.requestId !== 'new');
+// Check if edit or view mode from route
+const requestId = computed(() => route.params.id ? parseInt(route.params.id) : null);
+const isEdit = computed(() => requestId.value !== null);
+const isView = computed(() => route.query.mode === 'view');
 
-const aircraft = computed(() => 
-  aircraftFromModal.value ? aircraftStore.getAircraftById(aircraftFromModal.value) : null
-);
+// Get aircraft ID from route query (from MAREP/PIREP modal) or from formData
+const aircraftFromModal = ref(route.query.aircraft_id ? parseInt(route.query.aircraft_id) : null);
+
+const aircraft = computed(() => {
+  const aircraftId = aircraftFromModal.value || formData.value.aircraft_id;
+  if (!aircraftId) return null;
+  return aircraftStore.getAircraftById(aircraftId);
+});
 
 const aircraftDisplay = computed(() => 
   aircraft.value ? `${aircraft.value.tail_number} - ${aircraft.value.model_name}` : ''
 );
 
-const aircraftInfo = computed(() => 
-  aircraft.value ? `${aircraft.value.tail_number} - ${aircraft.value.model_name}` : 'No Aircraft Selected'
-);
+const aircraftInfo = computed(() => {
+  if (isEdit.value && requestId.value) {
+    return `Request #${formData.value.request_number || requestId.value}`;
+  }
+  return aircraft.value ? `${aircraft.value.tail_number} - ${aircraft.value.model_name}` : 'No Aircraft Selected';
+});
 
 // Form data
 const formData = ref({
+  id: null,
+  request_number: '',
   request_date: '',
   reported_by: '',
   aircraft_id: aircraftFromModal.value || null,
@@ -362,13 +390,16 @@ const formData = ref({
   defect_description: '',
   severity: '',
   defect_category: '',
+  defect_type: '',
   flight_phase: '',
   ata_chapter: '',
   location: '',
   maintenance_type: '',
+  workorder_type: '',
   due_date: '',
   estimated_manhours: null,
   skill_required: '',
+  assigned_to: null,
   team: '',
   hangar_location: '',
   status: 'open',
@@ -377,25 +408,40 @@ const formData = ref({
   manual_chapter: '',
   manual_page: '',
   manual_index: '',
-  reference_type: ''
+  reference_type: '',
+  evidence_photo: '',
+  evidence_video: '',
+  required_parts: [],
+  required_tools: [],
+  has_component_removal: false
 });
 
 const handleSubmit = async () => {
   try {
-    if (!aircraftFromModal.value) {
-      alert('Aircraft information is required. Please access this form from MAREP or PIREP page.');
+    // Validation
+    if (!formData.value.aircraft_id) {
+      alert('Aircraft information is required.');
+      return;
+    }
+
+    if (!formData.value.request_date || !formData.value.reported_by || !formData.value.priority) {
+      alert('Please fill in all required fields.');
       return;
     }
 
     const submitData = {
-      ...formData.value,
-      aircraft_id: aircraftFromModal.value
+      ...formData.value
     };
 
     console.log('Submitting maintenance request:', submitData);
-    alert(`Maintenance Request ${isEdit.value ? 'updated' : 'submitted'} successfully!`);
     
-    // Navigate back to the referring page
+    if (isEdit.value) {
+      alert(`Maintenance Request #${formData.value.request_number} updated successfully!`);
+    } else {
+      alert('Maintenance Request submitted successfully!');
+    }
+    
+    // Navigate back
     const from = route.query.from || '/maintenance-request/list';
     router.push(from);
   } catch (error) {
@@ -414,19 +460,94 @@ const handleBack = () => {
   }
 };
 
+// Helper function to format datetime for input
+const formatDateTimeForInput = (dateString) => {
+  if (!dateString) return '';
+  const date = new Date(dateString);
+  const year = date.getFullYear();
+  const month = String(date.getMonth() + 1).padStart(2, '0');
+  const day = String(date.getDate()).padStart(2, '0');
+  const hours = String(date.getHours()).padStart(2, '0');
+  const minutes = String(date.getMinutes()).padStart(2, '0');
+  return `${year}-${month}-${day}T${hours}:${minutes}`;
+};
+
+// Load existing data if edit mode
+const loadRequestData = () => {
+  console.log('🔍 Loading request data...');
+  console.log('Request ID:', requestId.value);
+  console.log('Total data:', maintenanceRequestData.length);
+  
+  if (requestId.value) {
+    const request = maintenanceRequestData.find(r => r.id === requestId.value);
+    console.log('Found request:', request);
+    
+    if (request) {
+      formData.value = {
+        id: request.id,
+        request_number: request.request_number,
+        request_date: formatDateTimeForInput(request.request_date),
+        reported_by: request.reported_by,
+        aircraft_id: request.aircraft_id,
+        priority: request.priority,
+        defect_description: request.defect_description,
+        severity: request.severity,
+        defect_category: request.defect_category,
+        defect_type: request.defect_type,
+        flight_phase: request.flight_phase,
+        ata_chapter: request.ata_chapter,
+        location: request.location,
+        maintenance_type: request.maintenance_type,
+        workorder_type: request.workorder_type,
+        due_date: formatDateTimeForInput(request.due_date),
+        estimated_manhours: request.estimated_manhours,
+        skill_required: request.skill_required,
+        assigned_to: request.assigned_to,
+        team: request.team,
+        hangar_location: request.hangar_location,
+        status: request.status,
+        recurrence: request.recurrence,
+        document_reference: request.document_reference,
+        manual_chapter: request.manual_chapter,
+        manual_page: request.manual_page,
+        manual_index: request.manual_index,
+        reference_type: request.reference_type,
+        evidence_photo: request.evidence_photo,
+        evidence_video: request.evidence_video,
+        required_parts: request.required_parts || [],
+        required_tools: request.required_tools || [],
+        has_component_removal: request.has_component_removal
+      };
+      
+      // Set aircraftFromModal if not set
+      if (!aircraftFromModal.value) {
+        aircraftFromModal.value = request.aircraft_id;
+      }
+    } else {
+      alert('Maintenance Request not found');
+      router.push('/maintenance-request/list');
+    }
+  }
+};
+
 onMounted(() => {
-  // Set default values
-  const now = new Date();
-  const offset = now.getTimezoneOffset() * 60000;
-  const localISOTime = new Date(now - offset).toISOString().slice(0, 16);
-  formData.value.request_date = localISOTime;
+  // Load data if edit mode
+  if (isEdit.value) {
+    loadRequestData();
+  } else {
+    // Set default values for new request
+    const now = new Date();
+    const offset = now.getTimezoneOffset() * 60000;
+    const localISOTime = new Date(now - offset).toISOString().slice(0, 16);
+    formData.value.request_date = localISOTime;
 
-  // Set due date to 3 days from now
-  const dueDate = new Date(now - offset + 3 * 24 * 60 * 60 * 1000);
-  formData.value.due_date = new Date(dueDate - offset).toISOString().slice(0, 16);
+    // Set due date to 3 days from now
+    const dueDate = new Date(now - offset + 3 * 24 * 60 * 60 * 1000);
+    formData.value.due_date = new Date(dueDate - offset).toISOString().slice(0, 16);
 
-  if (!aircraftFromModal.value) {
-    alert('This form can only be accessed from MAREP or PIREP pages with an aircraft selected.');
+    if (!aircraftFromModal.value) {
+      console.warn('No aircraft selected. This form works best when accessed from MAREP or PIREP pages.');
+    }
   }
 });
 </script>

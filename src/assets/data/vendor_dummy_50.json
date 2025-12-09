@@ -1,0 +1,1505 @@
+[
+  {
+    "id": 1,
+    "vendor_name": "AeroTech Solutions International",
+    "vendor_type": "mro_shop",
+    "address": "Building 42, Doha Aviation District, Hamad International Airport Zone",
+    "country": "Qatar",
+    "approved_for": [
+      "B737",
+      "A320",
+      "B787",
+      "ATR72"
+    ],
+    "repair_capability_list": [
+      "Avionics",
+      "Hydraulics",
+      "Engine"
+    ],
+    "component_supported": [
+      "pma_parts",
+      "sensor",
+      "landing_gear"
+    ],
+    "is_oem_authorized": false,
+    "lead_time_days": 23,
+    "rating_score": 71,
+    "contact_person": "James Smith",
+    "email": "support@aerotechsolutionsinternational.aerospace.com",
+    "phone": "+1-202-869-4976",
+    "website": "https://www.aerotechsolutionsinternational.com",
+    "approved_flag": false
+  },
+  {
+    "id": 2,
+    "vendor_name": "Global Aviation Services Group",
+    "vendor_type": "mro_shop",
+    "address": "Tower 3, Lusail Marina, West Bay",
+    "country": "Qatar",
+    "approved_for": [
+      "B777",
+      "A330"
+    ],
+    "repair_capability_list": [
+      "Landing Gear",
+      "APU",
+      "Component Repair"
+    ],
+    "component_supported": [
+      "wire",
+      "filter",
+      "landing_gear",
+      "sensor",
+      "hydraulics"
+    ],
+    "is_oem_authorized": true,
+    "lead_time_days": 28,
+    "rating_score": 98,
+    "contact_person": "Michael Brown",
+    "email": "info@globalaviationservicesgroup.mro-services.com",
+    "phone": "+1-202-299-6689",
+    "website": "https://www.globalaviationservicesgroup.com",
+    "approved_flag": true
+  },
+  {
+    "id": 3,
+    "vendor_name": "Precision Aircraft Maintenance",
+    "vendor_type": "pooling_provider",
+    "address": "Unit 45, Sharjah International Airport Free Zone",
+    "country": "UAE",
+    "approved_for": [
+      "B777",
+      "A350",
+      "A320",
+      "ATR72"
+    ],
+    "repair_capability_list": [
+      "Landing Gear",
+      "Structures",
+      "Engine"
+    ],
+    "component_supported": [
+      "wire",
+      "landing_gear"
+    ],
+    "is_oem_authorized": false,
+    "lead_time_days": 8,
+    "rating_score": 71,
+    "contact_person": "Robert Miller",
+    "email": "sales@precisionaircraftmaintenance.aviation.com",
+    "phone": "+1-202-997-4027",
+    "website": "https://www.precisionaircraftmaintenance.com",
+    "approved_flag": true
+  },
+  {
+    "id": 4,
+    "vendor_name": "Skyward MRO Systems",
+    "vendor_type": "oem",
+    "address": "MTU Aero Engines Platz, Munich",
+    "country": "Germany",
+    "approved_for": [
+      "B777",
+      "A320",
+      "B787",
+      "A330"
+    ],
+    "repair_capability_list": [
+      "Landing Gear",
+      "Structures",
+      "Hydraulics",
+      "Engine"
+    ],
+    "component_supported": [
+      "pump",
+      "engine"
+    ],
+    "is_oem_authorized": true,
+    "lead_time_days": 38,
+    "rating_score": 77,
+    "contact_person": "John Martinez",
+    "email": "contact@skywardmrosystems.aircraftservices.com",
+    "phone": "+1-202-700-5101",
+    "website": "https://www.skywardmrosystems.com",
+    "approved_flag": true
+  },
+  {
+    "id": 5,
+    "vendor_name": "Phoenix Aviation Technologies",
+    "vendor_type": "pooling_provider",
+    "address": "Bombardier Aerospace, 400 Côte-Vertu Rd W, Montreal, QC",
+    "country": "Canada",
+    "approved_for": [
+      "A330",
+      "E190",
+      "B777",
+      "A320"
+    ],
+    "repair_capability_list": [
+      "Component Repair",
+      "Avionics",
+      "NDT",
+      "Landing Gear"
+    ],
+    "component_supported": [
+      "pma_parts",
+      "pump",
+      "filter",
+      "wire"
+    ],
+    "is_oem_authorized": true,
+    "lead_time_days": 29,
+    "rating_score": 93,
+    "contact_person": "David Gonzalez",
+    "email": "info@phoenixaviationtechnologies.aviation.com",
+    "phone": "+1-202-757-4445",
+    "website": "https://www.phoenixaviationtechnologies.com",
+    "approved_flag": true
+  },
+  {
+    "id": 6,
+    "vendor_name": "Summit Aerospace Components",
+    "vendor_type": "mro_shop",
+    "address": "105 Aviation Boulevard, Korea International Airport",
+    "country": "Korea",
+    "approved_for": [
+      "A330",
+      "ATR72"
+    ],
+    "repair_capability_list": [
+      "Hydraulics"
+    ],
+    "component_supported": [
+      "engine",
+      "apu"
+    ],
+    "is_oem_authorized": true,
+    "lead_time_days": 44,
+    "rating_score": 97,
+    "contact_person": "William Thomas",
+    "email": "contact@summitaerospacecomponents.flightservices.com",
+    "phone": "+1-202-644-7950",
+    "website": "https://www.summitaerospacecomponents.com",
+    "approved_flag": true
+  },
+  {
+    "id": 7,
+    "vendor_name": "Horizon Aircraft Services",
+    "vendor_type": "pma_supplier",
+    "address": "Tower 3, Lusail Marina, West Bay",
+    "country": "Qatar",
+    "approved_for": [
+      "B777",
+      "B737",
+      "A320",
+      "A350"
+    ],
+    "repair_capability_list": [
+      "Landing Gear",
+      "NDT",
+      "Avionics"
+    ],
+    "component_supported": [
+      "rotables",
+      "pma_parts",
+      "landing_gear"
+    ],
+    "is_oem_authorized": false,
+    "lead_time_days": 34,
+    "rating_score": 72,
+    "contact_person": "Richard Jackson",
+    "email": "info@horizonaircraftservices.aerospace.com",
+    "phone": "+1-202-810-6453",
+    "website": "https://www.horizonaircraftservices.com",
+    "approved_flag": true
+  },
+  {
+    "id": 8,
+    "vendor_name": "Delta Technical Services",
+    "vendor_type": "distributor",
+    "address": "107 Aviation Boulevard, UK International Airport",
+    "country": "UK",
+    "approved_for": [
+      "B787",
+      "A320",
+      "B737"
+    ],
+    "repair_capability_list": [
+      "Engine"
+    ],
+    "component_supported": [
+      "filter",
+      "wire"
+    ],
+    "is_oem_authorized": false,
+    "lead_time_days": 30,
+    "rating_score": 77,
+    "contact_person": "Joseph Thompson",
+    "email": "support@deltatechnicalservices.aircraftservices.com",
+    "phone": "+1-202-608-8663",
+    "website": "https://www.deltatechnicalservices.com",
+    "approved_flag": true
+  },
+  {
+    "id": 9,
+    "vendor_name": "Atlas Aviation Solutions",
+    "vendor_type": "pma_supplier",
+    "address": "Perth Airport, Terminal 1, Perth WA 6105",
+    "country": "Australia",
+    "approved_for": [
+      "A350",
+      "B737",
+      "ATR72",
+      "A320"
+    ],
+    "repair_capability_list": [
+      "APU",
+      "Component Repair",
+      "Landing Gear"
+    ],
+    "component_supported": [
+      "pma_parts",
+      "wire",
+      "rotables",
+      "hydraulics",
+      "apu"
+    ],
+    "is_oem_authorized": true,
+    "lead_time_days": 8,
+    "rating_score": 98,
+    "contact_person": "Thomas Clark",
+    "email": "info@atlasaviationsolutions.aircraftservices.com",
+    "phone": "+1-202-680-2811",
+    "website": "https://www.atlasaviationsolutions.com",
+    "approved_flag": false
+  },
+  {
+    "id": 10,
+    "vendor_name": "Quantum Aerospace Industries",
+    "vendor_type": "oem",
+    "address": "Adelaide Airport, West Beach SA 5024",
+    "country": "Australia",
+    "approved_for": [
+      "E190",
+      "B737",
+      "A330",
+      "A350"
+    ],
+    "repair_capability_list": [
+      "APU",
+      "Structures"
+    ],
+    "component_supported": [
+      "engine",
+      "avionics",
+      "landing_gear"
+    ],
+    "is_oem_authorized": true,
+    "lead_time_days": 19,
+    "rating_score": 92,
+    "contact_person": "Christopher Walker",
+    "email": "services@quantumaerospaceindustries.aero-tech.com",
+    "phone": "+1-202-517-8377",
+    "website": "https://www.quantumaerospaceindustries.com",
+    "approved_flag": true
+  },
+  {
+    "id": 11,
+    "vendor_name": "Meridian MRO Partners",
+    "vendor_type": "repair_station",
+    "address": "540 Airport Boulevard, Changi Airport Terminal 1, Singapore 819663",
+    "country": "Singapore",
+    "approved_for": [
+      "A350",
+      "ATR72"
+    ],
+    "repair_capability_list": [
+      "NDT",
+      "Engine"
+    ],
+    "component_supported": [
+      "hydraulics",
+      "avionics",
+      "apu"
+    ],
+    "is_oem_authorized": false,
+    "lead_time_days": 27,
+    "rating_score": 96,
+    "contact_person": "Daniel King",
+    "email": "contact@meridianmropartners.aerospace.com",
+    "phone": "+1-202-442-6770",
+    "website": "https://www.meridianmropartners.com",
+    "approved_flag": true
+  },
+  {
+    "id": 12,
+    "vendor_name": "Vanguard Aviation Systems",
+    "vendor_type": "distributor",
+    "address": "111 Aviation Boulevard, USA International Airport",
+    "country": "USA",
+    "approved_for": [
+      "ATR72",
+      "A330",
+      "B737"
+    ],
+    "repair_capability_list": [
+      "Hydraulics",
+      "Component Repair"
+    ],
+    "component_supported": [
+      "rotables",
+      "avionics",
+      "wire",
+      "apu"
+    ],
+    "is_oem_authorized": true,
+    "lead_time_days": 22,
+    "rating_score": 75,
+    "contact_person": "Matthew Williams",
+    "email": "support@vanguardaviationsystems.flightservices.com",
+    "phone": "+1-202-759-7891",
+    "website": "https://www.vanguardaviationsystems.com",
+    "approved_flag": true
+  },
+  {
+    "id": 13,
+    "vendor_name": "Pinnacle Aircraft Support",
+    "vendor_type": "oem",
+    "address": "112 Aviation Boulevard, Denmark International Airport",
+    "country": "Denmark",
+    "approved_for": [
+      "A350",
+      "B777"
+    ],
+    "repair_capability_list": [
+      "Avionics",
+      "Component Repair",
+      "Landing Gear",
+      "Structures"
+    ],
+    "component_supported": [
+      "apu",
+      "pma_parts",
+      "pump",
+      "landing_gear"
+    ],
+    "is_oem_authorized": true,
+    "lead_time_days": 10,
+    "rating_score": 78,
+    "contact_person": "Anthony Garcia",
+    "email": "contact@pinnacleaircraftsupport.mro-services.com",
+    "phone": "+1-202-849-2429",
+    "website": "https://www.pinnacleaircraftsupport.com",
+    "approved_flag": false
+  },
+  {
+    "id": 14,
+    "vendor_name": "Nexus Aerospace Technologies",
+    "vendor_type": "broker",
+    "address": "Chubu Centrair International Airport, Tokoname, Aichi",
+    "country": "Japan",
+    "approved_for": [
+      "A330",
+      "ATR72"
+    ],
+    "repair_capability_list": [
+      "Avionics"
+    ],
+    "component_supported": [
+      "wire",
+      "landing_gear"
+    ],
+    "is_oem_authorized": false,
+    "lead_time_days": 41,
+    "rating_score": 95,
+    "contact_person": "Mark Rodriguez",
+    "email": "support@nexusaerospacetechnologies.flightservices.com",
+    "phone": "+1-202-742-6588",
+    "website": "https://www.nexusaerospacetechnologies.com",
+    "approved_flag": false
+  },
+  {
+    "id": 15,
+    "vendor_name": "Sterling Aviation Services",
+    "vendor_type": "mro_shop",
+    "address": "Hangar 12, Doha International Airport Cargo Village",
+    "country": "Qatar",
+    "approved_for": [
+      "B737",
+      "ATR72"
+    ],
+    "repair_capability_list": [
+      "NDT",
+      "APU"
+    ],
+    "component_supported": [
+      "filter",
+      "rotables",
+      "pump"
+    ],
+    "is_oem_authorized": true,
+    "lead_time_days": 26,
+    "rating_score": 93,
+    "contact_person": "Donald Lopez",
+    "email": "info@sterlingaviationservices.flightservices.com",
+    "phone": "+1-202-448-8654",
+    "website": "https://www.sterlingaviationservices.com",
+    "approved_flag": true
+  },
+  {
+    "id": 16,
+    "vendor_name": "Apex MRO Solutions",
+    "vendor_type": "mro_shop",
+    "address": "115 Aviation Boulevard, UK International Airport",
+    "country": "UK",
+    "approved_for": [
+      "B777",
+      "A350",
+      "E190",
+      "B787"
+    ],
+    "repair_capability_list": [
+      "Landing Gear",
+      "Hydraulics"
+    ],
+    "component_supported": [
+      "rotables",
+      "apu",
+      "engine",
+      "pump"
+    ],
+    "is_oem_authorized": false,
+    "lead_time_days": 32,
+    "rating_score": 86,
+    "contact_person": "Mary Anderson",
+    "email": "contact@apexmrosolutions.flightservices.com",
+    "phone": "+1-202-128-7560",
+    "website": "https://www.apexmrosolutions.com",
+    "approved_flag": true
+  },
+  {
+    "id": 17,
+    "vendor_name": "Titan Aircraft Components",
+    "vendor_type": "repair_station",
+    "address": "Melbourne Airport, Tullamarine VIC 3045",
+    "country": "Australia",
+    "approved_for": [
+      "A320",
+      "B737",
+      "B777"
+    ],
+    "repair_capability_list": [
+      "Component Repair",
+      "Structures",
+      "Hydraulics",
+      "Landing Gear"
+    ],
+    "component_supported": [
+      "rotables",
+      "filter",
+      "sensor",
+      "hydraulics"
+    ],
+    "is_oem_authorized": false,
+    "lead_time_days": 44,
+    "rating_score": 86,
+    "contact_person": "Patricia Moore",
+    "email": "sales@titanaircraftcomponents.flightservices.com",
+    "phone": "+1-202-262-3489",
+    "website": "https://www.titanaircraftcomponents.com",
+    "approved_flag": false
+  },
+  {
+    "id": 18,
+    "vendor_name": "Everest Aviation Group",
+    "vendor_type": "pma_supplier",
+    "address": "Frankfurt Airport Center, Building 451, Frankfurt am Main",
+    "country": "Germany",
+    "approved_for": [
+      "A320",
+      "B787",
+      "A350",
+      "A330"
+    ],
+    "repair_capability_list": [
+      "Hydraulics",
+      "Avionics"
+    ],
+    "component_supported": [
+      "landing_gear",
+      "wire",
+      "avionics"
+    ],
+    "is_oem_authorized": true,
+    "lead_time_days": 39,
+    "rating_score": 75,
+    "contact_person": "Jennifer Lee",
+    "email": "info@everestaviationgroup.aviation.com",
+    "phone": "+1-202-121-6162",
+    "website": "https://www.everestaviationgroup.com",
+    "approved_flag": true
+  },
+  {
+    "id": 19,
+    "vendor_name": "Omega Technical Services",
+    "vendor_type": "distributor",
+    "address": "10 Avenue Didier Daurat, Blagnac",
+    "country": "France",
+    "approved_for": [
+      "A330",
+      "E190",
+      "B737",
+      "A350"
+    ],
+    "repair_capability_list": [
+      "Component Repair"
+    ],
+    "component_supported": [
+      "actuator",
+      "apu"
+    ],
+    "is_oem_authorized": true,
+    "lead_time_days": 30,
+    "rating_score": 86,
+    "contact_person": "Linda Harris",
+    "email": "contact@omegatechnicalservices.mro-services.com",
+    "phone": "+1-202-796-6268",
+    "website": "https://www.omegatechnicalservices.com",
+    "approved_flag": true
+  },
+  {
+    "id": 20,
+    "vendor_name": "Pacific Aerospace Industries",
+    "vendor_type": "mro_shop",
+    "address": "119 Aviation Boulevard, UK International Airport",
+    "country": "UK",
+    "approved_for": [
+      "A350",
+      "A330"
+    ],
+    "repair_capability_list": [
+      "NDT",
+      "Avionics"
+    ],
+    "component_supported": [
+      "engine",
+      "pma_parts",
+      "actuator",
+      "filter"
+    ],
+    "is_oem_authorized": true,
+    "lead_time_days": 42,
+    "rating_score": 86,
+    "contact_person": "Elizabeth Robinson",
+    "email": "support@pacificaerospaceindustries.aero-tech.com",
+    "phone": "+1-202-935-7755",
+    "website": "https://www.pacificaerospaceindustries.com",
+    "approved_flag": false
+  },
+  {
+    "id": 21,
+    "vendor_name": "Continental MRO Systems",
+    "vendor_type": "oem",
+    "address": "Lufthansa Technik Campus, Weg beim Jäger 193, Hamburg",
+    "country": "Germany",
+    "approved_for": [
+      "A320",
+      "A350"
+    ],
+    "repair_capability_list": [
+      "Component Repair",
+      "APU",
+      "Landing Gear"
+    ],
+    "component_supported": [
+      "avionics",
+      "wire",
+      "engine",
+      "pump",
+      "sensor"
+    ],
+    "is_oem_authorized": false,
+    "lead_time_days": 43,
+    "rating_score": 95,
+    "contact_person": "Barbara Allen",
+    "email": "sales@continentalmrosystems.aerospace.com",
+    "phone": "+1-202-151-9916",
+    "website": "https://www.continentalmrosystems.com",
+    "approved_flag": true
+  },
+  {
+    "id": 22,
+    "vendor_name": "Nordic Aviation Solutions",
+    "vendor_type": "broker",
+    "address": "Vancouver International Airport, 3211 Grant McConachie Way, Richmond, BC",
+    "country": "Canada",
+    "approved_for": [
+      "B787",
+      "ATR72"
+    ],
+    "repair_capability_list": [
+      "Engine",
+      "Hydraulics"
+    ],
+    "component_supported": [
+      "wire",
+      "sensor",
+      "avionics",
+      "apu"
+    ],
+    "is_oem_authorized": true,
+    "lead_time_days": 5,
+    "rating_score": 95,
+    "contact_person": "Susan Johnson",
+    "email": "support@nordicaviationsolutions.flightservices.com",
+    "phone": "+1-202-751-4843",
+    "website": "https://www.nordicaviationsolutions.com",
+    "approved_flag": false
+  },
+  {
+    "id": 23,
+    "vendor_name": "Alpine Aircraft Services",
+    "vendor_type": "distributor",
+    "address": "Montreal-Pierre Elliott Trudeau Airport, 975 Romeo-Vachon Blvd, Dorval, QC",
+    "country": "Canada",
+    "approved_for": [
+      "A320",
+      "A350",
+      "B787"
+    ],
+    "repair_capability_list": [
+      "NDT"
+    ],
+    "component_supported": [
+      "rotables",
+      "wire"
+    ],
+    "is_oem_authorized": true,
+    "lead_time_days": 44,
+    "rating_score": 72,
+    "contact_person": "Jessica Jones",
+    "email": "contact@alpineaircraftservices.mro-services.com",
+    "phone": "+1-202-329-4815",
+    "website": "https://www.alpineaircraftservices.com",
+    "approved_flag": false
+  },
+  {
+    "id": 24,
+    "vendor_name": "Mediterranean Aerospace Group",
+    "vendor_type": "oem",
+    "address": "Floor 12, Marina Plaza, Abu Dhabi Corniche",
+    "country": "UAE",
+    "approved_for": [
+      "A320",
+      "B787"
+    ],
+    "repair_capability_list": [
+      "Avionics",
+      "Hydraulics",
+      "Component Repair",
+      "Engine"
+    ],
+    "component_supported": [
+      "hydraulics",
+      "engine",
+      "wire",
+      "landing_gear",
+      "avionics"
+    ],
+    "is_oem_authorized": true,
+    "lead_time_days": 4,
+    "rating_score": 93,
+    "contact_person": "Sarah Davis",
+    "email": "support@mediterraneanaerospacegroup.aviation.com",
+    "phone": "+1-202-476-4774",
+    "website": "https://www.mediterraneanaerospacegroup.com",
+    "approved_flag": true
+  },
+  {
+    "id": 25,
+    "vendor_name": "Arctic Aviation Technologies",
+    "vendor_type": "repair_station",
+    "address": "Warehouse 7, Dubai Cargo Village, Terminal 2",
+    "country": "UAE",
+    "approved_for": [
+      "A350",
+      "E190",
+      "A320",
+      "B787"
+    ],
+    "repair_capability_list": [
+      "Avionics"
+    ],
+    "component_supported": [
+      "rotables",
+      "engine",
+      "apu",
+      "avionics"
+    ],
+    "is_oem_authorized": true,
+    "lead_time_days": 5,
+    "rating_score": 81,
+    "contact_person": "Karen Hernandez",
+    "email": "info@arcticaviationtechnologies.aero-tech.com",
+    "phone": "+1-202-753-4275",
+    "website": "https://www.arcticaviationtechnologies.com",
+    "approved_flag": true
+  },
+  {
+    "id": 26,
+    "vendor_name": "Tropical Aircraft Systems",
+    "vendor_type": "pooling_provider",
+    "address": "125 Aviation Boulevard, Korea International Airport",
+    "country": "Korea",
+    "approved_for": [
+      "ATR72",
+      "A330"
+    ],
+    "repair_capability_list": [
+      "Component Repair",
+      "Structures",
+      "APU"
+    ],
+    "component_supported": [
+      "hydraulics",
+      "landing_gear"
+    ],
+    "is_oem_authorized": true,
+    "lead_time_days": 27,
+    "rating_score": 90,
+    "contact_person": "Nancy Wilson",
+    "email": "services@tropicalaircraftsystems.aero-tech.com",
+    "phone": "+1-202-451-4214",
+    "website": "https://www.tropicalaircraftsystems.com",
+    "approved_flag": true
+  },
+  {
+    "id": 27,
+    "vendor_name": "Equator MRO Services",
+    "vendor_type": "broker",
+    "address": "Building A3, Dubai Aviation City, Al Maktoum International Airport",
+    "country": "UAE",
+    "approved_for": [
+      "B787",
+      "B777",
+      "ATR72",
+      "A330"
+    ],
+    "repair_capability_list": [
+      "Avionics",
+      "Component Repair",
+      "Landing Gear"
+    ],
+    "component_supported": [
+      "wire",
+      "apu",
+      "avionics"
+    ],
+    "is_oem_authorized": true,
+    "lead_time_days": 5,
+    "rating_score": 92,
+    "contact_person": "Lisa Taylor",
+    "email": "support@equatormroservices.flightservices.com",
+    "phone": "+1-202-360-8517",
+    "website": "https://www.equatormroservices.com",
+    "approved_flag": true
+  },
+  {
+    "id": 28,
+    "vendor_name": "Polar Aviation Solutions",
+    "vendor_type": "pooling_provider",
+    "address": "Frankfurt Airport Center, Building 451, Frankfurt am Main",
+    "country": "Germany",
+    "approved_for": [
+      "B787",
+      "E190",
+      "A350"
+    ],
+    "repair_capability_list": [
+      "APU",
+      "Avionics",
+      "Structures",
+      "Component Repair"
+    ],
+    "component_supported": [
+      "wire",
+      "rotables",
+      "pma_parts",
+      "hydraulics",
+      "avionics"
+    ],
+    "is_oem_authorized": false,
+    "lead_time_days": 11,
+    "rating_score": 76,
+    "contact_person": "Betty Martin",
+    "email": "sales@polaraviationsolutions.avionics.com",
+    "phone": "+1-202-803-2594",
+    "website": "https://www.polaraviationsolutions.com",
+    "approved_flag": true
+  },
+  {
+    "id": 29,
+    "vendor_name": "Sahara Aerospace Industries",
+    "vendor_type": "distributor",
+    "address": "128 Aviation Boulevard, Indonesia International Airport",
+    "country": "Indonesia",
+    "approved_for": [
+      "A330",
+      "B737"
+    ],
+    "repair_capability_list": [
+      "Structures",
+      "Avionics"
+    ],
+    "component_supported": [
+      "pma_parts",
+      "landing_gear"
+    ],
+    "is_oem_authorized": false,
+    "lead_time_days": 29,
+    "rating_score": 78,
+    "contact_person": "Margaret White",
+    "email": "support@saharaaerospaceindustries.aviation.com",
+    "phone": "+1-202-172-1089",
+    "website": "https://www.saharaaerospaceindustries.com",
+    "approved_flag": true
+  },
+  {
+    "id": 30,
+    "vendor_name": "Tundra Aircraft Support",
+    "vendor_type": "repair_station",
+    "address": "Adelaide Airport, West Beach SA 5024",
+    "country": "Australia",
+    "approved_for": [
+      "ATR72",
+      "B777",
+      "E190",
+      "B737"
+    ],
+    "repair_capability_list": [
+      "APU",
+      "Avionics",
+      "Component Repair"
+    ],
+    "component_supported": [
+      "rotables",
+      "wire",
+      "apu",
+      "hydraulics"
+    ],
+    "is_oem_authorized": false,
+    "lead_time_days": 25,
+    "rating_score": 92,
+    "contact_person": "Sandra Lewis",
+    "email": "support@tundraaircraftsupport.aviation.com",
+    "phone": "+1-202-629-6478",
+    "website": "https://www.tundraaircraftsupport.com",
+    "approved_flag": true
+  },
+  {
+    "id": 31,
+    "vendor_name": "Rainforest Aviation Group",
+    "vendor_type": "pma_supplier",
+    "address": "Tokyo Narita International Airport, Terminal 2 Cargo Building, Narita",
+    "country": "Japan",
+    "approved_for": [
+      "A350",
+      "B777"
+    ],
+    "repair_capability_list": [
+      "NDT",
+      "Landing Gear",
+      "Avionics",
+      "Hydraulics"
+    ],
+    "component_supported": [
+      "avionics",
+      "engine",
+      "rotables",
+      "landing_gear"
+    ],
+    "is_oem_authorized": true,
+    "lead_time_days": 31,
+    "rating_score": 73,
+    "contact_person": "Ashley Young",
+    "email": "support@rainforestaviationgroup.mro-services.com",
+    "phone": "+1-202-844-2523",
+    "website": "https://www.rainforestaviationgroup.com",
+    "approved_flag": true
+  },
+  {
+    "id": 32,
+    "vendor_name": "Desert Aerospace Solutions",
+    "vendor_type": "broker",
+    "address": "131 Aviation Boulevard, USA International Airport",
+    "country": "USA",
+    "approved_for": [
+      "ATR72",
+      "B737",
+      "B777"
+    ],
+    "repair_capability_list": [
+      "Hydraulics"
+    ],
+    "component_supported": [
+      "filter",
+      "sensor",
+      "engine",
+      "avionics"
+    ],
+    "is_oem_authorized": false,
+    "lead_time_days": 23,
+    "rating_score": 79,
+    "contact_person": "Kimberly Smith",
+    "email": "services@desertaerospacesolutions.mro-services.com",
+    "phone": "+1-202-757-5369",
+    "website": "https://www.desertaerospacesolutions.com",
+    "approved_flag": true
+  },
+  {
+    "id": 33,
+    "vendor_name": "Mountain Aircraft Services",
+    "vendor_type": "distributor",
+    "address": "Brisbane Airport, Eagle Farm QLD 4009",
+    "country": "Australia",
+    "approved_for": [
+      "A350",
+      "B737",
+      "ATR72"
+    ],
+    "repair_capability_list": [
+      "Structures"
+    ],
+    "component_supported": [
+      "avionics",
+      "sensor"
+    ],
+    "is_oem_authorized": true,
+    "lead_time_days": 35,
+    "rating_score": 80,
+    "contact_person": "Emily Brown",
+    "email": "contact@mountainaircraftservices.aerospace.com",
+    "phone": "+1-202-297-5755",
+    "website": "https://www.mountainaircraftservices.com",
+    "approved_flag": false
+  },
+  {
+    "id": 34,
+    "vendor_name": "Valley MRO Technologies",
+    "vendor_type": "distributor",
+    "address": "Chubu Centrair International Airport, Tokoname, Aichi",
+    "country": "Japan",
+    "approved_for": [
+      "A330",
+      "B737",
+      "ATR72",
+      "E190"
+    ],
+    "repair_capability_list": [
+      "NDT",
+      "Engine",
+      "APU",
+      "Avionics"
+    ],
+    "component_supported": [
+      "pump",
+      "pma_parts"
+    ],
+    "is_oem_authorized": true,
+    "lead_time_days": 27,
+    "rating_score": 84,
+    "contact_person": "Donna Miller",
+    "email": "support@valleymrotechnologies.aviation.com",
+    "phone": "+1-202-879-3954",
+    "website": "https://www.valleymrotechnologies.com",
+    "approved_flag": true
+  },
+  {
+    "id": 35,
+    "vendor_name": "Coastal Aviation Systems",
+    "vendor_type": "distributor",
+    "address": "Bombardier Aerospace, 400 Côte-Vertu Rd W, Montreal, QC",
+    "country": "Canada",
+    "approved_for": [
+      "B737",
+      "ATR72",
+      "A350"
+    ],
+    "repair_capability_list": [
+      "Engine",
+      "Hydraulics"
+    ],
+    "component_supported": [
+      "wire",
+      "engine",
+      "apu"
+    ],
+    "is_oem_authorized": false,
+    "lead_time_days": 42,
+    "rating_score": 89,
+    "contact_person": "Michelle Martinez",
+    "email": "support@coastalaviationsystems.aerospace.com",
+    "phone": "+1-202-656-3395",
+    "website": "https://www.coastalaviationsystems.com",
+    "approved_flag": false
+  },
+  {
+    "id": 36,
+    "vendor_name": "Inland Aerospace Partners",
+    "vendor_type": "mro_shop",
+    "address": "Tokyo Narita International Airport, Terminal 2 Cargo Building, Narita",
+    "country": "Japan",
+    "approved_for": [
+      "ATR72",
+      "B787",
+      "A320"
+    ],
+    "repair_capability_list": [
+      "Landing Gear"
+    ],
+    "component_supported": [
+      "engine",
+      "apu",
+      "avionics",
+      "sensor",
+      "pma_parts"
+    ],
+    "is_oem_authorized": true,
+    "lead_time_days": 45,
+    "rating_score": 92,
+    "contact_person": "Carol Gonzalez",
+    "email": "services@inlandaerospacepartners.avionics.com",
+    "phone": "+1-202-533-8259",
+    "website": "https://www.inlandaerospacepartners.com",
+    "approved_flag": false
+  },
+  {
+    "id": 37,
+    "vendor_name": "Island Aircraft Solutions",
+    "vendor_type": "pma_supplier",
+    "address": "136 Aviation Boulevard, UK International Airport",
+    "country": "UK",
+    "approved_for": [
+      "B737",
+      "B787"
+    ],
+    "repair_capability_list": [
+      "Component Repair"
+    ],
+    "component_supported": [
+      "pump",
+      "apu",
+      "rotables",
+      "engine"
+    ],
+    "is_oem_authorized": true,
+    "lead_time_days": 28,
+    "rating_score": 88,
+    "contact_person": "Amanda Thomas",
+    "email": "sales@islandaircraftsolutions.aircraftservices.com",
+    "phone": "+1-202-167-5964",
+    "website": "https://www.islandaircraftsolutions.com",
+    "approved_flag": true
+  },
+  {
+    "id": 38,
+    "vendor_name": "Peninsula Aviation Group",
+    "vendor_type": "repair_station",
+    "address": "137 Aviation Boulevard, UK International Airport",
+    "country": "UK",
+    "approved_for": [
+      "B737",
+      "A330",
+      "B777",
+      "A350"
+    ],
+    "repair_capability_list": [
+      "Landing Gear",
+      "Hydraulics",
+      "Avionics",
+      "APU"
+    ],
+    "component_supported": [
+      "rotables",
+      "apu",
+      "avionics",
+      "actuator"
+    ],
+    "is_oem_authorized": true,
+    "lead_time_days": 28,
+    "rating_score": 95,
+    "contact_person": "Melissa Jackson",
+    "email": "services@peninsulaaviationgroup.avionics.com",
+    "phone": "+1-202-621-2347",
+    "website": "https://www.peninsulaaviationgroup.com",
+    "approved_flag": false
+  },
+  {
+    "id": 39,
+    "vendor_name": "Bay Area MRO Services",
+    "vendor_type": "broker",
+    "address": "80 Airport Boulevard, Changi Airport Terminal 2",
+    "country": "Singapore",
+    "approved_for": [
+      "B737",
+      "B787",
+      "A330",
+      "A350"
+    ],
+    "repair_capability_list": [
+      "Structures",
+      "Component Repair",
+      "APU",
+      "Landing Gear"
+    ],
+    "component_supported": [
+      "landing_gear",
+      "wire",
+      "engine",
+      "hydraulics"
+    ],
+    "is_oem_authorized": true,
+    "lead_time_days": 30,
+    "rating_score": 70,
+    "contact_person": "James Thompson",
+    "email": "support@bayareamroservices.aircraftservices.com",
+    "phone": "+1-202-175-9156",
+    "website": "https://www.bayareamroservices.com",
+    "approved_flag": true
+  },
+  {
+    "id": 40,
+    "vendor_name": "Harbor Aerospace Industries",
+    "vendor_type": "oem",
+    "address": "Bombardier Aerospace, 400 Côte-Vertu Rd W, Montreal, QC",
+    "country": "Canada",
+    "approved_for": [
+      "ATR72",
+      "E190",
+      "B777"
+    ],
+    "repair_capability_list": [
+      "Avionics"
+    ],
+    "component_supported": [
+      "rotables",
+      "pma_parts",
+      "actuator",
+      "hydraulics"
+    ],
+    "is_oem_authorized": false,
+    "lead_time_days": 24,
+    "rating_score": 79,
+    "contact_person": "Michael Clark",
+    "email": "sales@harboraerospaceindustries.aero-tech.com",
+    "phone": "+1-202-353-7322",
+    "website": "https://www.harboraerospaceindustries.com",
+    "approved_flag": false
+  },
+  {
+    "id": 41,
+    "vendor_name": "Lakeside Aircraft Support",
+    "vendor_type": "broker",
+    "address": "140 Aviation Boulevard, UK International Airport",
+    "country": "UK",
+    "approved_for": [
+      "B737",
+      "A350",
+      "A320"
+    ],
+    "repair_capability_list": [
+      "NDT",
+      "APU",
+      "Component Repair"
+    ],
+    "component_supported": [
+      "rotables",
+      "wire",
+      "pma_parts",
+      "sensor"
+    ],
+    "is_oem_authorized": true,
+    "lead_time_days": 4,
+    "rating_score": 82,
+    "contact_person": "Robert Walker",
+    "email": "services@lakesideaircraftsupport.aircraftservices.com",
+    "phone": "+1-202-487-9308",
+    "website": "https://www.lakesideaircraftsupport.com",
+    "approved_flag": false
+  },
+  {
+    "id": 42,
+    "vendor_name": "Riverside Aviation Technologies",
+    "vendor_type": "distributor",
+    "address": "2-6-5 Haneda Airport, Ota-ku, Tokyo",
+    "country": "Japan",
+    "approved_for": [
+      "B787",
+      "B777",
+      "E190",
+      "ATR72"
+    ],
+    "repair_capability_list": [
+      "Structures",
+      "Hydraulics",
+      "NDT",
+      "Landing Gear"
+    ],
+    "component_supported": [
+      "engine",
+      "actuator",
+      "rotables",
+      "hydraulics"
+    ],
+    "is_oem_authorized": false,
+    "lead_time_days": 5,
+    "rating_score": 88,
+    "contact_person": "John King",
+    "email": "contact@riversideaviationtechnologies.avionics.com",
+    "phone": "+1-202-742-2363",
+    "website": "https://www.riversideaviationtechnologies.com",
+    "approved_flag": true
+  },
+  {
+    "id": 43,
+    "vendor_name": "Hillside MRO Solutions",
+    "vendor_type": "oem",
+    "address": "Unit 45, Sharjah International Airport Free Zone",
+    "country": "UAE",
+    "approved_for": [
+      "A350",
+      "A330"
+    ],
+    "repair_capability_list": [
+      "Landing Gear",
+      "Component Repair",
+      "APU",
+      "Structures"
+    ],
+    "component_supported": [
+      "pump",
+      "landing_gear",
+      "hydraulics"
+    ],
+    "is_oem_authorized": true,
+    "lead_time_days": 27,
+    "rating_score": 79,
+    "contact_person": "David Williams",
+    "email": "info@hillsidemrosolutions.mro-services.com",
+    "phone": "+1-202-405-4318",
+    "website": "https://www.hillsidemrosolutions.com",
+    "approved_flag": true
+  },
+  {
+    "id": 44,
+    "vendor_name": "Plateau Aerospace Group",
+    "vendor_type": "broker",
+    "address": "143 Aviation Boulevard, Korea International Airport",
+    "country": "Korea",
+    "approved_for": [
+      "B787",
+      "ATR72"
+    ],
+    "repair_capability_list": [
+      "Avionics",
+      "Landing Gear",
+      "Engine",
+      "APU"
+    ],
+    "component_supported": [
+      "apu",
+      "pma_parts",
+      "pump"
+    ],
+    "is_oem_authorized": false,
+    "lead_time_days": 3,
+    "rating_score": 70,
+    "contact_person": "William Garcia",
+    "email": "support@plateauaerospacegroup.aero-tech.com",
+    "phone": "+1-202-598-9939",
+    "website": "https://www.plateauaerospacegroup.com",
+    "approved_flag": true
+  },
+  {
+    "id": 45,
+    "vendor_name": "Canyon Aircraft Services",
+    "vendor_type": "pooling_provider",
+    "address": "Hangar 12, Doha International Airport Cargo Village",
+    "country": "Qatar",
+    "approved_for": [
+      "B737",
+      "A350",
+      "A320"
+    ],
+    "repair_capability_list": [
+      "Component Repair",
+      "APU",
+      "Avionics"
+    ],
+    "component_supported": [
+      "rotables",
+      "pma_parts"
+    ],
+    "is_oem_authorized": true,
+    "lead_time_days": 16,
+    "rating_score": 96,
+    "contact_person": "Richard Rodriguez",
+    "email": "services@canyonaircraftservices.avionics.com",
+    "phone": "+1-202-456-7196",
+    "website": "https://www.canyonaircraftservices.com",
+    "approved_flag": true
+  },
+  {
+    "id": 46,
+    "vendor_name": "Ridge Aviation Systems",
+    "vendor_type": "repair_station",
+    "address": "Sydney Airport, Building 355, Mascot NSW 2020",
+    "country": "Australia",
+    "approved_for": [
+      "B777",
+      "A350",
+      "E190",
+      "A320"
+    ],
+    "repair_capability_list": [
+      "Engine"
+    ],
+    "component_supported": [
+      "engine",
+      "pma_parts",
+      "rotables",
+      "filter"
+    ],
+    "is_oem_authorized": true,
+    "lead_time_days": 29,
+    "rating_score": 79,
+    "contact_person": "Joseph Lopez",
+    "email": "services@ridgeaviationsystems.aviation.com",
+    "phone": "+1-202-232-2414",
+    "website": "https://www.ridgeaviationsystems.com",
+    "approved_flag": false
+  },
+  {
+    "id": 47,
+    "vendor_name": "Summit Technical Partners",
+    "vendor_type": "distributor",
+    "address": "146 Aviation Boulevard, UK International Airport",
+    "country": "UK",
+    "approved_for": [
+      "A320",
+      "B787",
+      "A330"
+    ],
+    "repair_capability_list": [
+      "Engine",
+      "Landing Gear",
+      "Hydraulics",
+      "Avionics"
+    ],
+    "component_supported": [
+      "avionics",
+      "apu",
+      "rotables",
+      "pma_parts"
+    ],
+    "is_oem_authorized": false,
+    "lead_time_days": 3,
+    "rating_score": 74,
+    "contact_person": "Thomas Anderson",
+    "email": "info@summittechnicalpartners.avionics.com",
+    "phone": "+1-202-911-1369",
+    "website": "https://www.summittechnicalpartners.com",
+    "approved_flag": false
+  },
+  {
+    "id": 48,
+    "vendor_name": "Peak Aerospace Industries",
+    "vendor_type": "distributor",
+    "address": "3 Changi South Street 2, Xilin Districentre Tower, Singapore 486548",
+    "country": "Singapore",
+    "approved_for": [
+      "B737",
+      "ATR72",
+      "B787",
+      "E190"
+    ],
+    "repair_capability_list": [
+      "Structures",
+      "APU"
+    ],
+    "component_supported": [
+      "apu",
+      "avionics",
+      "landing_gear",
+      "engine",
+      "actuator"
+    ],
+    "is_oem_authorized": false,
+    "lead_time_days": 13,
+    "rating_score": 77,
+    "contact_person": "Christopher Moore",
+    "email": "support@peakaerospaceindustries.aerospace.com",
+    "phone": "+1-202-730-6435",
+    "website": "https://www.peakaerospaceindustries.com",
+    "approved_flag": false
+  },
+  {
+    "id": 49,
+    "vendor_name": "Crest Aviation Solutions",
+    "vendor_type": "repair_station",
+    "address": "Calgary International Airport, 2000 Airport Road NE, Calgary, AB",
+    "country": "Canada",
+    "approved_for": [
+      "B787",
+      "E190"
+    ],
+    "repair_capability_list": [
+      "Component Repair",
+      "NDT",
+      "APU"
+    ],
+    "component_supported": [
+      "engine",
+      "apu",
+      "landing_gear",
+      "rotables"
+    ],
+    "is_oem_authorized": false,
+    "lead_time_days": 12,
+    "rating_score": 71,
+    "contact_person": "Daniel Lee",
+    "email": "sales@crestaviationsolutions.aviation.com",
+    "phone": "+1-202-478-2618",
+    "website": "https://www.crestaviationsolutions.com",
+    "approved_flag": false
+  },
+  {
+    "id": 50,
+    "vendor_name": "Crown MRO Services",
+    "vendor_type": "distributor",
+    "address": "Cologne Bonn Airport Business Park, Hangar 5, Cologne",
+    "country": "Germany",
+    "approved_for": [
+      "B787",
+      "A350",
+      "A330",
+      "B777"
+    ],
+    "repair_capability_list": [
+      "Hydraulics"
+    ],
+    "component_supported": [
+      "avionics",
+      "wire",
+      "apu",
+      "actuator"
+    ],
+    "is_oem_authorized": true,
+    "lead_time_days": 32,
+    "rating_score": 77,
+    "contact_person": "Matthew Harris",
+    "email": "info@crownmroservices.aero-tech.com",
+    "phone": "+1-202-665-2507",
+    "website": "https://www.crownmroservices.com",
+    "approved_flag": true
+  }
+]

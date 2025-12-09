@@ -132,6 +132,42 @@ export default {
           ],
           open: false,
         },
+        {
+          title: "Purchase Orders",
+          path: "/purchase-order",
+          icon: "shopping_cart",
+          submenu: [
+            {
+              path: "/purchase-order/list",
+              name: "PO List",
+            },
+            {
+              name: "New PO",
+              path: "/purchase-order/new",
+            },
+            {
+              name: "Vendor List",
+              path: "/vendor/list",
+            },
+          ],
+          open: false,
+        },
+        {
+          title: "Expenses",
+          path: "/expense",
+          icon: "account_balance_wallet",
+          submenu: [
+            {
+              path: "/expense/list",
+              name: "Expense List",
+            },
+            {
+              name: "New Expense",
+              path: "/expense/new",
+            },
+          ],
+          open: false,
+        },
       ],
     };
   },

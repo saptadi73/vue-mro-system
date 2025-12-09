@@ -7,10 +7,10 @@
     "short_description": "Engine Task for aircraft 22",
     "description": "Auto-generated work order 1 for testing MRO flows. Type: engine_task",
     "wo_type": "engine_task",
-    "ata_chapter": "50",
+    "ata_chapter": "32",
     "priority": "normal",
     "planned_start": "2023-04-21 20:11:09",
-    "estimated_hours": 57.27,
+    "estimated_hours": 320,
     "required_parts": [
       1146,
       1252,
@@ -20,8 +20,53 @@
     "status": "progress",
     "labor_hours": 39.68,
     "completion_date": null,
-    "cost_estimate": 4196.37,
-    "cost_actual": null
+    "cost_estimate": 500403,
+    "cost_actual": null,
+    "service_id": 3,
+    "service_code": "SVC-LDG-001",
+    "service_name": "Landing Gear Overhaul",
+    "service_category": "Landing Gear",
+    "parts_list": [
+      {
+        "component_id": 146,
+        "part_number": "PN-99821",
+        "product_code": "DOO-3430",
+        "component_type": "door",
+        "manufacturer": "Rolls-Royce",
+        "quantity": 2,
+        "unit_price": 70519,
+        "subtotal": 141038
+      },
+      {
+        "component_id": 52,
+        "part_number": "PN-37378",
+        "product_code": "DOO-8228",
+        "component_type": "door",
+        "manufacturer": "CFM",
+        "quantity": 3,
+        "unit_price": 66219,
+        "subtotal": 198657
+      },
+      {
+        "component_id": 35,
+        "part_number": "PN-95825",
+        "product_code": "WIR-2556",
+        "component_type": "wire_harness",
+        "manufacturer": "Airbus",
+        "quantity": 1,
+        "unit_price": 55438,
+        "subtotal": 55438
+      }
+    ],
+    "cost_breakdown": {
+      "labor_rate": 125,
+      "labor_hours": 320,
+      "labor_cost": 40000,
+      "parts_cost": 395133,
+      "overhead_percentage": 15,
+      "overhead_cost": 65269.95,
+      "total_estimated": 500402.95
+    }
   },
   {
     "id": 2,
@@ -31,10 +76,10 @@
     "short_description": "Repair for aircraft 19",
     "description": "Auto-generated work order 2 for testing MRO flows. Type: repair",
     "wo_type": "repair",
-    "ata_chapter": "66",
+    "ata_chapter": "51-57",
     "priority": "AOG",
     "planned_start": "2023-03-09 16:47:44",
-    "estimated_hours": 23.14,
+    "estimated_hours": 120,
     "required_parts": [
       1026,
       1241,
@@ -44,8 +89,53 @@
     "status": "new",
     "labor_hours": 18.51,
     "completion_date": null,
-    "cost_estimate": 2578.06,
-    "cost_actual": null
+    "cost_estimate": 12516089,
+    "cost_actual": null,
+    "service_id": 11,
+    "service_code": "SVC-STR-001",
+    "service_name": "Structural Repair - Minor",
+    "service_category": "Structural Repair",
+    "parts_list": [
+      {
+        "component_id": 26,
+        "part_number": "PN-61988",
+        "product_code": "HYD-2782",
+        "component_type": "hydraulics",
+        "manufacturer": "CFM",
+        "quantity": 3,
+        "unit_price": 61739,
+        "subtotal": 185217
+      },
+      {
+        "component_id": 41,
+        "part_number": "PN-86924",
+        "product_code": "ENG-6914",
+        "component_type": "engine",
+        "manufacturer": "Pratt & Whitney",
+        "quantity": 1,
+        "unit_price": 10107091,
+        "subtotal": 10107091
+      },
+      {
+        "component_id": 91,
+        "part_number": "PN-10755",
+        "product_code": "AVI-1406",
+        "component_type": "avionics",
+        "manufacturer": "Bombardier",
+        "quantity": 2,
+        "unit_price": 288124,
+        "subtotal": 576248
+      }
+    ],
+    "cost_breakdown": {
+      "labor_rate": 125,
+      "labor_hours": 120,
+      "labor_cost": 15000,
+      "parts_cost": 10868556,
+      "overhead_percentage": 15,
+      "overhead_cost": 1632533.4,
+      "total_estimated": 12516089.4
+    }
   },
   {
     "id": 3,
@@ -55,10 +145,10 @@
     "short_description": "Cabin for aircraft 18",
     "description": "Auto-generated work order 3 for testing MRO flows. Type: cabin",
     "wo_type": "cabin",
-    "ata_chapter": "75",
+    "ata_chapter": "51-57",
     "priority": "low",
     "planned_start": "2025-11-08 01:57:21",
-    "estimated_hours": 11.47,
+    "estimated_hours": 120,
     "required_parts": [
       1115
     ],
@@ -66,8 +156,33 @@
     "status": "open",
     "labor_hours": 10.05,
     "completion_date": null,
-    "cost_estimate": 1042.42,
-    "cost_actual": null
+    "cost_estimate": 193156,
+    "cost_actual": null,
+    "service_id": 29,
+    "service_code": "SVC-COM-001",
+    "service_name": "Composite Repair",
+    "service_category": "Composite Materials",
+    "parts_list": [
+      {
+        "component_id": 115,
+        "part_number": "PN-97073",
+        "product_code": "ACT-3734",
+        "component_type": "actuator",
+        "manufacturer": "ATR",
+        "quantity": 2,
+        "unit_price": 76481,
+        "subtotal": 152962
+      }
+    ],
+    "cost_breakdown": {
+      "labor_rate": 125,
+      "labor_hours": 120,
+      "labor_cost": 15000,
+      "parts_cost": 152962,
+      "overhead_percentage": 15,
+      "overhead_cost": 25194.3,
+      "total_estimated": 193156.3
+    }
   },
   {
     "id": 4,
@@ -77,10 +192,10 @@
     "short_description": "Engine Task for aircraft 43",
     "description": "Auto-generated work order 4 for testing MRO flows. Type: engine_task",
     "wo_type": "engine_task",
-    "ata_chapter": "43",
+    "ata_chapter": "25",
     "priority": "high",
     "planned_start": "2024-11-25 04:50:20",
-    "estimated_hours": 39.23,
+    "estimated_hours": 40,
     "required_parts": [
       1341,
       1338,
@@ -93,8 +208,83 @@
     "status": "done",
     "labor_hours": 20.97,
     "completion_date": "2023-11-13 12:18:52",
-    "cost_estimate": 2007.08,
-    "cost_actual": 3996.3
+    "cost_estimate": 2167882,
+    "cost_actual": null,
+    "service_id": 27,
+    "service_code": "SVC-CAB-001",
+    "service_name": "Emergency Equipment Inspection",
+    "service_category": "Safety Equipment",
+    "parts_list": [
+      {
+        "component_id": 141,
+        "part_number": "PN-95260",
+        "product_code": "WIR-1980",
+        "component_type": "wire_harness",
+        "manufacturer": "Pratt & Whitney",
+        "quantity": 2,
+        "unit_price": 76152,
+        "subtotal": 152304
+      },
+      {
+        "component_id": 138,
+        "part_number": "PN-35745",
+        "product_code": "APU-7664",
+        "component_type": "apu",
+        "manufacturer": "Bombardier",
+        "quantity": 1,
+        "unit_price": 1334823,
+        "subtotal": 1334823
+      },
+      {
+        "component_id": 154,
+        "part_number": "PN-19578",
+        "product_code": "HYD-6000",
+        "component_type": "hydraulics",
+        "manufacturer": "Embraer",
+        "quantity": 1,
+        "unit_price": 62035,
+        "subtotal": 62035
+      },
+      {
+        "component_id": 94,
+        "part_number": "PN-15967",
+        "product_code": "ACT-4321",
+        "component_type": "actuator",
+        "manufacturer": "CFM",
+        "quantity": 1,
+        "unit_price": 69548,
+        "subtotal": 69548
+      },
+      {
+        "component_id": 108,
+        "part_number": "PN-99904",
+        "product_code": "WIR-3729",
+        "component_type": "wire_harness",
+        "manufacturer": "Boeing",
+        "quantity": 2,
+        "unit_price": 47637,
+        "subtotal": 95274
+      },
+      {
+        "component_id": 96,
+        "part_number": "PN-68654",
+        "product_code": "HYD-6810",
+        "component_type": "hydraulics",
+        "manufacturer": "ATR",
+        "quantity": 3,
+        "unit_price": 55377,
+        "subtotal": 166131
+      }
+    ],
+    "cost_breakdown": {
+      "labor_rate": 125,
+      "labor_hours": 40,
+      "labor_cost": 5000,
+      "parts_cost": 1880115,
+      "overhead_percentage": 15,
+      "overhead_cost": 282767.25,
+      "total_estimated": 2167882.25
+    }
   },
   {
     "id": 5,
@@ -104,10 +294,10 @@
     "short_description": "A Check for aircraft 50",
     "description": "Auto-generated work order 5 for testing MRO flows. Type: a_check",
     "wo_type": "a_check",
-    "ata_chapter": "30",
+    "ata_chapter": "34",
     "priority": "high",
     "planned_start": "2023-05-04 06:03:56",
-    "estimated_hours": 7.42,
+    "estimated_hours": 60,
     "required_parts": [
       1078,
       1160,
@@ -119,8 +309,73 @@
     "status": "done",
     "labor_hours": 1.02,
     "completion_date": "2023-12-01 06:22:04",
-    "cost_estimate": 714.14,
-    "cost_actual": 431.39
+    "cost_estimate": 3159983,
+    "cost_actual": null,
+    "service_id": 9,
+    "service_code": "SVC-AVI-002",
+    "service_name": "Avionics Component Repair",
+    "service_category": "Avionics",
+    "parts_list": [
+      {
+        "component_id": 78,
+        "part_number": "PN-82274",
+        "product_code": "PUM-2847",
+        "component_type": "pump",
+        "manufacturer": "ATR",
+        "quantity": 3,
+        "unit_price": 61967,
+        "subtotal": 185901
+      },
+      {
+        "component_id": 160,
+        "part_number": "PN-95192",
+        "product_code": "LAN-8234",
+        "component_type": "landing_gear",
+        "manufacturer": "Airbus",
+        "quantity": 3,
+        "unit_price": 590233,
+        "subtotal": 1770699
+      },
+      {
+        "component_id": 182,
+        "part_number": "PN-53484",
+        "product_code": "AVI-1566",
+        "component_type": "avionics",
+        "manufacturer": "Rolls-Royce",
+        "quantity": 2,
+        "unit_price": 246945,
+        "subtotal": 493890
+      },
+      {
+        "component_id": 180,
+        "part_number": "PN-25261",
+        "product_code": "SEN-3134",
+        "component_type": "sensor",
+        "manufacturer": "Boeing",
+        "quantity": 2,
+        "unit_price": 59649,
+        "subtotal": 119298
+      },
+      {
+        "component_id": 106,
+        "part_number": "PN-25024",
+        "product_code": "DOO-6297",
+        "component_type": "door",
+        "manufacturer": "ATR",
+        "quantity": 3,
+        "unit_price": 56841,
+        "subtotal": 170523
+      }
+    ],
+    "cost_breakdown": {
+      "labor_rate": 125,
+      "labor_hours": 60,
+      "labor_cost": 7500,
+      "parts_cost": 2740311,
+      "overhead_percentage": 15,
+      "overhead_cost": 412171.64999999997,
+      "total_estimated": 3159982.65
+    }
   },
   {
     "id": 6,
@@ -130,10 +385,10 @@
     "short_description": "Inspection for aircraft 29",
     "description": "Auto-generated work order 6 for testing MRO flows. Type: inspection",
     "wo_type": "inspection",
-    "ata_chapter": "23",
+    "ata_chapter": "05",
     "priority": "AOG",
     "planned_start": "2023-10-05 04:57:20",
-    "estimated_hours": 5.31,
+    "estimated_hours": 3500,
     "required_parts": [
       1081,
       1118,
@@ -143,8 +398,53 @@
     "status": "cancelled",
     "labor_hours": 0.99,
     "completion_date": "2025-03-27 20:08:33",
-    "cost_estimate": 565.14,
-    "cost_actual": 419.43
+    "cost_estimate": 2385080,
+    "cost_actual": null,
+    "service_id": 6,
+    "service_code": "SVC-CHK-C",
+    "service_name": "C-Check Maintenance",
+    "service_category": "Heavy Maintenance",
+    "parts_list": [
+      {
+        "component_id": 81,
+        "part_number": "PN-37241",
+        "product_code": "ACT-2220",
+        "component_type": "actuator",
+        "manufacturer": "Embraer",
+        "quantity": 1,
+        "unit_price": 56465,
+        "subtotal": 56465
+      },
+      {
+        "component_id": 118,
+        "part_number": "PN-82320",
+        "product_code": "LAN-9201",
+        "component_type": "landing_gear",
+        "manufacturer": "CFM",
+        "quantity": 3,
+        "unit_price": 508135,
+        "subtotal": 1524405
+      },
+      {
+        "component_id": 59,
+        "part_number": "PN-46076",
+        "product_code": "ACT-9848",
+        "component_type": "actuator",
+        "manufacturer": "Boeing",
+        "quantity": 1,
+        "unit_price": 55613,
+        "subtotal": 55613
+      }
+    ],
+    "cost_breakdown": {
+      "labor_rate": 125,
+      "labor_hours": 3500,
+      "labor_cost": 437500,
+      "parts_cost": 1636483,
+      "overhead_percentage": 15,
+      "overhead_cost": 311097.45,
+      "total_estimated": 2385080.45
+    }
   },
   {
     "id": 7,
@@ -154,10 +454,10 @@
     "short_description": "Repair for aircraft 42",
     "description": "Auto-generated work order 7 for testing MRO flows. Type: repair",
     "wo_type": "repair",
-    "ata_chapter": "14",
+    "ata_chapter": "51-57",
     "priority": "low",
     "planned_start": "2025-04-16 08:58:38",
-    "estimated_hours": 18.25,
+    "estimated_hours": 800,
     "required_parts": [
       1040,
       1344
@@ -166,8 +466,43 @@
     "status": "new",
     "labor_hours": 2.5,
     "completion_date": null,
-    "cost_estimate": 1579.62,
-    "cost_actual": null
+    "cost_estimate": 1934786,
+    "cost_actual": null,
+    "service_id": 12,
+    "service_code": "SVC-STR-002",
+    "service_name": "Structural Repair - Major",
+    "service_category": "Structural Repair",
+    "parts_list": [
+      {
+        "component_id": 40,
+        "part_number": "PN-15384",
+        "product_code": "APU-6299",
+        "component_type": "apu",
+        "manufacturer": "Rolls-Royce",
+        "quantity": 1,
+        "unit_price": 1346167,
+        "subtotal": 1346167
+      },
+      {
+        "component_id": 144,
+        "part_number": "PN-28709",
+        "product_code": "ACT-2722",
+        "component_type": "actuator",
+        "manufacturer": "Boeing",
+        "quantity": 3,
+        "unit_price": 78752,
+        "subtotal": 236256
+      }
+    ],
+    "cost_breakdown": {
+      "labor_rate": 125,
+      "labor_hours": 800,
+      "labor_cost": 100000,
+      "parts_cost": 1582423,
+      "overhead_percentage": 15,
+      "overhead_cost": 252363.44999999998,
+      "total_estimated": 1934786.45
+    }
   },
   {
     "id": 8,
@@ -177,10 +512,10 @@
     "short_description": "Routine for aircraft 24",
     "description": "Auto-generated work order 8 for testing MRO flows. Type: routine",
     "wo_type": "routine",
-    "ata_chapter": "35",
+    "ata_chapter": "51-57",
     "priority": "normal",
     "planned_start": "2023-02-27 08:15:43",
-    "estimated_hours": 0.84,
+    "estimated_hours": 800,
     "required_parts": [
       1199,
       1162,
@@ -190,8 +525,53 @@
     "status": "cancelled",
     "labor_hours": 0.7,
     "completion_date": "2024-03-17 07:42:01",
-    "cost_estimate": 30.91,
-    "cost_actual": 77.64
+    "cost_estimate": 1137391,
+    "cost_actual": null,
+    "service_id": 12,
+    "service_code": "SVC-STR-002",
+    "service_name": "Structural Repair - Major",
+    "service_category": "Structural Repair",
+    "parts_list": [
+      {
+        "component_id": 199,
+        "part_number": "PN-10668",
+        "product_code": "SEN-1970",
+        "component_type": "sensor",
+        "manufacturer": "ATR",
+        "quantity": 1,
+        "unit_price": 58814,
+        "subtotal": 58814
+      },
+      {
+        "component_id": 162,
+        "part_number": "PN-42726",
+        "product_code": "AVI-6092",
+        "component_type": "avionics",
+        "manufacturer": "Rolls-Royce",
+        "quantity": 2,
+        "unit_price": 356712,
+        "subtotal": 713424
+      },
+      {
+        "component_id": 22,
+        "part_number": "PN-40812",
+        "product_code": "DOO-2960",
+        "component_type": "door",
+        "manufacturer": "Airbus",
+        "quantity": 2,
+        "unit_price": 58399,
+        "subtotal": 116798
+      }
+    ],
+    "cost_breakdown": {
+      "labor_rate": 125,
+      "labor_hours": 800,
+      "labor_cost": 100000,
+      "parts_cost": 889036,
+      "overhead_percentage": 15,
+      "overhead_cost": 148355.4,
+      "total_estimated": 1137391.4
+    }
   },
   {
     "id": 9,
@@ -201,10 +581,10 @@
     "short_description": "Routine for aircraft 25",
     "description": "Auto-generated work order 9 for testing MRO flows. Type: routine",
     "wo_type": "routine",
-    "ata_chapter": "85",
+    "ata_chapter": "24",
     "priority": "low",
     "planned_start": "2023-06-02 00:18:28",
-    "estimated_hours": 18.16,
+    "estimated_hours": 40,
     "required_parts": [
       1231,
       1373,
@@ -217,8 +597,83 @@
     "status": "open",
     "labor_hours": 2.97,
     "completion_date": null,
-    "cost_estimate": 1470.11,
-    "cost_actual": null
+    "cost_estimate": 1924683,
+    "cost_actual": null,
+    "service_id": 16,
+    "service_code": "SVC-ELE-001",
+    "service_name": "Electrical System Troubleshooting",
+    "service_category": "Electrical Systems",
+    "parts_list": [
+      {
+        "component_id": 31,
+        "part_number": "PN-42416",
+        "product_code": "HYD-8056",
+        "component_type": "hydraulics",
+        "manufacturer": "Bombardier",
+        "quantity": 1,
+        "unit_price": 54197,
+        "subtotal": 54197
+      },
+      {
+        "component_id": 173,
+        "part_number": "PN-39495",
+        "product_code": "WIR-2960",
+        "component_type": "wire_harness",
+        "manufacturer": "Embraer",
+        "quantity": 2,
+        "unit_price": 49883,
+        "subtotal": 99766
+      },
+      {
+        "component_id": 34,
+        "part_number": "PN-53386",
+        "product_code": "DOO-7165",
+        "component_type": "door",
+        "manufacturer": "Embraer",
+        "quantity": 2,
+        "unit_price": 77504,
+        "subtotal": 155008
+      },
+      {
+        "component_id": 166,
+        "part_number": "PN-47309",
+        "product_code": "DOO-4121",
+        "component_type": "door",
+        "manufacturer": "Bombardier",
+        "quantity": 3,
+        "unit_price": 59852,
+        "subtotal": 179556
+      },
+      {
+        "component_id": 174,
+        "part_number": "PN-47660",
+        "product_code": "DOO-6655",
+        "component_type": "door",
+        "manufacturer": "Boeing",
+        "quantity": 3,
+        "unit_price": 56781,
+        "subtotal": 170343
+      },
+      {
+        "component_id": 2,
+        "part_number": "PN-36870",
+        "product_code": "AVI-7446",
+        "component_type": "avionics",
+        "manufacturer": "CFM",
+        "quantity": 3,
+        "unit_price": 336589,
+        "subtotal": 1009767
+      }
+    ],
+    "cost_breakdown": {
+      "labor_rate": 125,
+      "labor_hours": 40,
+      "labor_cost": 5000,
+      "parts_cost": 1668637,
+      "overhead_percentage": 15,
+      "overhead_cost": 251045.55,
+      "total_estimated": 1924682.55
+    }
   },
   {
     "id": 10,
@@ -228,10 +683,10 @@
     "short_description": "Inspection for aircraft 7",
     "description": "Auto-generated work order 10 for testing MRO flows. Type: inspection",
     "wo_type": "inspection",
-    "ata_chapter": "97",
+    "ata_chapter": "71",
     "priority": "normal",
     "planned_start": "2023-10-03 14:39:31",
-    "estimated_hours": 5.97,
+    "estimated_hours": 280,
     "required_parts": [
       1240,
       1282,
@@ -241,8 +696,53 @@
     "status": "new",
     "labor_hours": 1.86,
     "completion_date": null,
-    "cost_estimate": 343.76,
-    "cost_actual": null
+    "cost_estimate": 3405037,
+    "cost_actual": null,
+    "service_id": 2,
+    "service_code": "SVC-ENG-002",
+    "service_name": "Engine Hot Section Inspection (HSI)",
+    "service_category": "Engine Maintenance",
+    "parts_list": [
+      {
+        "component_id": 40,
+        "part_number": "PN-15384",
+        "product_code": "APU-6299",
+        "component_type": "apu",
+        "manufacturer": "Rolls-Royce",
+        "quantity": 2,
+        "unit_price": 1346167,
+        "subtotal": 2692334
+      },
+      {
+        "component_id": 82,
+        "part_number": "PN-14299",
+        "product_code": "HYD-2867",
+        "component_type": "hydraulics",
+        "manufacturer": "Bombardier",
+        "quantity": 3,
+        "unit_price": 60388,
+        "subtotal": 181164
+      },
+      {
+        "component_id": 74,
+        "part_number": "PN-69479",
+        "product_code": "HYD-9624",
+        "component_type": "hydraulics",
+        "manufacturer": "Rolls-Royce",
+        "quantity": 1,
+        "unit_price": 52404,
+        "subtotal": 52404
+      }
+    ],
+    "cost_breakdown": {
+      "labor_rate": 125,
+      "labor_hours": 280,
+      "labor_cost": 35000,
+      "parts_cost": 2925902,
+      "overhead_percentage": 15,
+      "overhead_cost": 444135.3,
+      "total_estimated": 3405037.3
+    }
   },
   {
     "id": 11,
@@ -252,10 +752,10 @@
     "short_description": "A Check for aircraft 47",
     "description": "Auto-generated work order 11 for testing MRO flows. Type: a_check",
     "wo_type": "a_check",
-    "ata_chapter": "27",
+    "ata_chapter": "51-57",
     "priority": "high",
     "planned_start": "2024-02-12 18:41:59",
-    "estimated_hours": 19.22,
+    "estimated_hours": 800,
     "required_parts": [
       1108,
       1067,
@@ -266,8 +766,63 @@
     "status": "new",
     "labor_hours": 10.41,
     "completion_date": null,
-    "cost_estimate": 945.79,
-    "cost_actual": null
+    "cost_estimate": 2263164,
+    "cost_actual": null,
+    "service_id": 12,
+    "service_code": "SVC-STR-002",
+    "service_name": "Structural Repair - Major",
+    "service_category": "Structural Repair",
+    "parts_list": [
+      {
+        "component_id": 108,
+        "part_number": "PN-99904",
+        "product_code": "WIR-3729",
+        "component_type": "wire_harness",
+        "manufacturer": "Boeing",
+        "quantity": 3,
+        "unit_price": 47637,
+        "subtotal": 142911
+      },
+      {
+        "component_id": 67,
+        "part_number": "PN-56858",
+        "product_code": "HYD-4133",
+        "component_type": "hydraulics",
+        "manufacturer": "Boeing",
+        "quantity": 1,
+        "unit_price": 63690,
+        "subtotal": 63690
+      },
+      {
+        "component_id": 84,
+        "part_number": "PN-97336",
+        "product_code": "LAN-3177",
+        "component_type": "landing_gear",
+        "manufacturer": "Rolls-Royce",
+        "quantity": 2,
+        "unit_price": 743390,
+        "subtotal": 1486780
+      },
+      {
+        "component_id": 119,
+        "part_number": "PN-39177",
+        "product_code": "SEN-2815",
+        "component_type": "sensor",
+        "manufacturer": "CFM",
+        "quantity": 3,
+        "unit_price": 58196,
+        "subtotal": 174588
+      }
+    ],
+    "cost_breakdown": {
+      "labor_rate": 125,
+      "labor_hours": 800,
+      "labor_cost": 100000,
+      "parts_cost": 1867969,
+      "overhead_percentage": 15,
+      "overhead_cost": 295195.35,
+      "total_estimated": 2263164.35
+    }
   },
   {
     "id": 12,
@@ -277,17 +832,31 @@
     "short_description": "Inspection for aircraft 47",
     "description": "Auto-generated work order 12 for testing MRO flows. Type: inspection",
     "wo_type": "inspection",
-    "ata_chapter": "49",
+    "ata_chapter": "51-57",
     "priority": "high",
     "planned_start": "2023-09-19 09:59:11",
-    "estimated_hours": 0.58,
+    "estimated_hours": 16,
     "required_parts": [],
     "assigned_to": "Rina S.",
     "status": "progress",
     "labor_hours": 0.37,
     "completion_date": null,
-    "cost_estimate": 19.43,
-    "cost_actual": null
+    "cost_estimate": 2300,
+    "cost_actual": null,
+    "service_id": 15,
+    "service_code": "SVC-NDT-001",
+    "service_name": "Non-Destructive Testing (NDT)",
+    "service_category": "Inspection Services",
+    "parts_list": [],
+    "cost_breakdown": {
+      "labor_rate": 125,
+      "labor_hours": 16,
+      "labor_cost": 2000,
+      "parts_cost": 0,
+      "overhead_percentage": 15,
+      "overhead_cost": 300,
+      "total_estimated": 2300
+    }
   },
   {
     "id": 13,
@@ -297,10 +866,10 @@
     "short_description": "Routine for aircraft 33",
     "description": "Auto-generated work order 13 for testing MRO flows. Type: routine",
     "wo_type": "routine",
-    "ata_chapter": "11",
+    "ata_chapter": "51-57",
     "priority": "normal",
     "planned_start": "2024-07-26 22:56:07",
-    "estimated_hours": 5.35,
+    "estimated_hours": 800,
     "required_parts": [
       1223
     ],
@@ -308,8 +877,33 @@
     "status": "progress",
     "labor_hours": 0.69,
     "completion_date": null,
-    "cost_estimate": 530.26,
-    "cost_actual": null
+    "cost_estimate": 179598,
+    "cost_actual": null,
+    "service_id": 12,
+    "service_code": "SVC-STR-002",
+    "service_name": "Structural Repair - Major",
+    "service_category": "Structural Repair",
+    "parts_list": [
+      {
+        "component_id": 23,
+        "part_number": "PN-70807",
+        "product_code": "SEN-1908",
+        "component_type": "sensor",
+        "manufacturer": "Embraer",
+        "quantity": 1,
+        "unit_price": 56172,
+        "subtotal": 56172
+      }
+    ],
+    "cost_breakdown": {
+      "labor_rate": 125,
+      "labor_hours": 800,
+      "labor_cost": 100000,
+      "parts_cost": 56172,
+      "overhead_percentage": 15,
+      "overhead_cost": 23425.8,
+      "total_estimated": 179597.8
+    }
   },
   {
     "id": 14,
@@ -319,10 +913,10 @@
     "short_description": "Routine for aircraft 45",
     "description": "Auto-generated work order 14 for testing MRO flows. Type: routine",
     "wo_type": "routine",
-    "ata_chapter": "31",
+    "ata_chapter": "34",
     "priority": "normal",
     "planned_start": "2023-01-17 16:40:02",
-    "estimated_hours": 8.61,
+    "estimated_hours": 60,
     "required_parts": [
       1139
     ],
@@ -330,8 +924,33 @@
     "status": "cancelled",
     "labor_hours": 6.86,
     "completion_date": "2025-07-25 22:47:05",
-    "cost_estimate": 537.03,
-    "cost_actual": 950.11
+    "cost_estimate": 168395,
+    "cost_actual": null,
+    "service_id": 9,
+    "service_code": "SVC-AVI-002",
+    "service_name": "Avionics Component Repair",
+    "service_category": "Avionics",
+    "parts_list": [
+      {
+        "component_id": 139,
+        "part_number": "PN-64265",
+        "product_code": "HYD-3265",
+        "component_type": "hydraulics",
+        "manufacturer": "CFM",
+        "quantity": 3,
+        "unit_price": 46310,
+        "subtotal": 138930
+      }
+    ],
+    "cost_breakdown": {
+      "labor_rate": 125,
+      "labor_hours": 60,
+      "labor_cost": 7500,
+      "parts_cost": 138930,
+      "overhead_percentage": 15,
+      "overhead_cost": 21964.5,
+      "total_estimated": 168394.5
+    }
   },
   {
     "id": 15,
@@ -341,10 +960,10 @@
     "short_description": "Cabin for aircraft 4",
     "description": "Auto-generated work order 15 for testing MRO flows. Type: cabin",
     "wo_type": "cabin",
-    "ata_chapter": "66",
+    "ata_chapter": "24",
     "priority": "low",
     "planned_start": "2023-03-21 12:32:41",
-    "estimated_hours": 1.22,
+    "estimated_hours": 40,
     "required_parts": [
       1038,
       1141,
@@ -355,8 +974,63 @@
     "status": "open",
     "labor_hours": 0.24,
     "completion_date": null,
-    "cost_estimate": 52.25,
-    "cost_actual": null
+    "cost_estimate": 4102873,
+    "cost_actual": null,
+    "service_id": 16,
+    "service_code": "SVC-ELE-001",
+    "service_name": "Electrical System Troubleshooting",
+    "service_category": "Electrical Systems",
+    "parts_list": [
+      {
+        "component_id": 38,
+        "part_number": "PN-44985",
+        "product_code": "LAN-7929",
+        "component_type": "landing_gear",
+        "manufacturer": "Bombardier",
+        "quantity": 2,
+        "unit_price": 763684,
+        "subtotal": 1527368
+      },
+      {
+        "component_id": 141,
+        "part_number": "PN-95260",
+        "product_code": "WIR-1980",
+        "component_type": "wire_harness",
+        "manufacturer": "Pratt & Whitney",
+        "quantity": 3,
+        "unit_price": 76152,
+        "subtotal": 228456
+      },
+      {
+        "component_id": 78,
+        "part_number": "PN-82274",
+        "product_code": "PUM-2847",
+        "component_type": "pump",
+        "manufacturer": "ATR",
+        "quantity": 2,
+        "unit_price": 61967,
+        "subtotal": 123934
+      },
+      {
+        "component_id": 196,
+        "part_number": "PN-18490",
+        "product_code": "LAN-1313",
+        "component_type": "landing_gear",
+        "manufacturer": "Pratt & Whitney",
+        "quantity": 3,
+        "unit_price": 560986,
+        "subtotal": 1682958
+      }
+    ],
+    "cost_breakdown": {
+      "labor_rate": 125,
+      "labor_hours": 40,
+      "labor_cost": 5000,
+      "parts_cost": 3562716,
+      "overhead_percentage": 15,
+      "overhead_cost": 535157.4,
+      "total_estimated": 4102873.4
+    }
   },
   {
     "id": 16,
@@ -366,10 +1040,10 @@
     "short_description": "Cabin for aircraft 24",
     "description": "Auto-generated work order 16 for testing MRO flows. Type: cabin",
     "wo_type": "cabin",
-    "ata_chapter": "68",
+    "ata_chapter": "24",
     "priority": "normal",
     "planned_start": "2024-09-05 18:57:22",
-    "estimated_hours": 14.96,
+    "estimated_hours": 40,
     "required_parts": [
       1163,
       1010,
@@ -380,8 +1054,63 @@
     "status": "new",
     "labor_hours": 4.92,
     "completion_date": null,
-    "cost_estimate": 1086.64,
-    "cost_actual": null
+    "cost_estimate": 1543650,
+    "cost_actual": null,
+    "service_id": 16,
+    "service_code": "SVC-ELE-001",
+    "service_name": "Electrical System Troubleshooting",
+    "service_category": "Electrical Systems",
+    "parts_list": [
+      {
+        "component_id": 163,
+        "part_number": "PN-18937",
+        "product_code": "AVI-2664",
+        "component_type": "avionics",
+        "manufacturer": "Rolls-Royce",
+        "quantity": 3,
+        "unit_price": 290654,
+        "subtotal": 871962
+      },
+      {
+        "component_id": 10,
+        "part_number": "PN-91453",
+        "product_code": "SEN-3399",
+        "component_type": "sensor",
+        "manufacturer": "Pratt & Whitney",
+        "quantity": 3,
+        "unit_price": 76706,
+        "subtotal": 230118
+      },
+      {
+        "component_id": 123,
+        "part_number": "PN-75895",
+        "product_code": "DOO-6978",
+        "component_type": "door",
+        "manufacturer": "Airbus",
+        "quantity": 2,
+        "unit_price": 52771,
+        "subtotal": 105542
+      },
+      {
+        "component_id": 66,
+        "part_number": "PN-94207",
+        "product_code": "ACT-7652",
+        "component_type": "actuator",
+        "manufacturer": "Boeing",
+        "quantity": 2,
+        "unit_price": 64841,
+        "subtotal": 129682
+      }
+    ],
+    "cost_breakdown": {
+      "labor_rate": 125,
+      "labor_hours": 40,
+      "labor_cost": 5000,
+      "parts_cost": 1337304,
+      "overhead_percentage": 15,
+      "overhead_cost": 201345.6,
+      "total_estimated": 1543649.6
+    }
   },
   {
     "id": 17,
@@ -391,10 +1120,10 @@
     "short_description": "Engine Task for aircraft 18",
     "description": "Auto-generated work order 17 for testing MRO flows. Type: engine_task",
     "wo_type": "engine_task",
-    "ata_chapter": "46",
+    "ata_chapter": "71",
     "priority": "high",
     "planned_start": "2024-05-15 11:22:14",
-    "estimated_hours": 11.77,
+    "estimated_hours": 1200,
     "required_parts": [
       1145
     ],
@@ -402,8 +1131,33 @@
     "status": "done",
     "labor_hours": 11.49,
     "completion_date": "2025-02-15 11:04:16",
-    "cost_estimate": 625.71,
-    "cost_actual": 676.51
+    "cost_estimate": 2101868,
+    "cost_actual": null,
+    "service_id": 1,
+    "service_code": "SVC-ENG-001",
+    "service_name": "Engine Overhaul - CFM56",
+    "service_category": "Engine Maintenance",
+    "parts_list": [
+      {
+        "component_id": 145,
+        "part_number": "PN-39079",
+        "product_code": "LAN-4433",
+        "component_type": "landing_gear",
+        "manufacturer": "Bombardier",
+        "quantity": 3,
+        "unit_price": 559237,
+        "subtotal": 1677711
+      }
+    ],
+    "cost_breakdown": {
+      "labor_rate": 125,
+      "labor_hours": 1200,
+      "labor_cost": 150000,
+      "parts_cost": 1677711,
+      "overhead_percentage": 15,
+      "overhead_cost": 274156.64999999997,
+      "total_estimated": 2101867.65
+    }
   },
   {
     "id": 18,
@@ -413,10 +1167,10 @@
     "short_description": "Inspection for aircraft 6",
     "description": "Auto-generated work order 18 for testing MRO flows. Type: inspection",
     "wo_type": "inspection",
-    "ata_chapter": "25",
+    "ata_chapter": "05",
     "priority": "high",
     "planned_start": "2025-08-05 08:36:32",
-    "estimated_hours": 8.08,
+    "estimated_hours": 18000,
     "required_parts": [
       1295,
       1249,
@@ -428,8 +1182,73 @@
     "status": "new",
     "labor_hours": 7.26,
     "completion_date": null,
-    "cost_estimate": 567.5,
-    "cost_actual": null
+    "cost_estimate": 13243237,
+    "cost_actual": null,
+    "service_id": 7,
+    "service_code": "SVC-CHK-D",
+    "service_name": "D-Check (Heavy Structural)",
+    "service_category": "Heavy Maintenance",
+    "parts_list": [
+      {
+        "component_id": 95,
+        "part_number": "PN-40207",
+        "product_code": "APU-4106",
+        "component_type": "apu",
+        "manufacturer": "CFM",
+        "quantity": 2,
+        "unit_price": 1564193,
+        "subtotal": 3128386
+      },
+      {
+        "component_id": 49,
+        "part_number": "PN-70340",
+        "product_code": "WIR-5216",
+        "component_type": "wire_harness",
+        "manufacturer": "Embraer",
+        "quantity": 1,
+        "unit_price": 59052,
+        "subtotal": 59052
+      },
+      {
+        "component_id": 1,
+        "part_number": "PN-13587",
+        "product_code": "APU-7088",
+        "component_type": "apu",
+        "manufacturer": "Pratt & Whitney",
+        "quantity": 3,
+        "unit_price": 1418181,
+        "subtotal": 4254543
+      },
+      {
+        "component_id": 183,
+        "part_number": "PN-61422",
+        "product_code": "ACT-6421",
+        "component_type": "actuator",
+        "manufacturer": "Bombardier",
+        "quantity": 2,
+        "unit_price": 61716,
+        "subtotal": 123432
+      },
+      {
+        "component_id": 44,
+        "part_number": "PN-58767",
+        "product_code": "LAN-2892",
+        "component_type": "landing_gear",
+        "manufacturer": "Pratt & Whitney",
+        "quantity": 3,
+        "unit_price": 566815,
+        "subtotal": 1700445
+      }
+    ],
+    "cost_breakdown": {
+      "labor_rate": 125,
+      "labor_hours": 18000,
+      "labor_cost": 2250000,
+      "parts_cost": 9265858,
+      "overhead_percentage": 15,
+      "overhead_cost": 1727378.7,
+      "total_estimated": 13243236.7
+    }
   },
   {
     "id": 19,
@@ -439,10 +1258,10 @@
     "short_description": "Engine Task for aircraft 6",
     "description": "Auto-generated work order 19 for testing MRO flows. Type: engine_task",
     "wo_type": "engine_task",
-    "ata_chapter": "55",
+    "ata_chapter": "51-57",
     "priority": "AOG",
     "planned_start": "2023-06-02 21:26:54",
-    "estimated_hours": 75.02,
+    "estimated_hours": 16,
     "required_parts": [
       1086,
       1396
@@ -451,8 +1270,43 @@
     "status": "done",
     "labor_hours": 24.16,
     "completion_date": "2024-03-31 09:02:55",
-    "cost_estimate": 3481.37,
-    "cost_actual": 2432.04
+    "cost_estimate": 2091066,
+    "cost_actual": null,
+    "service_id": 15,
+    "service_code": "SVC-NDT-001",
+    "service_name": "Non-Destructive Testing (NDT)",
+    "service_category": "Inspection Services",
+    "parts_list": [
+      {
+        "component_id": 86,
+        "part_number": "PN-71605",
+        "product_code": "DOO-2836",
+        "component_type": "door",
+        "manufacturer": "Boeing",
+        "quantity": 2,
+        "unit_price": 66680,
+        "subtotal": 133360
+      },
+      {
+        "component_id": 196,
+        "part_number": "PN-18490",
+        "product_code": "LAN-1313",
+        "component_type": "landing_gear",
+        "manufacturer": "Pratt & Whitney",
+        "quantity": 3,
+        "unit_price": 560986,
+        "subtotal": 1682958
+      }
+    ],
+    "cost_breakdown": {
+      "labor_rate": 125,
+      "labor_hours": 16,
+      "labor_cost": 2000,
+      "parts_cost": 1816318,
+      "overhead_percentage": 15,
+      "overhead_cost": 272747.7,
+      "total_estimated": 2091065.7
+    }
   },
   {
     "id": 20,
@@ -462,10 +1316,10 @@
     "short_description": "Non Routine for aircraft 37",
     "description": "Auto-generated work order 20 for testing MRO flows. Type: non_routine",
     "wo_type": "non_routine",
-    "ata_chapter": "89",
+    "ata_chapter": "51-57",
     "priority": "high",
     "planned_start": "2023-07-29 05:55:34",
-    "estimated_hours": 10.77,
+    "estimated_hours": 120,
     "required_parts": [
       1150,
       1100,
@@ -477,8 +1331,73 @@
     "status": "progress",
     "labor_hours": 1.19,
     "completion_date": null,
-    "cost_estimate": 724.27,
-    "cost_actual": null
+    "cost_estimate": 13670628,
+    "cost_actual": null,
+    "service_id": 29,
+    "service_code": "SVC-COM-001",
+    "service_name": "Composite Repair",
+    "service_category": "Composite Materials",
+    "parts_list": [
+      {
+        "component_id": 150,
+        "part_number": "PN-85205",
+        "product_code": "LAN-2586",
+        "component_type": "landing_gear",
+        "manufacturer": "Bombardier",
+        "quantity": 3,
+        "unit_price": 538156,
+        "subtotal": 1614468
+      },
+      {
+        "component_id": 100,
+        "part_number": "PN-90068",
+        "product_code": "PUM-9735",
+        "component_type": "pump",
+        "manufacturer": "Boeing",
+        "quantity": 3,
+        "unit_price": 53741,
+        "subtotal": 161223
+      },
+      {
+        "component_id": 192,
+        "part_number": "PN-33083",
+        "product_code": "SEN-8519",
+        "component_type": "sensor",
+        "manufacturer": "Bombardier",
+        "quantity": 1,
+        "unit_price": 55306,
+        "subtotal": 55306
+      },
+      {
+        "component_id": 189,
+        "part_number": "PN-91279",
+        "product_code": "APU-2461",
+        "component_type": "apu",
+        "manufacturer": "Embraer",
+        "quantity": 1,
+        "unit_price": 1479250,
+        "subtotal": 1479250
+      },
+      {
+        "component_id": 155,
+        "part_number": "PN-11222",
+        "product_code": "ENG-2857",
+        "component_type": "engine",
+        "manufacturer": "Boeing",
+        "quantity": 1,
+        "unit_price": 8562256,
+        "subtotal": 8562256
+      }
+    ],
+    "cost_breakdown": {
+      "labor_rate": 125,
+      "labor_hours": 120,
+      "labor_cost": 15000,
+      "parts_cost": 11872503,
+      "overhead_percentage": 15,
+      "overhead_cost": 1783125.45,
+      "total_estimated": 13670628.45
+    }
   },
   {
     "id": 21,
@@ -488,17 +1407,31 @@
     "short_description": "C Check for aircraft 5",
     "description": "Auto-generated work order 21 for testing MRO flows. Type: c_check",
     "wo_type": "c_check",
-    "ata_chapter": "54",
+    "ata_chapter": "24",
     "priority": "normal",
     "planned_start": "2023-05-07 17:42:20",
-    "estimated_hours": 31.59,
+    "estimated_hours": 40,
     "required_parts": [],
     "assigned_to": "Rama Yusuf",
     "status": "new",
     "labor_hours": 24.69,
     "completion_date": null,
-    "cost_estimate": 3333.33,
-    "cost_actual": null
+    "cost_estimate": 5750,
+    "cost_actual": null,
+    "service_id": 16,
+    "service_code": "SVC-ELE-001",
+    "service_name": "Electrical System Troubleshooting",
+    "service_category": "Electrical Systems",
+    "parts_list": [],
+    "cost_breakdown": {
+      "labor_rate": 125,
+      "labor_hours": 40,
+      "labor_cost": 5000,
+      "parts_cost": 0,
+      "overhead_percentage": 15,
+      "overhead_cost": 750,
+      "total_estimated": 5750
+    }
   },
   {
     "id": 22,
@@ -508,10 +1441,10 @@
     "short_description": "Inspection for aircraft 5",
     "description": "Auto-generated work order 22 for testing MRO flows. Type: inspection",
     "wo_type": "inspection",
-    "ata_chapter": "51",
+    "ata_chapter": "71",
     "priority": "low",
     "planned_start": "2023-03-16 00:25:39",
-    "estimated_hours": 10.24,
+    "estimated_hours": 280,
     "required_parts": [
       1285,
       1276
@@ -520,8 +1453,43 @@
     "status": "new",
     "labor_hours": 5.5,
     "completion_date": null,
-    "cost_estimate": 852.71,
-    "cost_actual": null
+    "cost_estimate": 2912380,
+    "cost_actual": null,
+    "service_id": 2,
+    "service_code": "SVC-ENG-002",
+    "service_name": "Engine Hot Section Inspection (HSI)",
+    "service_category": "Engine Maintenance",
+    "parts_list": [
+      {
+        "component_id": 85,
+        "part_number": "PN-26596",
+        "product_code": "AVI-6654",
+        "component_type": "avionics",
+        "manufacturer": "Bombardier",
+        "quantity": 2,
+        "unit_price": 393554,
+        "subtotal": 787108
+      },
+      {
+        "component_id": 76,
+        "part_number": "PN-98444",
+        "product_code": "LAN-7751",
+        "component_type": "landing_gear",
+        "manufacturer": "ATR",
+        "quantity": 3,
+        "unit_price": 570132,
+        "subtotal": 1710396
+      }
+    ],
+    "cost_breakdown": {
+      "labor_rate": 125,
+      "labor_hours": 280,
+      "labor_cost": 35000,
+      "parts_cost": 2497504,
+      "overhead_percentage": 15,
+      "overhead_cost": 379875.6,
+      "total_estimated": 2912379.6
+    }
   },
   {
     "id": 23,
@@ -531,10 +1499,10 @@
     "short_description": "A Check for aircraft 29",
     "description": "Auto-generated work order 23 for testing MRO flows. Type: a_check",
     "wo_type": "a_check",
-    "ata_chapter": "38",
+    "ata_chapter": "51-57",
     "priority": "low",
     "planned_start": "2024-04-28 10:24:19",
-    "estimated_hours": 3.32,
+    "estimated_hours": 120,
     "required_parts": [
       1189,
       1320,
@@ -547,8 +1515,83 @@
     "status": "new",
     "labor_hours": 0.02,
     "completion_date": null,
-    "cost_estimate": 232.76,
-    "cost_actual": null
+    "cost_estimate": 12698113,
+    "cost_actual": null,
+    "service_id": 11,
+    "service_code": "SVC-STR-001",
+    "service_name": "Structural Repair - Minor",
+    "service_category": "Structural Repair",
+    "parts_list": [
+      {
+        "component_id": 189,
+        "part_number": "PN-91279",
+        "product_code": "APU-2461",
+        "component_type": "apu",
+        "manufacturer": "Embraer",
+        "quantity": 3,
+        "unit_price": 1479250,
+        "subtotal": 4437750
+      },
+      {
+        "component_id": 120,
+        "part_number": "PN-69441",
+        "product_code": "LAN-9478",
+        "component_type": "landing_gear",
+        "manufacturer": "Embraer",
+        "quantity": 3,
+        "unit_price": 746033,
+        "subtotal": 2238099
+      },
+      {
+        "component_id": 145,
+        "part_number": "PN-39079",
+        "product_code": "LAN-4433",
+        "component_type": "landing_gear",
+        "manufacturer": "Bombardier",
+        "quantity": 1,
+        "unit_price": 559237,
+        "subtotal": 559237
+      },
+      {
+        "component_id": 13,
+        "part_number": "PN-71923",
+        "product_code": "LAN-7693",
+        "component_type": "landing_gear",
+        "manufacturer": "Bombardier",
+        "quantity": 3,
+        "unit_price": 753030,
+        "subtotal": 2259090
+      },
+      {
+        "component_id": 48,
+        "part_number": "PN-28337",
+        "product_code": "LAN-9611",
+        "component_type": "landing_gear",
+        "manufacturer": "CFM",
+        "quantity": 3,
+        "unit_price": 449907,
+        "subtotal": 1349721
+      },
+      {
+        "component_id": 79,
+        "part_number": "PN-89924",
+        "product_code": "DOO-9801",
+        "component_type": "door",
+        "manufacturer": "Embraer",
+        "quantity": 3,
+        "unit_price": 60980,
+        "subtotal": 182940
+      }
+    ],
+    "cost_breakdown": {
+      "labor_rate": 125,
+      "labor_hours": 120,
+      "labor_cost": 15000,
+      "parts_cost": 11026837,
+      "overhead_percentage": 15,
+      "overhead_cost": 1656275.55,
+      "total_estimated": 12698112.55
+    }
   },
   {
     "id": 24,
@@ -558,10 +1601,10 @@
     "short_description": "Inspection for aircraft 11",
     "description": "Auto-generated work order 24 for testing MRO flows. Type: inspection",
     "wo_type": "inspection",
-    "ata_chapter": "97",
+    "ata_chapter": "25",
     "priority": "high",
     "planned_start": "2023-07-01 17:46:52",
-    "estimated_hours": 2.9,
+    "estimated_hours": 40,
     "required_parts": [
       1093
     ],
@@ -569,8 +1612,33 @@
     "status": "cancelled",
     "labor_hours": 1.94,
     "completion_date": "2025-05-05 19:13:21",
-    "cost_estimate": 221.49,
-    "cost_actual": 94.64
+    "cost_estimate": 1075119,
+    "cost_actual": null,
+    "service_id": 27,
+    "service_code": "SVC-CAB-001",
+    "service_name": "Emergency Equipment Inspection",
+    "service_category": "Safety Equipment",
+    "parts_list": [
+      {
+        "component_id": 93,
+        "part_number": "PN-61937",
+        "product_code": "AVI-5413",
+        "component_type": "avionics",
+        "manufacturer": "Airbus",
+        "quantity": 3,
+        "unit_price": 309962,
+        "subtotal": 929886
+      }
+    ],
+    "cost_breakdown": {
+      "labor_rate": 125,
+      "labor_hours": 40,
+      "labor_cost": 5000,
+      "parts_cost": 929886,
+      "overhead_percentage": 15,
+      "overhead_cost": 140232.9,
+      "total_estimated": 1075118.9
+    }
   },
   {
     "id": 25,
@@ -580,10 +1648,10 @@
     "short_description": "Structural for aircraft 7",
     "description": "Auto-generated work order 25 for testing MRO flows. Type: structural",
     "wo_type": "structural",
-    "ata_chapter": "58",
+    "ata_chapter": "51-57",
     "priority": "AOG",
     "planned_start": "2025-08-11 15:58:58",
-    "estimated_hours": 7.66,
+    "estimated_hours": 120,
     "required_parts": [
       1326,
       1086
@@ -592,8 +1660,43 @@
     "status": "new",
     "labor_hours": 6.5,
     "completion_date": null,
-    "cost_estimate": 767.02,
-    "cost_actual": null
+    "cost_estimate": 393346,
+    "cost_actual": null,
+    "service_id": 11,
+    "service_code": "SVC-STR-001",
+    "service_name": "Structural Repair - Minor",
+    "service_category": "Structural Repair",
+    "parts_list": [
+      {
+        "component_id": 126,
+        "part_number": "PN-95963",
+        "product_code": "ACT-4331",
+        "component_type": "actuator",
+        "manufacturer": "Embraer",
+        "quantity": 3,
+        "unit_price": 64560,
+        "subtotal": 193680
+      },
+      {
+        "component_id": 86,
+        "part_number": "PN-71605",
+        "product_code": "DOO-2836",
+        "component_type": "door",
+        "manufacturer": "Boeing",
+        "quantity": 2,
+        "unit_price": 66680,
+        "subtotal": 133360
+      }
+    ],
+    "cost_breakdown": {
+      "labor_rate": 125,
+      "labor_hours": 120,
+      "labor_cost": 15000,
+      "parts_cost": 327040,
+      "overhead_percentage": 15,
+      "overhead_cost": 51306,
+      "total_estimated": 393346
+    }
   },
   {
     "id": 26,
@@ -603,17 +1706,31 @@
     "short_description": "Structural for aircraft 8",
     "description": "Auto-generated work order 26 for testing MRO flows. Type: structural",
     "wo_type": "structural",
-    "ata_chapter": "82",
+    "ata_chapter": "51-57",
     "priority": "normal",
     "planned_start": "2024-12-15 02:57:55",
-    "estimated_hours": 14.92,
+    "estimated_hours": 120,
     "required_parts": [],
     "assigned_to": "Yusuf Hakim",
     "status": "new",
     "labor_hours": 14.43,
     "completion_date": null,
-    "cost_estimate": 739.34,
-    "cost_actual": null
+    "cost_estimate": 17250,
+    "cost_actual": null,
+    "service_id": 29,
+    "service_code": "SVC-COM-001",
+    "service_name": "Composite Repair",
+    "service_category": "Composite Materials",
+    "parts_list": [],
+    "cost_breakdown": {
+      "labor_rate": 125,
+      "labor_hours": 120,
+      "labor_cost": 15000,
+      "parts_cost": 0,
+      "overhead_percentage": 15,
+      "overhead_cost": 2250,
+      "total_estimated": 17250
+    }
   },
   {
     "id": 27,
@@ -623,10 +1740,10 @@
     "short_description": "Non Routine for aircraft 39",
     "description": "Auto-generated work order 27 for testing MRO flows. Type: non_routine",
     "wo_type": "non_routine",
-    "ata_chapter": "13",
+    "ata_chapter": "51-57",
     "priority": "high",
     "planned_start": "2025-12-11 18:39:57",
-    "estimated_hours": 14.03,
+    "estimated_hours": 120,
     "required_parts": [
       1221,
       1068,
@@ -639,8 +1756,83 @@
     "status": "open",
     "labor_hours": 6.71,
     "completion_date": null,
-    "cost_estimate": 997.66,
-    "cost_actual": null
+    "cost_estimate": 11658908,
+    "cost_actual": null,
+    "service_id": 11,
+    "service_code": "SVC-STR-001",
+    "service_name": "Structural Repair - Minor",
+    "service_category": "Structural Repair",
+    "parts_list": [
+      {
+        "component_id": 21,
+        "part_number": "PN-88761",
+        "product_code": "PUM-7068",
+        "component_type": "pump",
+        "manufacturer": "CFM",
+        "quantity": 1,
+        "unit_price": 70617,
+        "subtotal": 70617
+      },
+      {
+        "component_id": 68,
+        "part_number": "PN-21147",
+        "product_code": "ENG-2483",
+        "component_type": "engine",
+        "manufacturer": "Pratt & Whitney",
+        "quantity": 1,
+        "unit_price": 7794010,
+        "subtotal": 7794010
+      },
+      {
+        "component_id": 25,
+        "part_number": "PN-43589",
+        "product_code": "HYD-7147",
+        "component_type": "hydraulics",
+        "manufacturer": "Embraer",
+        "quantity": 2,
+        "unit_price": 65288,
+        "subtotal": 130576
+      },
+      {
+        "component_id": 38,
+        "part_number": "PN-44985",
+        "product_code": "LAN-7929",
+        "component_type": "landing_gear",
+        "manufacturer": "Bombardier",
+        "quantity": 1,
+        "unit_price": 763684,
+        "subtotal": 763684
+      },
+      {
+        "component_id": 190,
+        "part_number": "PN-58924",
+        "product_code": "APU-4775",
+        "component_type": "apu",
+        "manufacturer": "Airbus",
+        "quantity": 1,
+        "unit_price": 1249556,
+        "subtotal": 1249556
+      },
+      {
+        "component_id": 61,
+        "part_number": "PN-45415",
+        "product_code": "PUM-8410",
+        "component_type": "pump",
+        "manufacturer": "Embraer",
+        "quantity": 2,
+        "unit_price": 57369,
+        "subtotal": 114738
+      }
+    ],
+    "cost_breakdown": {
+      "labor_rate": 125,
+      "labor_hours": 120,
+      "labor_cost": 15000,
+      "parts_cost": 10123181,
+      "overhead_percentage": 15,
+      "overhead_cost": 1520727.15,
+      "total_estimated": 11658908.15
+    }
   },
   {
     "id": 28,
@@ -650,10 +1842,10 @@
     "short_description": "Engine Task for aircraft 9",
     "description": "Auto-generated work order 28 for testing MRO flows. Type: engine_task",
     "wo_type": "engine_task",
-    "ata_chapter": "87",
+    "ata_chapter": "32",
     "priority": "normal",
     "planned_start": "2024-01-30 12:07:30",
-    "estimated_hours": 77.22,
+    "estimated_hours": 32,
     "required_parts": [
       1268
     ],
@@ -661,8 +1853,33 @@
     "status": "cancelled",
     "labor_hours": 11.32,
     "completion_date": "2025-01-07 01:19:29",
-    "cost_estimate": 8836.04,
-    "cost_actual": 3624.55
+    "cost_estimate": 17930823,
+    "cost_actual": null,
+    "service_id": 21,
+    "service_code": "SVC-WHL-001",
+    "service_name": "Wheel & Brake Overhaul",
+    "service_category": "Landing Gear",
+    "parts_list": [
+      {
+        "component_id": 68,
+        "part_number": "PN-21147",
+        "product_code": "ENG-2483",
+        "component_type": "engine",
+        "manufacturer": "Pratt & Whitney",
+        "quantity": 2,
+        "unit_price": 7794010,
+        "subtotal": 15588020
+      }
+    ],
+    "cost_breakdown": {
+      "labor_rate": 125,
+      "labor_hours": 32,
+      "labor_cost": 4000,
+      "parts_cost": 15588020,
+      "overhead_percentage": 15,
+      "overhead_cost": 2338803,
+      "total_estimated": 17930823
+    }
   },
   {
     "id": 29,
@@ -672,10 +1889,10 @@
     "short_description": "Cabin for aircraft 21",
     "description": "Auto-generated work order 29 for testing MRO flows. Type: cabin",
     "wo_type": "cabin",
-    "ata_chapter": "71",
+    "ata_chapter": "51-57",
     "priority": "AOG",
     "planned_start": "2025-01-05 22:18:29",
-    "estimated_hours": 19.59,
+    "estimated_hours": 800,
     "required_parts": [
       1327,
       1136,
@@ -688,8 +1905,83 @@
     "status": "done",
     "labor_hours": 9.81,
     "completion_date": "2025-07-04 07:21:05",
-    "cost_estimate": 1681.58,
-    "cost_actual": 1334.47
+    "cost_estimate": 36078894,
+    "cost_actual": null,
+    "service_id": 12,
+    "service_code": "SVC-STR-002",
+    "service_name": "Structural Repair - Major",
+    "service_category": "Structural Repair",
+    "parts_list": [
+      {
+        "component_id": 127,
+        "part_number": "PN-56605",
+        "product_code": "DOO-1931",
+        "component_type": "door",
+        "manufacturer": "CFM",
+        "quantity": 1,
+        "unit_price": 64083,
+        "subtotal": 64083
+      },
+      {
+        "component_id": 136,
+        "part_number": "PN-81480",
+        "product_code": "AVI-7038",
+        "component_type": "avionics",
+        "manufacturer": "Boeing",
+        "quantity": 2,
+        "unit_price": 319411,
+        "subtotal": 638822
+      },
+      {
+        "component_id": 31,
+        "part_number": "PN-42416",
+        "product_code": "HYD-8056",
+        "component_type": "hydraulics",
+        "manufacturer": "Bombardier",
+        "quantity": 1,
+        "unit_price": 54197,
+        "subtotal": 54197
+      },
+      {
+        "component_id": 41,
+        "part_number": "PN-86924",
+        "product_code": "ENG-6914",
+        "component_type": "engine",
+        "manufacturer": "Pratt & Whitney",
+        "quantity": 3,
+        "unit_price": 10107091,
+        "subtotal": 30321273
+      },
+      {
+        "component_id": 122,
+        "part_number": "PN-62452",
+        "product_code": "DOO-1291",
+        "component_type": "door",
+        "manufacturer": "Airbus",
+        "quantity": 2,
+        "unit_price": 66972,
+        "subtotal": 133944
+      },
+      {
+        "component_id": 132,
+        "part_number": "PN-34293",
+        "product_code": "DOO-3780",
+        "component_type": "door",
+        "manufacturer": "Embraer",
+        "quantity": 1,
+        "unit_price": 60632,
+        "subtotal": 60632
+      }
+    ],
+    "cost_breakdown": {
+      "labor_rate": 125,
+      "labor_hours": 800,
+      "labor_cost": 100000,
+      "parts_cost": 31272951,
+      "overhead_percentage": 15,
+      "overhead_cost": 4705942.649999999,
+      "total_estimated": 36078893.65
+    }
   },
   {
     "id": 30,
@@ -699,10 +1991,10 @@
     "short_description": "Inspection for aircraft 49",
     "description": "Auto-generated work order 30 for testing MRO flows. Type: inspection",
     "wo_type": "inspection",
-    "ata_chapter": "11",
+    "ata_chapter": "71",
     "priority": "AOG",
     "planned_start": "2025-11-25 04:23:45",
-    "estimated_hours": 22.79,
+    "estimated_hours": 280,
     "required_parts": [
       1297,
       1123,
@@ -715,8 +2007,83 @@
     "status": "done",
     "labor_hours": 15.38,
     "completion_date": "2024-05-08 00:14:46",
-    "cost_estimate": 1289.83,
-    "cost_actual": 2126.8
+    "cost_estimate": 58669282,
+    "cost_actual": null,
+    "service_id": 2,
+    "service_code": "SVC-ENG-002",
+    "service_name": "Engine Hot Section Inspection (HSI)",
+    "service_category": "Engine Maintenance",
+    "parts_list": [
+      {
+        "component_id": 97,
+        "part_number": "PN-87712",
+        "product_code": "ENG-6030",
+        "component_type": "engine",
+        "manufacturer": "Bombardier",
+        "quantity": 3,
+        "unit_price": 8988032,
+        "subtotal": 26964096
+      },
+      {
+        "component_id": 123,
+        "part_number": "PN-75895",
+        "product_code": "DOO-6978",
+        "component_type": "door",
+        "manufacturer": "Airbus",
+        "quantity": 3,
+        "unit_price": 52771,
+        "subtotal": 158313
+      },
+      {
+        "component_id": 172,
+        "part_number": "PN-60072",
+        "product_code": "AVI-4715",
+        "component_type": "avionics",
+        "manufacturer": "Airbus",
+        "quantity": 1,
+        "unit_price": 275257,
+        "subtotal": 275257
+      },
+      {
+        "component_id": 95,
+        "part_number": "PN-40207",
+        "product_code": "APU-4106",
+        "component_type": "apu",
+        "manufacturer": "CFM",
+        "quantity": 1,
+        "unit_price": 1564193,
+        "subtotal": 1564193
+      },
+      {
+        "component_id": 101,
+        "part_number": "PN-95353",
+        "product_code": "ENG-3277",
+        "component_type": "engine",
+        "manufacturer": "CFM",
+        "quantity": 2,
+        "unit_price": 10951056,
+        "subtotal": 21902112
+      },
+      {
+        "component_id": 80,
+        "part_number": "PN-18181",
+        "product_code": "PUM-3943",
+        "component_type": "pump",
+        "manufacturer": "Pratt & Whitney",
+        "quantity": 2,
+        "unit_price": 58898,
+        "subtotal": 117796
+      }
+    ],
+    "cost_breakdown": {
+      "labor_rate": 125,
+      "labor_hours": 280,
+      "labor_cost": 35000,
+      "parts_cost": 50981767,
+      "overhead_percentage": 15,
+      "overhead_cost": 7652515.05,
+      "total_estimated": 58669282.05
+    }
   },
   {
     "id": 31,
@@ -726,17 +2093,31 @@
     "short_description": "Cabin for aircraft 24",
     "description": "Auto-generated work order 31 for testing MRO flows. Type: cabin",
     "wo_type": "cabin",
-    "ata_chapter": "91",
+    "ata_chapter": "34",
     "priority": "high",
     "planned_start": "2026-01-04 01:41:49",
-    "estimated_hours": 0.85,
+    "estimated_hours": 60,
     "required_parts": [],
     "assigned_to": "Andi Prasetyo",
     "status": "cancelled",
     "labor_hours": 0.59,
     "completion_date": "2024-03-08 09:47:37",
-    "cost_estimate": 32.67,
-    "cost_actual": 92.87
+    "cost_estimate": 8625,
+    "cost_actual": null,
+    "service_id": 9,
+    "service_code": "SVC-AVI-002",
+    "service_name": "Avionics Component Repair",
+    "service_category": "Avionics",
+    "parts_list": [],
+    "cost_breakdown": {
+      "labor_rate": 125,
+      "labor_hours": 60,
+      "labor_cost": 7500,
+      "parts_cost": 0,
+      "overhead_percentage": 15,
+      "overhead_cost": 1125,
+      "total_estimated": 8625
+    }
   },
   {
     "id": 32,
@@ -746,10 +2127,10 @@
     "short_description": "C Check for aircraft 33",
     "description": "Auto-generated work order 32 for testing MRO flows. Type: c_check",
     "wo_type": "c_check",
-    "ata_chapter": "55",
+    "ata_chapter": "51-57",
     "priority": "normal",
     "planned_start": "2025-11-01 08:51:04",
-    "estimated_hours": 62.88,
+    "estimated_hours": 120,
     "required_parts": [
       1191,
       1224
@@ -758,8 +2139,43 @@
     "status": "open",
     "labor_hours": 56.34,
     "completion_date": null,
-    "cost_estimate": 5157.16,
-    "cost_actual": null
+    "cost_estimate": 4954241,
+    "cost_actual": null,
+    "service_id": 11,
+    "service_code": "SVC-STR-001",
+    "service_name": "Structural Repair - Minor",
+    "service_category": "Structural Repair",
+    "parts_list": [
+      {
+        "component_id": 191,
+        "part_number": "PN-13200",
+        "product_code": "APU-8520",
+        "component_type": "apu",
+        "manufacturer": "Bombardier",
+        "quantity": 3,
+        "unit_price": 1361236,
+        "subtotal": 4083708
+      },
+      {
+        "component_id": 24,
+        "part_number": "PN-84279",
+        "product_code": "PUM-9118",
+        "component_type": "pump",
+        "manufacturer": "Bombardier",
+        "quantity": 3,
+        "unit_price": 69776,
+        "subtotal": 209328
+      }
+    ],
+    "cost_breakdown": {
+      "labor_rate": 125,
+      "labor_hours": 120,
+      "labor_cost": 15000,
+      "parts_cost": 4293036,
+      "overhead_percentage": 15,
+      "overhead_cost": 646205.4,
+      "total_estimated": 4954241.4
+    }
   },
   {
     "id": 33,
@@ -769,10 +2185,10 @@
     "short_description": "C Check for aircraft 24",
     "description": "Auto-generated work order 33 for testing MRO flows. Type: c_check",
     "wo_type": "c_check",
-    "ata_chapter": "76",
+    "ata_chapter": "51-57",
     "priority": "normal",
     "planned_start": "2025-10-27 01:50:15",
-    "estimated_hours": 93.97,
+    "estimated_hours": 120,
     "required_parts": [
       1066,
       1109,
@@ -783,8 +2199,63 @@
     "status": "cancelled",
     "labor_hours": 38.55,
     "completion_date": "2024-03-03 17:10:44",
-    "cost_estimate": 5011.52,
-    "cost_actual": 3722.03
+    "cost_estimate": 1318330,
+    "cost_actual": null,
+    "service_id": 29,
+    "service_code": "SVC-COM-001",
+    "service_name": "Composite Repair",
+    "service_category": "Composite Materials",
+    "parts_list": [
+      {
+        "component_id": 66,
+        "part_number": "PN-94207",
+        "product_code": "ACT-7652",
+        "component_type": "actuator",
+        "manufacturer": "Boeing",
+        "quantity": 1,
+        "unit_price": 64841,
+        "subtotal": 64841
+      },
+      {
+        "component_id": 109,
+        "part_number": "PN-24764",
+        "product_code": "LAN-2166",
+        "component_type": "landing_gear",
+        "manufacturer": "Bombardier",
+        "quantity": 1,
+        "unit_price": 572713,
+        "subtotal": 572713
+      },
+      {
+        "component_id": 148,
+        "part_number": "PN-91918",
+        "product_code": "AVI-1197",
+        "component_type": "avionics",
+        "manufacturer": "Boeing",
+        "quantity": 1,
+        "unit_price": 310169,
+        "subtotal": 310169
+      },
+      {
+        "component_id": 77,
+        "part_number": "PN-74956",
+        "product_code": "HYD-5547",
+        "component_type": "hydraulics",
+        "manufacturer": "Boeing",
+        "quantity": 3,
+        "unit_price": 61217,
+        "subtotal": 183651
+      }
+    ],
+    "cost_breakdown": {
+      "labor_rate": 125,
+      "labor_hours": 120,
+      "labor_cost": 15000,
+      "parts_cost": 1131374,
+      "overhead_percentage": 15,
+      "overhead_cost": 171956.1,
+      "total_estimated": 1318330.1
+    }
   },
   {
     "id": 34,
@@ -794,10 +2265,10 @@
     "short_description": "Engine Task for aircraft 18",
     "description": "Auto-generated work order 34 for testing MRO flows. Type: engine_task",
     "wo_type": "engine_task",
-    "ata_chapter": "58",
+    "ata_chapter": "71",
     "priority": "high",
     "planned_start": "2025-03-10 01:04:33",
-    "estimated_hours": 88.53,
+    "estimated_hours": 1200,
     "required_parts": [
       1142,
       1217,
@@ -810,8 +2281,83 @@
     "status": "open",
     "labor_hours": 7.74,
     "completion_date": null,
-    "cost_estimate": 9250.53,
-    "cost_actual": null
+    "cost_estimate": 37556998,
+    "cost_actual": null,
+    "service_id": 1,
+    "service_code": "SVC-ENG-001",
+    "service_name": "Engine Overhaul - CFM56",
+    "service_category": "Engine Maintenance",
+    "parts_list": [
+      {
+        "component_id": 142,
+        "part_number": "PN-12954",
+        "product_code": "LAN-5679",
+        "component_type": "landing_gear",
+        "manufacturer": "ATR",
+        "quantity": 3,
+        "unit_price": 560011,
+        "subtotal": 1680033
+      },
+      {
+        "component_id": 17,
+        "part_number": "PN-12715",
+        "product_code": "HYD-3312",
+        "component_type": "hydraulics",
+        "manufacturer": "Airbus",
+        "quantity": 3,
+        "unit_price": 66614,
+        "subtotal": 199842
+      },
+      {
+        "component_id": 65,
+        "part_number": "PN-95537",
+        "product_code": "ENG-1501",
+        "component_type": "engine",
+        "manufacturer": "CFM",
+        "quantity": 1,
+        "unit_price": 10174314,
+        "subtotal": 10174314
+      },
+      {
+        "component_id": 147,
+        "part_number": "PN-91617",
+        "product_code": "ENG-1922",
+        "component_type": "engine",
+        "manufacturer": "Boeing",
+        "quantity": 2,
+        "unit_price": 10041117,
+        "subtotal": 20082234
+      },
+      {
+        "component_id": 10,
+        "part_number": "PN-91453",
+        "product_code": "SEN-3399",
+        "component_type": "sensor",
+        "manufacturer": "Pratt & Whitney",
+        "quantity": 2,
+        "unit_price": 76706,
+        "subtotal": 153412
+      },
+      {
+        "component_id": 194,
+        "part_number": "PN-84606",
+        "product_code": "ACT-8093",
+        "component_type": "actuator",
+        "manufacturer": "Bombardier",
+        "quantity": 3,
+        "unit_price": 72808,
+        "subtotal": 218424
+      }
+    ],
+    "cost_breakdown": {
+      "labor_rate": 125,
+      "labor_hours": 1200,
+      "labor_cost": 150000,
+      "parts_cost": 32508259,
+      "overhead_percentage": 15,
+      "overhead_cost": 4898738.85,
+      "total_estimated": 37556997.85
+    }
   },
   {
     "id": 35,
@@ -821,17 +2367,31 @@
     "short_description": "Structural for aircraft 20",
     "description": "Auto-generated work order 35 for testing MRO flows. Type: structural",
     "wo_type": "structural",
-    "ata_chapter": "95",
+    "ata_chapter": "51-57",
     "priority": "high",
     "planned_start": "2023-02-23 03:11:33",
-    "estimated_hours": 16.12,
+    "estimated_hours": 120,
     "required_parts": [],
     "assigned_to": "Andi Prasetyo",
     "status": "open",
     "labor_hours": 9.43,
     "completion_date": null,
-    "cost_estimate": 1098.12,
-    "cost_actual": null
+    "cost_estimate": 17250,
+    "cost_actual": null,
+    "service_id": 11,
+    "service_code": "SVC-STR-001",
+    "service_name": "Structural Repair - Minor",
+    "service_category": "Structural Repair",
+    "parts_list": [],
+    "cost_breakdown": {
+      "labor_rate": 125,
+      "labor_hours": 120,
+      "labor_cost": 15000,
+      "parts_cost": 0,
+      "overhead_percentage": 15,
+      "overhead_cost": 2250,
+      "total_estimated": 17250
+    }
   },
   {
     "id": 36,
@@ -841,10 +2401,10 @@
     "short_description": "Repair for aircraft 43",
     "description": "Auto-generated work order 36 for testing MRO flows. Type: repair",
     "wo_type": "repair",
-    "ata_chapter": "84",
+    "ata_chapter": "24",
     "priority": "low",
     "planned_start": "2025-10-14 06:02:06",
-    "estimated_hours": 22.28,
+    "estimated_hours": 40,
     "required_parts": [
       1344,
       1318,
@@ -857,8 +2417,83 @@
     "status": "done",
     "labor_hours": 17.85,
     "completion_date": "2025-12-14 20:43:15",
-    "cost_estimate": 1093.41,
-    "cost_actual": 813.48
+    "cost_estimate": 10488008,
+    "cost_actual": null,
+    "service_id": 16,
+    "service_code": "SVC-ELE-001",
+    "service_name": "Electrical System Troubleshooting",
+    "service_category": "Electrical Systems",
+    "parts_list": [
+      {
+        "component_id": 144,
+        "part_number": "PN-28709",
+        "product_code": "ACT-2722",
+        "component_type": "actuator",
+        "manufacturer": "Boeing",
+        "quantity": 1,
+        "unit_price": 78752,
+        "subtotal": 78752
+      },
+      {
+        "component_id": 118,
+        "part_number": "PN-82320",
+        "product_code": "LAN-9201",
+        "component_type": "landing_gear",
+        "manufacturer": "CFM",
+        "quantity": 1,
+        "unit_price": 508135,
+        "subtotal": 508135
+      },
+      {
+        "component_id": 162,
+        "part_number": "PN-42726",
+        "product_code": "AVI-6092",
+        "component_type": "avionics",
+        "manufacturer": "Rolls-Royce",
+        "quantity": 2,
+        "unit_price": 356712,
+        "subtotal": 713424
+      },
+      {
+        "component_id": 28,
+        "part_number": "PN-89794",
+        "product_code": "SEN-8681",
+        "component_type": "sensor",
+        "manufacturer": "Boeing",
+        "quantity": 2,
+        "unit_price": 75104,
+        "subtotal": 150208
+      },
+      {
+        "component_id": 87,
+        "part_number": "PN-11067",
+        "product_code": "HYD-6546",
+        "component_type": "hydraulics",
+        "manufacturer": "Boeing",
+        "quantity": 2,
+        "unit_price": 51957,
+        "subtotal": 103914
+      },
+      {
+        "component_id": 53,
+        "part_number": "PN-35373",
+        "product_code": "ENG-5330",
+        "component_type": "engine",
+        "manufacturer": "Boeing",
+        "quantity": 1,
+        "unit_price": 7560574,
+        "subtotal": 7560574
+      }
+    ],
+    "cost_breakdown": {
+      "labor_rate": 125,
+      "labor_hours": 40,
+      "labor_cost": 5000,
+      "parts_cost": 9115007,
+      "overhead_percentage": 15,
+      "overhead_cost": 1368001.05,
+      "total_estimated": 10488008.05
+    }
   },
   {
     "id": 37,
@@ -868,10 +2503,10 @@
     "short_description": "Structural for aircraft 12",
     "description": "Auto-generated work order 37 for testing MRO flows. Type: structural",
     "wo_type": "structural",
-    "ata_chapter": "98",
+    "ata_chapter": "34",
     "priority": "high",
     "planned_start": "2023-09-15 13:17:36",
-    "estimated_hours": 12.92,
+    "estimated_hours": 60,
     "required_parts": [
       1174,
       1322,
@@ -883,8 +2518,73 @@
     "status": "open",
     "labor_hours": 11.69,
     "completion_date": null,
-    "cost_estimate": 653.19,
-    "cost_actual": null
+    "cost_estimate": 836572,
+    "cost_actual": null,
+    "service_id": 9,
+    "service_code": "SVC-AVI-002",
+    "service_name": "Avionics Component Repair",
+    "service_category": "Avionics",
+    "parts_list": [
+      {
+        "component_id": 174,
+        "part_number": "PN-47660",
+        "product_code": "DOO-6655",
+        "component_type": "door",
+        "manufacturer": "Boeing",
+        "quantity": 2,
+        "unit_price": 56781,
+        "subtotal": 113562
+      },
+      {
+        "component_id": 122,
+        "part_number": "PN-62452",
+        "product_code": "DOO-1291",
+        "component_type": "door",
+        "manufacturer": "Airbus",
+        "quantity": 3,
+        "unit_price": 66972,
+        "subtotal": 200916
+      },
+      {
+        "component_id": 181,
+        "part_number": "PN-46889",
+        "product_code": "SEN-9686",
+        "component_type": "sensor",
+        "manufacturer": "Pratt & Whitney",
+        "quantity": 1,
+        "unit_price": 63578,
+        "subtotal": 63578
+      },
+      {
+        "component_id": 127,
+        "part_number": "PN-56605",
+        "product_code": "DOO-1931",
+        "component_type": "door",
+        "manufacturer": "CFM",
+        "quantity": 3,
+        "unit_price": 64083,
+        "subtotal": 192249
+      },
+      {
+        "component_id": 173,
+        "part_number": "PN-39495",
+        "product_code": "WIR-2960",
+        "component_type": "wire_harness",
+        "manufacturer": "Embraer",
+        "quantity": 3,
+        "unit_price": 49883,
+        "subtotal": 149649
+      }
+    ],
+    "cost_breakdown": {
+      "labor_rate": 125,
+      "labor_hours": 60,
+      "labor_cost": 7500,
+      "parts_cost": 719954,
+      "overhead_percentage": 15,
+      "overhead_cost": 109118.09999999999,
+      "total_estimated": 836572.1
+    }
   },
   {
     "id": 38,
@@ -894,10 +2594,10 @@
     "short_description": "Non Routine for aircraft 19",
     "description": "Auto-generated work order 38 for testing MRO flows. Type: non_routine",
     "wo_type": "non_routine",
-    "ata_chapter": "84",
+    "ata_chapter": "24",
     "priority": "AOG",
     "planned_start": "2025-10-20 19:29:27",
-    "estimated_hours": 4.52,
+    "estimated_hours": 40,
     "required_parts": [
       1071,
       1149,
@@ -907,8 +2607,53 @@
     "status": "done",
     "labor_hours": 1.96,
     "completion_date": "2025-06-26 20:39:10",
-    "cost_estimate": 213.78,
-    "cost_actual": 575.22
+    "cost_estimate": 36555309,
+    "cost_actual": null,
+    "service_id": 16,
+    "service_code": "SVC-ELE-001",
+    "service_name": "Electrical System Troubleshooting",
+    "service_category": "Electrical Systems",
+    "parts_list": [
+      {
+        "component_id": 71,
+        "part_number": "PN-74490",
+        "product_code": "ENG-4677",
+        "component_type": "engine",
+        "manufacturer": "Bombardier",
+        "quantity": 3,
+        "unit_price": 9284527,
+        "subtotal": 27853581
+      },
+      {
+        "component_id": 149,
+        "part_number": "PN-24303",
+        "product_code": "APU-9667",
+        "component_type": "apu",
+        "manufacturer": "Boeing",
+        "quantity": 2,
+        "unit_price": 1492832,
+        "subtotal": 2985664
+      },
+      {
+        "component_id": 88,
+        "part_number": "PN-63962",
+        "product_code": "LAN-5140",
+        "component_type": "landing_gear",
+        "manufacturer": "ATR",
+        "quantity": 2,
+        "unit_price": 471490,
+        "subtotal": 942980
+      }
+    ],
+    "cost_breakdown": {
+      "labor_rate": 125,
+      "labor_hours": 40,
+      "labor_cost": 5000,
+      "parts_cost": 31782225,
+      "overhead_percentage": 15,
+      "overhead_cost": 4768083.75,
+      "total_estimated": 36555308.75
+    }
   },
   {
     "id": 39,
@@ -918,10 +2663,10 @@
     "short_description": "C Check for aircraft 3",
     "description": "Auto-generated work order 39 for testing MRO flows. Type: c_check",
     "wo_type": "c_check",
-    "ata_chapter": "53",
+    "ata_chapter": "34",
     "priority": "AOG",
     "planned_start": "2024-02-11 19:59:30",
-    "estimated_hours": 24.63,
+    "estimated_hours": 60,
     "required_parts": [
       1388
     ],
@@ -929,8 +2674,33 @@
     "status": "cancelled",
     "labor_hours": 9.85,
     "completion_date": "2024-09-22 19:37:44",
-    "cost_estimate": 914.2,
-    "cost_actual": 1338.3
+    "cost_estimate": 140907,
+    "cost_actual": null,
+    "service_id": 9,
+    "service_code": "SVC-AVI-002",
+    "service_name": "Avionics Component Repair",
+    "service_category": "Avionics",
+    "parts_list": [
+      {
+        "component_id": 188,
+        "part_number": "PN-41055",
+        "product_code": "HYD-2043",
+        "component_type": "hydraulics",
+        "manufacturer": "Boeing",
+        "quantity": 2,
+        "unit_price": 57514,
+        "subtotal": 115028
+      }
+    ],
+    "cost_breakdown": {
+      "labor_rate": 125,
+      "labor_hours": 60,
+      "labor_cost": 7500,
+      "parts_cost": 115028,
+      "overhead_percentage": 15,
+      "overhead_cost": 18379.2,
+      "total_estimated": 140907.2
+    }
   },
   {
     "id": 40,
@@ -940,17 +2710,31 @@
     "short_description": "Routine for aircraft 22",
     "description": "Auto-generated work order 40 for testing MRO flows. Type: routine",
     "wo_type": "routine",
-    "ata_chapter": "12",
+    "ata_chapter": "34",
     "priority": "AOG",
     "planned_start": "2024-07-13 15:28:25",
-    "estimated_hours": 5.99,
+    "estimated_hours": 60,
     "required_parts": [],
     "assigned_to": "Andi Prasetyo",
     "status": "done",
     "labor_hours": 3.03,
     "completion_date": "2024-03-18 16:43:19",
-    "cost_estimate": 457.97,
-    "cost_actual": 265.05
+    "cost_estimate": 8625,
+    "cost_actual": null,
+    "service_id": 9,
+    "service_code": "SVC-AVI-002",
+    "service_name": "Avionics Component Repair",
+    "service_category": "Avionics",
+    "parts_list": [],
+    "cost_breakdown": {
+      "labor_rate": 125,
+      "labor_hours": 60,
+      "labor_cost": 7500,
+      "parts_cost": 0,
+      "overhead_percentage": 15,
+      "overhead_cost": 1125,
+      "total_estimated": 8625
+    }
   },
   {
     "id": 41,
@@ -960,10 +2744,10 @@
     "short_description": "Repair for aircraft 24",
     "description": "Auto-generated work order 41 for testing MRO flows. Type: repair",
     "wo_type": "repair",
-    "ata_chapter": "48",
+    "ata_chapter": "51-57",
     "priority": "AOG",
     "planned_start": "2025-04-22 14:52:10",
-    "estimated_hours": 21.13,
+    "estimated_hours": 120,
     "required_parts": [
       1248,
       1000,
@@ -976,8 +2760,83 @@
     "status": "new",
     "labor_hours": 20.08,
     "completion_date": null,
-    "cost_estimate": 935.08,
-    "cost_actual": null
+    "cost_estimate": 8418555,
+    "cost_actual": null,
+    "service_id": 11,
+    "service_code": "SVC-STR-001",
+    "service_name": "Structural Repair - Minor",
+    "service_category": "Structural Repair",
+    "parts_list": [
+      {
+        "component_id": 48,
+        "part_number": "PN-28337",
+        "product_code": "LAN-9611",
+        "component_type": "landing_gear",
+        "manufacturer": "CFM",
+        "quantity": 2,
+        "unit_price": 449907,
+        "subtotal": 899814
+      },
+      {
+        "component_id": 200,
+        "part_number": "PN-44521",
+        "product_code": "LAN-5649",
+        "component_type": "landing_gear",
+        "manufacturer": "Bombardier",
+        "quantity": 3,
+        "unit_price": 711740,
+        "subtotal": 2135220
+      },
+      {
+        "component_id": 67,
+        "part_number": "PN-56858",
+        "product_code": "HYD-4133",
+        "component_type": "hydraulics",
+        "manufacturer": "Boeing",
+        "quantity": 3,
+        "unit_price": 63690,
+        "subtotal": 191070
+      },
+      {
+        "component_id": 114,
+        "part_number": "PN-12104",
+        "product_code": "AVI-2852",
+        "component_type": "avionics",
+        "manufacturer": "Rolls-Royce",
+        "quantity": 3,
+        "unit_price": 353937,
+        "subtotal": 1061811
+      },
+      {
+        "component_id": 46,
+        "part_number": "PN-32073",
+        "product_code": "AVI-9980",
+        "component_type": "avionics",
+        "manufacturer": "Embraer",
+        "quantity": 2,
+        "unit_price": 259228,
+        "subtotal": 518456
+      },
+      {
+        "component_id": 190,
+        "part_number": "PN-58924",
+        "product_code": "APU-4775",
+        "component_type": "apu",
+        "manufacturer": "Airbus",
+        "quantity": 2,
+        "unit_price": 1249556,
+        "subtotal": 2499112
+      }
+    ],
+    "cost_breakdown": {
+      "labor_rate": 125,
+      "labor_hours": 120,
+      "labor_cost": 15000,
+      "parts_cost": 7305483,
+      "overhead_percentage": 15,
+      "overhead_cost": 1098072.45,
+      "total_estimated": 8418555.45
+    }
   },
   {
     "id": 42,
@@ -987,10 +2846,10 @@
     "short_description": "Routine for aircraft 47",
     "description": "Auto-generated work order 42 for testing MRO flows. Type: routine",
     "wo_type": "routine",
-    "ata_chapter": "64",
+    "ata_chapter": "51-57",
     "priority": "normal",
     "planned_start": "2024-11-22 18:38:29",
-    "estimated_hours": 1.14,
+    "estimated_hours": 120,
     "required_parts": [
       1032,
       1105,
@@ -1002,8 +2861,73 @@
     "status": "cancelled",
     "labor_hours": 0.89,
     "completion_date": "2024-08-12 08:36:57",
-    "cost_estimate": 136.37,
-    "cost_actual": 105.46
+    "cost_estimate": 7328955,
+    "cost_actual": null,
+    "service_id": 11,
+    "service_code": "SVC-STR-001",
+    "service_name": "Structural Repair - Minor",
+    "service_category": "Structural Repair",
+    "parts_list": [
+      {
+        "component_id": 32,
+        "part_number": "PN-32831",
+        "product_code": "LAN-4764",
+        "component_type": "landing_gear",
+        "manufacturer": "Boeing",
+        "quantity": 3,
+        "unit_price": 730813,
+        "subtotal": 2192439
+      },
+      {
+        "component_id": 105,
+        "part_number": "PN-18877",
+        "product_code": "PUM-9795",
+        "component_type": "pump",
+        "manufacturer": "Airbus",
+        "quantity": 2,
+        "unit_price": 64702,
+        "subtotal": 129404
+      },
+      {
+        "component_id": 21,
+        "part_number": "PN-88761",
+        "product_code": "PUM-7068",
+        "component_type": "pump",
+        "manufacturer": "CFM",
+        "quantity": 1,
+        "unit_price": 70617,
+        "subtotal": 70617
+      },
+      {
+        "component_id": 12,
+        "part_number": "PN-29105",
+        "product_code": "APU-9594",
+        "component_type": "apu",
+        "manufacturer": "Airbus",
+        "quantity": 2,
+        "unit_price": 1907712,
+        "subtotal": 3815424
+      },
+      {
+        "component_id": 167,
+        "part_number": "PN-54968",
+        "product_code": "DOO-5500",
+        "component_type": "door",
+        "manufacturer": "Boeing",
+        "quantity": 3,
+        "unit_price": 50040,
+        "subtotal": 150120
+      }
+    ],
+    "cost_breakdown": {
+      "labor_rate": 125,
+      "labor_hours": 120,
+      "labor_cost": 15000,
+      "parts_cost": 6358004,
+      "overhead_percentage": 15,
+      "overhead_cost": 955950.6,
+      "total_estimated": 7328954.6
+    }
   },
   {
     "id": 43,
@@ -1013,10 +2937,10 @@
     "short_description": "Structural for aircraft 41",
     "description": "Auto-generated work order 43 for testing MRO flows. Type: structural",
     "wo_type": "structural",
-    "ata_chapter": "13",
+    "ata_chapter": "51-57",
     "priority": "normal",
     "planned_start": "2025-01-07 15:23:28",
-    "estimated_hours": 20.85,
+    "estimated_hours": 120,
     "required_parts": [
       1134,
       1111,
@@ -1026,8 +2950,53 @@
     "status": "new",
     "labor_hours": 4.63,
     "completion_date": null,
-    "cost_estimate": 2109.72,
-    "cost_actual": null
+    "cost_estimate": 359692,
+    "cost_actual": null,
+    "service_id": 29,
+    "service_code": "SVC-COM-001",
+    "service_name": "Composite Repair",
+    "service_category": "Composite Materials",
+    "parts_list": [
+      {
+        "component_id": 134,
+        "part_number": "PN-80519",
+        "product_code": "SEN-7825",
+        "component_type": "sensor",
+        "manufacturer": "ATR",
+        "quantity": 1,
+        "unit_price": 74218,
+        "subtotal": 74218
+      },
+      {
+        "component_id": 111,
+        "part_number": "PN-69255",
+        "product_code": "ACT-6226",
+        "component_type": "actuator",
+        "manufacturer": "CFM",
+        "quantity": 2,
+        "unit_price": 59008,
+        "subtotal": 118016
+      },
+      {
+        "component_id": 123,
+        "part_number": "PN-75895",
+        "product_code": "DOO-6978",
+        "component_type": "door",
+        "manufacturer": "Airbus",
+        "quantity": 2,
+        "unit_price": 52771,
+        "subtotal": 105542
+      }
+    ],
+    "cost_breakdown": {
+      "labor_rate": 125,
+      "labor_hours": 120,
+      "labor_cost": 15000,
+      "parts_cost": 297776,
+      "overhead_percentage": 15,
+      "overhead_cost": 46916.4,
+      "total_estimated": 359692.4
+    }
   },
   {
     "id": 44,
@@ -1037,10 +3006,10 @@
     "short_description": "Non Routine for aircraft 10",
     "description": "Auto-generated work order 44 for testing MRO flows. Type: non_routine",
     "wo_type": "non_routine",
-    "ata_chapter": "67",
+    "ata_chapter": "51-57",
     "priority": "high",
     "planned_start": "2024-04-27 15:35:02",
-    "estimated_hours": 17.65,
+    "estimated_hours": 800,
     "required_parts": [
       1082,
       1126,
@@ -1051,8 +3020,63 @@
     "status": "cancelled",
     "labor_hours": 15.52,
     "completion_date": "2023-04-19 06:54:28",
-    "cost_estimate": 1126.33,
-    "cost_actual": 1365.85
+    "cost_estimate": 1682735,
+    "cost_actual": null,
+    "service_id": 12,
+    "service_code": "SVC-STR-002",
+    "service_name": "Structural Repair - Major",
+    "service_category": "Structural Repair",
+    "parts_list": [
+      {
+        "component_id": 82,
+        "part_number": "PN-14299",
+        "product_code": "HYD-2867",
+        "component_type": "hydraulics",
+        "manufacturer": "Bombardier",
+        "quantity": 2,
+        "unit_price": 60388,
+        "subtotal": 120776
+      },
+      {
+        "component_id": 126,
+        "part_number": "PN-95963",
+        "product_code": "ACT-4331",
+        "component_type": "actuator",
+        "manufacturer": "Embraer",
+        "quantity": 1,
+        "unit_price": 64560,
+        "subtotal": 64560
+      },
+      {
+        "component_id": 142,
+        "part_number": "PN-12954",
+        "product_code": "LAN-5679",
+        "component_type": "landing_gear",
+        "manufacturer": "ATR",
+        "quantity": 2,
+        "unit_price": 560011,
+        "subtotal": 1120022
+      },
+      {
+        "component_id": 63,
+        "part_number": "PN-55582",
+        "product_code": "HYD-9043",
+        "component_type": "hydraulics",
+        "manufacturer": "Embraer",
+        "quantity": 1,
+        "unit_price": 57890,
+        "subtotal": 57890
+      }
+    ],
+    "cost_breakdown": {
+      "labor_rate": 125,
+      "labor_hours": 800,
+      "labor_cost": 100000,
+      "parts_cost": 1363248,
+      "overhead_percentage": 15,
+      "overhead_cost": 219487.19999999998,
+      "total_estimated": 1682735.2
+    }
   },
   {
     "id": 45,
@@ -1062,10 +3086,10 @@
     "short_description": "C Check for aircraft 18",
     "description": "Auto-generated work order 45 for testing MRO flows. Type: c_check",
     "wo_type": "c_check",
-    "ata_chapter": "99",
+    "ata_chapter": "51-57",
     "priority": "high",
     "planned_start": "2023-04-28 22:14:09",
-    "estimated_hours": 53.5,
+    "estimated_hours": 120,
     "required_parts": [
       1339,
       1289,
@@ -1077,8 +3101,73 @@
     "status": "done",
     "labor_hours": 48.97,
     "completion_date": "2023-05-16 08:03:44",
-    "cost_estimate": 2490.7,
-    "cost_actual": 5704.88
+    "cost_estimate": 3485786,
+    "cost_actual": null,
+    "service_id": 11,
+    "service_code": "SVC-STR-001",
+    "service_name": "Structural Repair - Minor",
+    "service_category": "Structural Repair",
+    "parts_list": [
+      {
+        "component_id": 139,
+        "part_number": "PN-64265",
+        "product_code": "HYD-3265",
+        "component_type": "hydraulics",
+        "manufacturer": "CFM",
+        "quantity": 3,
+        "unit_price": 46310,
+        "subtotal": 138930
+      },
+      {
+        "component_id": 89,
+        "part_number": "PN-70354",
+        "product_code": "LAN-6017",
+        "component_type": "landing_gear",
+        "manufacturer": "Bombardier",
+        "quantity": 2,
+        "unit_price": 781474,
+        "subtotal": 1562948
+      },
+      {
+        "component_id": 17,
+        "part_number": "PN-12715",
+        "product_code": "HYD-3312",
+        "component_type": "hydraulics",
+        "manufacturer": "Airbus",
+        "quantity": 2,
+        "unit_price": 66614,
+        "subtotal": 133228
+      },
+      {
+        "component_id": 35,
+        "part_number": "PN-95825",
+        "product_code": "WIR-2556",
+        "component_type": "wire_harness",
+        "manufacturer": "Airbus",
+        "quantity": 2,
+        "unit_price": 55438,
+        "subtotal": 110876
+      },
+      {
+        "component_id": 162,
+        "part_number": "PN-42726",
+        "product_code": "AVI-6092",
+        "component_type": "avionics",
+        "manufacturer": "Rolls-Royce",
+        "quantity": 3,
+        "unit_price": 356712,
+        "subtotal": 1070136
+      }
+    ],
+    "cost_breakdown": {
+      "labor_rate": 125,
+      "labor_hours": 120,
+      "labor_cost": 15000,
+      "parts_cost": 3016118,
+      "overhead_percentage": 15,
+      "overhead_cost": 454667.7,
+      "total_estimated": 3485785.7
+    }
   },
   {
     "id": 46,
@@ -1088,10 +3177,10 @@
     "short_description": "Cabin for aircraft 6",
     "description": "Auto-generated work order 46 for testing MRO flows. Type: cabin",
     "wo_type": "cabin",
-    "ata_chapter": "51",
+    "ata_chapter": "51-57",
     "priority": "normal",
     "planned_start": "2023-11-09 02:50:21",
-    "estimated_hours": 14.17,
+    "estimated_hours": 120,
     "required_parts": [
       1046,
       1397,
@@ -1104,8 +3193,83 @@
     "status": "progress",
     "labor_hours": 10.43,
     "completion_date": null,
-    "cost_estimate": 1599.02,
-    "cost_actual": null
+    "cost_estimate": 1712709,
+    "cost_actual": null,
+    "service_id": 11,
+    "service_code": "SVC-STR-001",
+    "service_name": "Structural Repair - Minor",
+    "service_category": "Structural Repair",
+    "parts_list": [
+      {
+        "component_id": 46,
+        "part_number": "PN-32073",
+        "product_code": "AVI-9980",
+        "component_type": "avionics",
+        "manufacturer": "Embraer",
+        "quantity": 2,
+        "unit_price": 259228,
+        "subtotal": 518456
+      },
+      {
+        "component_id": 197,
+        "part_number": "PN-24360",
+        "product_code": "ACT-2558",
+        "component_type": "actuator",
+        "manufacturer": "Boeing",
+        "quantity": 1,
+        "unit_price": 52028,
+        "subtotal": 52028
+      },
+      {
+        "component_id": 103,
+        "part_number": "PN-73751",
+        "product_code": "AVI-6459",
+        "component_type": "avionics",
+        "manufacturer": "Rolls-Royce",
+        "quantity": 2,
+        "unit_price": 291820,
+        "subtotal": 583640
+      },
+      {
+        "component_id": 82,
+        "part_number": "PN-14299",
+        "product_code": "HYD-2867",
+        "component_type": "hydraulics",
+        "manufacturer": "Bombardier",
+        "quantity": 3,
+        "unit_price": 60388,
+        "subtotal": 181164
+      },
+      {
+        "component_id": 94,
+        "part_number": "PN-15967",
+        "product_code": "ACT-4321",
+        "component_type": "actuator",
+        "manufacturer": "CFM",
+        "quantity": 1,
+        "unit_price": 69548,
+        "subtotal": 69548
+      },
+      {
+        "component_id": 177,
+        "part_number": "PN-85626",
+        "product_code": "WIR-7285",
+        "component_type": "wire_harness",
+        "manufacturer": "Pratt & Whitney",
+        "quantity": 1,
+        "unit_price": 69476,
+        "subtotal": 69476
+      }
+    ],
+    "cost_breakdown": {
+      "labor_rate": 125,
+      "labor_hours": 120,
+      "labor_cost": 15000,
+      "parts_cost": 1474312,
+      "overhead_percentage": 15,
+      "overhead_cost": 223396.8,
+      "total_estimated": 1712708.8
+    }
   },
   {
     "id": 47,
@@ -1115,10 +3279,10 @@
     "short_description": "Engine Task for aircraft 21",
     "description": "Auto-generated work order 47 for testing MRO flows. Type: engine_task",
     "wo_type": "engine_task",
-    "ata_chapter": "45",
+    "ata_chapter": "49",
     "priority": "AOG",
     "planned_start": "2023-03-19 00:01:37",
-    "estimated_hours": 28.66,
+    "estimated_hours": 450,
     "required_parts": [
       1332,
       1056,
@@ -1129,8 +3293,63 @@
     "status": "done",
     "labor_hours": 0.94,
     "completion_date": "2023-01-18 11:47:20",
-    "cost_estimate": 1600.7,
-    "cost_actual": 2632.73
+    "cost_estimate": 13983626,
+    "cost_actual": null,
+    "service_id": 4,
+    "service_code": "SVC-APU-001",
+    "service_name": "APU Overhaul - APS3200",
+    "service_category": "APU Maintenance",
+    "parts_list": [
+      {
+        "component_id": 132,
+        "part_number": "PN-34293",
+        "product_code": "DOO-3780",
+        "component_type": "door",
+        "manufacturer": "Embraer",
+        "quantity": 2,
+        "unit_price": 60632,
+        "subtotal": 121264
+      },
+      {
+        "component_id": 56,
+        "part_number": "PN-80017",
+        "product_code": "LAN-8027",
+        "component_type": "landing_gear",
+        "manufacturer": "Pratt & Whitney",
+        "quantity": 1,
+        "unit_price": 579634,
+        "subtotal": 579634
+      },
+      {
+        "component_id": 200,
+        "part_number": "PN-44521",
+        "product_code": "LAN-5649",
+        "component_type": "landing_gear",
+        "manufacturer": "Bombardier",
+        "quantity": 2,
+        "unit_price": 711740,
+        "subtotal": 1423480
+      },
+      {
+        "component_id": 99,
+        "part_number": "PN-56641",
+        "product_code": "ENG-8905",
+        "component_type": "engine",
+        "manufacturer": "Embraer",
+        "quantity": 1,
+        "unit_price": 9979047,
+        "subtotal": 9979047
+      }
+    ],
+    "cost_breakdown": {
+      "labor_rate": 125,
+      "labor_hours": 450,
+      "labor_cost": 56250,
+      "parts_cost": 12103425,
+      "overhead_percentage": 15,
+      "overhead_cost": 1823951.25,
+      "total_estimated": 13983626.25
+    }
   },
   {
     "id": 48,
@@ -1140,10 +3359,10 @@
     "short_description": "Structural for aircraft 4",
     "description": "Auto-generated work order 48 for testing MRO flows. Type: structural",
     "wo_type": "structural",
-    "ata_chapter": "73",
+    "ata_chapter": "51-57",
     "priority": "AOG",
     "planned_start": "2024-11-12 10:29:37",
-    "estimated_hours": 11.55,
+    "estimated_hours": 800,
     "required_parts": [
       1313
     ],
@@ -1151,8 +3370,33 @@
     "status": "open",
     "labor_hours": 5.42,
     "completion_date": null,
-    "cost_estimate": 825.88,
-    "cost_actual": null
+    "cost_estimate": 27252387,
+    "cost_actual": null,
+    "service_id": 12,
+    "service_code": "SVC-STR-002",
+    "service_name": "Structural Repair - Major",
+    "service_category": "Structural Repair",
+    "parts_list": [
+      {
+        "component_id": 113,
+        "part_number": "PN-71832",
+        "product_code": "ENG-5013",
+        "component_type": "engine",
+        "manufacturer": "ATR",
+        "quantity": 2,
+        "unit_price": 11798864,
+        "subtotal": 23597728
+      }
+    ],
+    "cost_breakdown": {
+      "labor_rate": 125,
+      "labor_hours": 800,
+      "labor_cost": 100000,
+      "parts_cost": 23597728,
+      "overhead_percentage": 15,
+      "overhead_cost": 3554659.1999999997,
+      "total_estimated": 27252387.2
+    }
   },
   {
     "id": 49,
@@ -1162,10 +3406,10 @@
     "short_description": "Repair for aircraft 34",
     "description": "Auto-generated work order 49 for testing MRO flows. Type: repair",
     "wo_type": "repair",
-    "ata_chapter": "78",
+    "ata_chapter": "51-57",
     "priority": "normal",
     "planned_start": "2024-03-08 09:39:43",
-    "estimated_hours": 18.9,
+    "estimated_hours": 120,
     "required_parts": [
       1070,
       1116
@@ -1174,8 +3418,43 @@
     "status": "new",
     "labor_hours": 9.43,
     "completion_date": null,
-    "cost_estimate": 1589.66,
-    "cost_actual": null
+    "cost_estimate": 1502330,
+    "cost_actual": null,
+    "service_id": 29,
+    "service_code": "SVC-COM-001",
+    "service_name": "Composite Repair",
+    "service_category": "Composite Materials",
+    "parts_list": [
+      {
+        "component_id": 70,
+        "part_number": "PN-35073",
+        "product_code": "LAN-8659",
+        "component_type": "landing_gear",
+        "manufacturer": "CFM",
+        "quantity": 2,
+        "unit_price": 550464,
+        "subtotal": 1100928
+      },
+      {
+        "component_id": 116,
+        "part_number": "PN-28792",
+        "product_code": "ACT-1637",
+        "component_type": "actuator",
+        "manufacturer": "CFM",
+        "quantity": 3,
+        "unit_price": 63482,
+        "subtotal": 190446
+      }
+    ],
+    "cost_breakdown": {
+      "labor_rate": 125,
+      "labor_hours": 120,
+      "labor_cost": 15000,
+      "parts_cost": 1291374,
+      "overhead_percentage": 15,
+      "overhead_cost": 195956.1,
+      "total_estimated": 1502330.1
+    }
   },
   {
     "id": 50,
@@ -1185,10 +3464,10 @@
     "short_description": "Routine for aircraft 48",
     "description": "Auto-generated work order 50 for testing MRO flows. Type: routine",
     "wo_type": "routine",
-    "ata_chapter": "58",
+    "ata_chapter": "51-57",
     "priority": "high",
     "planned_start": "2023-04-10 21:31:44",
-    "estimated_hours": 17.39,
+    "estimated_hours": 120,
     "required_parts": [
       1232
     ],
@@ -1196,7 +3475,32 @@
     "status": "open",
     "labor_hours": 0.5,
     "completion_date": null,
-    "cost_estimate": 1663.49,
-    "cost_actual": null
+    "cost_estimate": 1698120,
+    "cost_actual": null,
+    "service_id": 11,
+    "service_code": "SVC-STR-001",
+    "service_name": "Structural Repair - Minor",
+    "service_category": "Structural Repair",
+    "parts_list": [
+      {
+        "component_id": 32,
+        "part_number": "PN-32831",
+        "product_code": "LAN-4764",
+        "component_type": "landing_gear",
+        "manufacturer": "Boeing",
+        "quantity": 2,
+        "unit_price": 730813,
+        "subtotal": 1461626
+      }
+    ],
+    "cost_breakdown": {
+      "labor_rate": 125,
+      "labor_hours": 120,
+      "labor_cost": 15000,
+      "parts_cost": 1461626,
+      "overhead_percentage": 15,
+      "overhead_cost": 221493.9,
+      "total_estimated": 1698119.9
+    }
   }
 ]

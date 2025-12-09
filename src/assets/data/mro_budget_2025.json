@@ -1,0 +1,620 @@
+{
+  "meta": {
+    "company": "AeroMRO Systems",
+    "year": 2025,
+    "generated_on": "2025-12-09"
+  },
+  "cost_centers": [
+    {
+      "code": "1100",
+      "name": "Line Maintenance",
+      "department": "Maintenance"
+    },
+    {
+      "code": "1200",
+      "name": "Base Maintenance",
+      "department": "Maintenance"
+    },
+    {
+      "code": "1300",
+      "name": "Component Shop",
+      "department": "Maintenance"
+    },
+    {
+      "code": "1400",
+      "name": "Engine Shop",
+      "department": "Maintenance"
+    },
+    {
+      "code": "2000",
+      "name": "Engineering & Planning",
+      "department": "Engineering"
+    },
+    {
+      "code": "3000",
+      "name": "Ground Support Equipment",
+      "department": "GSE"
+    },
+    {
+      "code": "4000",
+      "name": "Facility & Buildings",
+      "department": "Facilities"
+    },
+    {
+      "code": "5000",
+      "name": "Safety & QA",
+      "department": "Quality"
+    },
+    {
+      "code": "6000",
+      "name": "IT & Digital Systems",
+      "department": "IT"
+    },
+    {
+      "code": "7000",
+      "name": "Procurement & Logistics",
+      "department": "Supply Chain"
+    },
+    {
+      "code": "8000",
+      "name": "Finance & Administration",
+      "department": "Finance"
+    }
+  ],
+  "budget_allocation": [
+    {
+      "cost_center": "1100",
+      "name": "Line Maintenance",
+      "annual_budget": 7594734,
+      "monthly_breakdown": {
+        "jan": 617860,
+        "feb": 635904,
+        "mar": 620076,
+        "apr": 611706,
+        "may": 611334,
+        "jun": 611730,
+        "jul": 650768,
+        "aug": 628244,
+        "sep": 624258,
+        "oct": 646460,
+        "nov": 635664,
+        "dec": 652906
+      },
+      "category_allocation": {
+        "labour": 3037893,
+        "materials": 1518946,
+        "tools": 759473,
+        "facility": 1139210,
+        "misc": 1139211
+      }
+    },
+    {
+      "cost_center": "1200",
+      "name": "Base Maintenance",
+      "annual_budget": 5061958,
+      "monthly_breakdown": {
+        "jan": 417158,
+        "feb": 405595,
+        "mar": 430772,
+        "apr": 413306,
+        "may": 395463,
+        "jun": 429155,
+        "jul": 420906,
+        "aug": 409221,
+        "sep": 423658,
+        "oct": 406803,
+        "nov": 443201,
+        "dec": 397720
+      },
+      "category_allocation": {
+        "labour": 2024783,
+        "materials": 1012391,
+        "tools": 506195,
+        "facility": 759293,
+        "misc": 759294
+      }
+    },
+    {
+      "cost_center": "1300",
+      "name": "Component Shop",
+      "annual_budget": 2562772,
+      "monthly_breakdown": {
+        "jan": 207589,
+        "feb": 229588,
+        "mar": 204991,
+        "apr": 199392,
+        "may": 187139,
+        "jun": 238313,
+        "jul": 188774,
+        "aug": 231324,
+        "sep": 191377,
+        "oct": 198081,
+        "nov": 192788,
+        "dec": 238634
+      },
+      "category_allocation": {
+        "labour": 1025108,
+        "materials": 512554,
+        "tools": 256277,
+        "facility": 384415,
+        "misc": 384416
+      }
+    },
+    {
+      "cost_center": "1400",
+      "name": "Engine Shop",
+      "annual_budget": 7509430,
+      "monthly_breakdown": {
+        "jan": 623851,
+        "feb": 630087,
+        "mar": 600168,
+        "apr": 625522,
+        "may": 630257,
+        "jun": 626408,
+        "jul": 651867,
+        "aug": 651964,
+        "sep": 629414,
+        "oct": 646887,
+        "nov": 606929,
+        "dec": 631181
+      },
+      "category_allocation": {
+        "labour": 3003772,
+        "materials": 1501886,
+        "tools": 750943,
+        "facility": 1126414,
+        "misc": 1126415
+      }
+    },
+    {
+      "cost_center": "2000",
+      "name": "Engineering & Planning",
+      "annual_budget": 8481199,
+      "monthly_breakdown": {
+        "jan": 684159,
+        "feb": 696466,
+        "mar": 699377,
+        "apr": 680218,
+        "may": 681517,
+        "jun": 698725,
+        "jul": 713973,
+        "aug": 703335,
+        "sep": 718623,
+        "oct": 689964,
+        "nov": 713234,
+        "dec": 705616
+      },
+      "category_allocation": {
+        "labour": 3392479,
+        "materials": 1696239,
+        "tools": 848119,
+        "facility": 1272179,
+        "misc": 1272180
+      }
+    },
+    {
+      "cost_center": "3000",
+      "name": "Ground Support Equipment",
+      "annual_budget": 4977042,
+      "monthly_breakdown": {
+        "jan": 416906,
+        "feb": 444144,
+        "mar": 393260,
+        "apr": 405472,
+        "may": 387804,
+        "jun": 443316,
+        "jul": 434080,
+        "aug": 423184,
+        "sep": 401188,
+        "oct": 401568,
+        "nov": 417866,
+        "dec": 411160
+      },
+      "category_allocation": {
+        "labour": 1990816,
+        "materials": 995408,
+        "tools": 497704,
+        "facility": 746556,
+        "misc": 746557
+      }
+    },
+    {
+      "cost_center": "4000",
+      "name": "Facility & Buildings",
+      "annual_budget": 3798931,
+      "monthly_breakdown": {
+        "jan": 317639,
+        "feb": 330802,
+        "mar": 336107,
+        "apr": 317883,
+        "may": 303831,
+        "jun": 322118,
+        "jul": 287288,
+        "aug": 311620,
+        "sep": 310510,
+        "oct": 335764,
+        "nov": 288952,
+        "dec": 309115
+      },
+      "category_allocation": {
+        "labour": 1519572,
+        "materials": 759786,
+        "tools": 379893,
+        "facility": 569839,
+        "misc": 569840
+      }
+    },
+    {
+      "cost_center": "5000",
+      "name": "Safety & QA",
+      "annual_budget": 4093373,
+      "monthly_breakdown": {
+        "jan": 323489,
+        "feb": 329550,
+        "mar": 331324,
+        "apr": 325619,
+        "may": 357972,
+        "jun": 354231,
+        "jul": 336656,
+        "aug": 368571,
+        "sep": 315041,
+        "oct": 320730,
+        "nov": 351186,
+        "dec": 314580
+      },
+      "category_allocation": {
+        "labour": 1637349,
+        "materials": 818674,
+        "tools": 409337,
+        "facility": 614005,
+        "misc": 614006
+      }
+    },
+    {
+      "cost_center": "6000",
+      "name": "IT & Digital Systems",
+      "annual_budget": 8029740,
+      "monthly_breakdown": {
+        "jan": 656941,
+        "feb": 652826,
+        "mar": 641533,
+        "apr": 694454,
+        "may": 698669,
+        "jun": 666864,
+        "jul": 698234,
+        "aug": 651732,
+        "sep": 643006,
+        "oct": 650129,
+        "nov": 649242,
+        "dec": 653209
+      },
+      "category_allocation": {
+        "labour": 3211896,
+        "materials": 1605948,
+        "tools": 802974,
+        "facility": 1204461,
+        "misc": 1204461
+      }
+    },
+    {
+      "cost_center": "7000",
+      "name": "Procurement & Logistics",
+      "annual_budget": 1861464,
+      "monthly_breakdown": {
+        "jan": 175164,
+        "feb": 135352,
+        "mar": 160169,
+        "apr": 129141,
+        "may": 164735,
+        "jun": 141775,
+        "jul": 152600,
+        "aug": 178830,
+        "sep": 177376,
+        "oct": 167884,
+        "nov": 131376,
+        "dec": 139949
+      },
+      "category_allocation": {
+        "labour": 744585,
+        "materials": 372292,
+        "tools": 186146,
+        "facility": 279219,
+        "misc": 279220
+      }
+    },
+    {
+      "cost_center": "8000",
+      "name": "Finance & Administration",
+      "annual_budget": 11140009,
+      "monthly_breakdown": {
+        "jan": 931874,
+        "feb": 905298,
+        "mar": 913815,
+        "apr": 918376,
+        "may": 905871,
+        "jun": 923926,
+        "jul": 911468,
+        "aug": 955860,
+        "sep": 952676,
+        "oct": 942634,
+        "nov": 945068,
+        "dec": 927917
+      },
+      "category_allocation": {
+        "labour": 4456003,
+        "materials": 2228001,
+        "tools": 1114000,
+        "facility": 1671001,
+        "misc": 1671002
+      }
+    }
+  ],
+  "actual_spending_monthly": [
+    {
+      "cost_center": "1100",
+      "actual": {
+        "jan": 605184,
+        "feb": 638080,
+        "mar": 638623,
+        "apr": 619170,
+        "may": 626181,
+        "jun": 594770,
+        "jul": 670413,
+        "aug": 641566,
+        "sep": 643537,
+        "oct": 653560,
+        "nov": 632863,
+        "dec": 639114
+      }
+    },
+    {
+      "cost_center": "1200",
+      "actual": {
+        "jan": 400932,
+        "feb": 416663,
+        "mar": 429131,
+        "apr": 426249,
+        "may": 381905,
+        "jun": 429773,
+        "jul": 424367,
+        "aug": 395884,
+        "sep": 411554,
+        "oct": 415207,
+        "nov": 432900,
+        "dec": 415458
+      }
+    },
+    {
+      "cost_center": "1300",
+      "actual": {
+        "jan": 202394,
+        "feb": 222522,
+        "mar": 213939,
+        "apr": 211040,
+        "may": 188912,
+        "jun": 250623,
+        "jul": 169485,
+        "aug": 242703,
+        "sep": 187532,
+        "oct": 202750,
+        "nov": 194239,
+        "dec": 220924
+      }
+    },
+    {
+      "cost_center": "1400",
+      "actual": {
+        "jan": 626169,
+        "feb": 644300,
+        "mar": 599531,
+        "apr": 636269,
+        "may": 629830,
+        "jun": 623373,
+        "jul": 637495,
+        "aug": 653028,
+        "sep": 609461,
+        "oct": 634854,
+        "nov": 600135,
+        "dec": 647670
+      }
+    },
+    {
+      "cost_center": "2000",
+      "actual": {
+        "jan": 665565,
+        "feb": 701663,
+        "mar": 690505,
+        "apr": 690883,
+        "may": 698819,
+        "jun": 697433,
+        "jul": 717675,
+        "aug": 683792,
+        "sep": 735208,
+        "oct": 704313,
+        "nov": 723193,
+        "dec": 701043
+      }
+    },
+    {
+      "cost_center": "3000",
+      "actual": {
+        "jan": 419932,
+        "feb": 463084,
+        "mar": 389102,
+        "apr": 424617,
+        "may": 385095,
+        "jun": 425347,
+        "jul": 430963,
+        "aug": 425897,
+        "sep": 399492,
+        "oct": 400079,
+        "nov": 416360,
+        "dec": 404169
+      }
+    },
+    {
+      "cost_center": "4000",
+      "actual": {
+        "jan": 312090,
+        "feb": 319625,
+        "mar": 340698,
+        "apr": 329250,
+        "may": 308897,
+        "jun": 331995,
+        "jul": 282044,
+        "aug": 301507,
+        "sep": 316901,
+        "oct": 339503,
+        "nov": 269798,
+        "dec": 314749
+      }
+    },
+    {
+      "cost_center": "5000",
+      "actual": {
+        "jan": 335000,
+        "feb": 330277,
+        "mar": 327575,
+        "apr": 311686,
+        "may": 359553,
+        "jun": 340531,
+        "jul": 352601,
+        "aug": 388314,
+        "sep": 304685,
+        "oct": 315582,
+        "nov": 352184,
+        "dec": 305621
+      }
+    },
+    {
+      "cost_center": "6000",
+      "actual": {
+        "jan": 673505,
+        "feb": 639092,
+        "mar": 635031,
+        "apr": 691303,
+        "may": 688391,
+        "jun": 657583,
+        "jul": 699042,
+        "aug": 647675,
+        "sep": 638545,
+        "oct": 640593,
+        "nov": 662360,
+        "dec": 663690
+      }
+    },
+    {
+      "cost_center": "7000",
+      "actual": {
+        "jan": 177244,
+        "feb": 125556,
+        "mar": 166119,
+        "apr": 127855,
+        "may": 180324,
+        "jun": 138625,
+        "jul": 150246,
+        "aug": 174207,
+        "sep": 194104,
+        "oct": 148691,
+        "nov": 124700,
+        "dec": 121564
+      }
+    },
+    {
+      "cost_center": "8000",
+      "actual": {
+        "jan": 934909,
+        "feb": 925064,
+        "mar": 922324,
+        "apr": 925339,
+        "may": 913333,
+        "jun": 912864,
+        "jul": 901916,
+        "aug": 972101,
+        "sep": 950960,
+        "oct": 951357,
+        "nov": 947782,
+        "dec": 913173
+      }
+    }
+  ],
+  "variance_summary": [
+    {
+      "cost_center": "1100",
+      "budget": 7546910,
+      "actual": 7603061,
+      "variance": -56151,
+      "variance_pct": -0.74
+    },
+    {
+      "cost_center": "1200",
+      "budget": 4992958,
+      "actual": 4980023,
+      "variance": 12935,
+      "variance_pct": 0.26
+    },
+    {
+      "cost_center": "1300",
+      "budget": 2507990,
+      "actual": 2507063,
+      "variance": 927,
+      "variance_pct": 0.04
+    },
+    {
+      "cost_center": "1400",
+      "budget": 7554535,
+      "actual": 7542115,
+      "variance": 12420,
+      "variance_pct": 0.16
+    },
+    {
+      "cost_center": "2000",
+      "budget": 8385207,
+      "actual": 8410092,
+      "variance": -24885,
+      "variance_pct": -0.3
+    },
+    {
+      "cost_center": "3000",
+      "budget": 4979948,
+      "actual": 4984137,
+      "variance": -4189,
+      "variance_pct": -0.08
+    },
+    {
+      "cost_center": "4000",
+      "budget": 3771629,
+      "actual": 3767057,
+      "variance": 4572,
+      "variance_pct": 0.12
+    },
+    {
+      "cost_center": "5000",
+      "budget": 4028949,
+      "actual": 4023609,
+      "variance": 5340,
+      "variance_pct": 0.13
+    },
+    {
+      "cost_center": "6000",
+      "budget": 7956839,
+      "actual": 7936810,
+      "variance": 20029,
+      "variance_pct": 0.25
+    },
+    {
+      "cost_center": "7000",
+      "budget": 1854351,
+      "actual": 1829235,
+      "variance": 25116,
+      "variance_pct": 1.35
+    },
+    {
+      "cost_center": "8000",
+      "budget": 11134783,
+      "actual": 11171122,
+      "variance": -36339,
+      "variance_pct": -0.33
+    }
+  ]
+}

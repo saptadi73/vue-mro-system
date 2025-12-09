@@ -16,7 +16,13 @@
     "current_status": "in_stock",
     "location": "Shop 2",
     "next_overhaul_due_fh": 12089,
-    "next_overhaul_due_fc": 335
+    "next_overhaul_due_fc": 335,
+    "purchase_price": 1058062,
+    "repair_cost_estimate": 265956,
+    "overhaul_cost": 601816,
+    "replacement_cost": 1418181,
+    "market_value": 452933,
+    "scrap_value": 55325
   },
   {
     "id": 2,
@@ -35,7 +41,13 @@
     "current_status": "installed",
     "location": "Hangar A",
     "next_overhaul_due_fh": 10589,
-    "next_overhaul_due_fc": 426
+    "next_overhaul_due_fc": 426,
+    "purchase_price": 253652,
+    "repair_cost_estimate": 45140,
+    "overhaul_cost": 115674,
+    "replacement_cost": 336589,
+    "market_value": 85203,
+    "scrap_value": 7424
   },
   {
     "id": 3,
@@ -54,7 +66,13 @@
     "current_status": "repair",
     "location": "Shop 1",
     "next_overhaul_due_fh": null,
-    "next_overhaul_due_fc": 2607
+    "next_overhaul_due_fc": 2607,
+    "purchase_price": 6838200,
+    "repair_cost_estimate": 1846998,
+    "overhaul_cost": 3695566,
+    "replacement_cost": 9303396,
+    "market_value": 4681930,
+    "scrap_value": 301302
   },
   {
     "id": 4,
@@ -73,7 +91,13 @@
     "current_status": "scrapped",
     "location": "Hangar B",
     "next_overhaul_due_fh": 4127,
-    "next_overhaul_due_fc": 648
+    "next_overhaul_due_fc": 648,
+    "purchase_price": 7528504,
+    "repair_cost_estimate": 1787050,
+    "overhaul_cost": 4463305,
+    "replacement_cost": 10422356,
+    "market_value": 3817559,
+    "scrap_value": 431406
   },
   {
     "id": 5,
@@ -92,7 +116,13 @@
     "current_status": "overhaul",
     "location": "Shop 1",
     "next_overhaul_due_fh": 1962,
-    "next_overhaul_due_fc": 8311
+    "next_overhaul_due_fc": 8311,
+    "purchase_price": 965519,
+    "repair_cost_estimate": 231707,
+    "overhaul_cost": 416191,
+    "replacement_cost": 1297093,
+    "market_value": 699667,
+    "scrap_value": 67062
   },
   {
     "id": 6,
@@ -111,7 +141,13 @@
     "current_status": "in_stock",
     "location": "Shop 2",
     "next_overhaul_due_fh": null,
-    "next_overhaul_due_fc": null
+    "next_overhaul_due_fc": null,
+    "purchase_price": 9041427,
+    "repair_cost_estimate": 2708805,
+    "overhaul_cost": 5686887,
+    "replacement_cost": 11009150,
+    "market_value": 5193147,
+    "scrap_value": 362031
   },
   {
     "id": 7,
@@ -130,7 +166,13 @@
     "current_status": "scrapped",
     "location": "Line CGK",
     "next_overhaul_due_fh": 20492,
-    "next_overhaul_due_fc": 2495
+    "next_overhaul_due_fc": 2495,
+    "purchase_price": 48197,
+    "repair_cost_estimate": 22684,
+    "overhaul_cost": 32421,
+    "replacement_cost": 53398,
+    "market_value": 22308,
+    "scrap_value": 2611
   },
   {
     "id": 8,
@@ -149,7 +191,13 @@
     "current_status": "in_stock",
     "location": "Line DPS",
     "next_overhaul_due_fh": 19980,
-    "next_overhaul_due_fc": 2981
+    "next_overhaul_due_fc": 2981,
+    "purchase_price": 1203350,
+    "repair_cost_estimate": 381604,
+    "overhaul_cost": 759854,
+    "replacement_cost": 1610682,
+    "market_value": 495521,
+    "scrap_value": 41077
   },
   {
     "id": 9,
@@ -168,7 +216,13 @@
     "current_status": "repair",
     "location": "Shop 2",
     "next_overhaul_due_fh": 4465,
-    "next_overhaul_due_fc": 9517
+    "next_overhaul_due_fc": 9517,
+    "purchase_price": 49039,
+    "repair_cost_estimate": 10700,
+    "overhaul_cost": 23847,
+    "replacement_cost": 55104,
+    "market_value": 35075,
+    "scrap_value": 2317
   },
   {
     "id": 10,
@@ -187,7 +241,13 @@
     "current_status": "in_stock",
     "location": "Shop 2",
     "next_overhaul_due_fh": null,
-    "next_overhaul_due_fc": 4519
+    "next_overhaul_due_fc": 4519,
+    "purchase_price": 57263,
+    "repair_cost_estimate": 12472,
+    "overhaul_cost": 38683,
+    "replacement_cost": 76706,
+    "market_value": 44379,
+    "scrap_value": 3523
   },
   {
     "id": 11,
@@ -206,7 +266,13 @@
     "current_status": "repair",
     "location": "Line DPS",
     "next_overhaul_due_fh": null,
-    "next_overhaul_due_fc": 3537
+    "next_overhaul_due_fc": 3537,
+    "purchase_price": 59439,
+    "repair_cost_estimate": 14126,
+    "overhaul_cost": 32260,
+    "replacement_cost": 77183,
+    "market_value": 46646,
+    "scrap_value": 3983
   },
   {
     "id": 12,
@@ -225,7 +291,13 @@
     "current_status": "in_stock",
     "location": "Line DPS",
     "next_overhaul_due_fh": 20697,
-    "next_overhaul_due_fc": 798
+    "next_overhaul_due_fc": 798,
+    "purchase_price": 1409799,
+    "repair_cost_estimate": 368895,
+    "overhaul_cost": 777779,
+    "replacement_cost": 1907712,
+    "market_value": 482984,
+    "scrap_value": 73893
   },
   {
     "id": 13,
@@ -244,7 +316,13 @@
     "current_status": "scrapped",
     "location": "Hangar B",
     "next_overhaul_due_fh": 9023,
-    "next_overhaul_due_fc": 237
+    "next_overhaul_due_fc": 237,
+    "purchase_price": 597471,
+    "repair_cost_estimate": 96314,
+    "overhaul_cost": 263290,
+    "replacement_cost": 753030,
+    "market_value": 423060,
+    "scrap_value": 20035
   },
   {
     "id": 14,
@@ -263,7 +341,13 @@
     "current_status": "overhaul",
     "location": "Line CGK",
     "next_overhaul_due_fh": 3150,
-    "next_overhaul_due_fc": 8689
+    "next_overhaul_due_fc": 8689,
+    "purchase_price": 51369,
+    "repair_cost_estimate": 7381,
+    "overhaul_cost": 21743,
+    "replacement_cost": 71715,
+    "market_value": 37553,
+    "scrap_value": 4647
   },
   {
     "id": 15,
@@ -282,7 +366,13 @@
     "current_status": "repair",
     "location": "Shop 1",
     "next_overhaul_due_fh": 9732,
-    "next_overhaul_due_fc": 751
+    "next_overhaul_due_fc": 751,
+    "purchase_price": 58231,
+    "repair_cost_estimate": 18577,
+    "overhaul_cost": 26666,
+    "replacement_cost": 70561,
+    "market_value": 23521,
+    "scrap_value": 3896
   },
   {
     "id": 16,
@@ -301,7 +391,13 @@
     "current_status": "scrapped",
     "location": "Line CGK",
     "next_overhaul_due_fh": null,
-    "next_overhaul_due_fc": 656
+    "next_overhaul_due_fc": 656,
+    "purchase_price": 56436,
+    "repair_cost_estimate": 11140,
+    "overhaul_cost": 35655,
+    "replacement_cost": 68464,
+    "market_value": 21903,
+    "scrap_value": 3157
   },
   {
     "id": 17,
@@ -320,7 +416,13 @@
     "current_status": "installed",
     "location": "Line CGK",
     "next_overhaul_due_fh": 9688,
-    "next_overhaul_due_fc": 9747
+    "next_overhaul_due_fc": 9747,
+    "purchase_price": 51762,
+    "repair_cost_estimate": 10264,
+    "overhaul_cost": 22646,
+    "replacement_cost": 66614,
+    "market_value": 39988,
+    "scrap_value": 3835
   },
   {
     "id": 18,
@@ -339,7 +441,13 @@
     "current_status": "repair",
     "location": "Line CGK",
     "next_overhaul_due_fh": 5694,
-    "next_overhaul_due_fc": 390
+    "next_overhaul_due_fc": 390,
+    "purchase_price": 1119047,
+    "repair_cost_estimate": 389636,
+    "overhaul_cost": 711839,
+    "replacement_cost": 1303277,
+    "market_value": 813960,
+    "scrap_value": 51566
   },
   {
     "id": 19,
@@ -358,7 +466,13 @@
     "current_status": "installed",
     "location": "Line DPS",
     "next_overhaul_due_fh": null,
-    "next_overhaul_due_fc": 2756
+    "next_overhaul_due_fc": 2756,
+    "purchase_price": 570399,
+    "repair_cost_estimate": 184502,
+    "overhaul_cost": 298464,
+    "replacement_cost": 730115,
+    "market_value": 208450,
+    "scrap_value": 54886
   },
   {
     "id": 20,
@@ -377,7 +491,13 @@
     "current_status": "repair",
     "location": "Shop 2",
     "next_overhaul_due_fh": 6975,
-    "next_overhaul_due_fc": 974
+    "next_overhaul_due_fc": 974,
+    "purchase_price": 58962,
+    "repair_cost_estimate": 15482,
+    "overhaul_cost": 28964,
+    "replacement_cost": 66172,
+    "market_value": 24810,
+    "scrap_value": 1502
   },
   {
     "id": 21,
@@ -396,7 +516,13 @@
     "current_status": "installed",
     "location": "Line DPS",
     "next_overhaul_due_fh": 11432,
-    "next_overhaul_due_fc": null
+    "next_overhaul_due_fc": null,
+    "purchase_price": 51770,
+    "repair_cost_estimate": 8762,
+    "overhaul_cost": 20772,
+    "replacement_cost": 70617,
+    "market_value": 15730,
+    "scrap_value": 1665
   },
   {
     "id": 22,
@@ -415,7 +541,13 @@
     "current_status": "scrapped",
     "location": "Line CGK",
     "next_overhaul_due_fh": null,
-    "next_overhaul_due_fc": 487
+    "next_overhaul_due_fc": 487,
+    "purchase_price": 53066,
+    "repair_cost_estimate": 17500,
+    "overhaul_cost": 30436,
+    "replacement_cost": 58399,
+    "market_value": 19809,
+    "scrap_value": 2335
   },
   {
     "id": 23,
@@ -434,7 +566,13 @@
     "current_status": "scrapped",
     "location": "Shop 1",
     "next_overhaul_due_fh": 2119,
-    "next_overhaul_due_fc": null
+    "next_overhaul_due_fc": null,
+    "purchase_price": 48844,
+    "repair_cost_estimate": 14734,
+    "overhaul_cost": 29032,
+    "replacement_cost": 56172,
+    "market_value": 38207,
+    "scrap_value": 1367
   },
   {
     "id": 24,
@@ -453,7 +591,13 @@
     "current_status": "repair",
     "location": "Shop 1",
     "next_overhaul_due_fh": 21497,
-    "next_overhaul_due_fc": 9056
+    "next_overhaul_due_fc": 9056,
+    "purchase_price": 56763,
+    "repair_cost_estimate": 17272,
+    "overhaul_cost": 30220,
+    "replacement_cost": 69776,
+    "market_value": 26201,
+    "scrap_value": 3388
   },
   {
     "id": 25,
@@ -472,7 +616,13 @@
     "current_status": "repair",
     "location": "Hangar A",
     "next_overhaul_due_fh": 7172,
-    "next_overhaul_due_fc": 4451
+    "next_overhaul_due_fc": 4451,
+    "purchase_price": 46809,
+    "repair_cost_estimate": 8321,
+    "overhaul_cost": 19243,
+    "replacement_cost": 65288,
+    "market_value": 34497,
+    "scrap_value": 3982
   },
   {
     "id": 26,
@@ -491,7 +641,13 @@
     "current_status": "in_stock",
     "location": "Hangar B",
     "next_overhaul_due_fh": 20994,
-    "next_overhaul_due_fc": null
+    "next_overhaul_due_fc": null,
+    "purchase_price": 52205,
+    "repair_cost_estimate": 15893,
+    "overhaul_cost": 24104,
+    "replacement_cost": 61739,
+    "market_value": 27056,
+    "scrap_value": 5198
   },
   {
     "id": 27,
@@ -510,7 +666,13 @@
     "current_status": "in_stock",
     "location": "Shop 2",
     "next_overhaul_due_fh": 8397,
-    "next_overhaul_due_fc": 775
+    "next_overhaul_due_fc": 775,
+    "purchase_price": 43925,
+    "repair_cost_estimate": 12341,
+    "overhaul_cost": 25235,
+    "replacement_cost": 52164,
+    "market_value": 15858,
+    "scrap_value": 1455
   },
   {
     "id": 28,
@@ -529,7 +691,13 @@
     "current_status": "repair",
     "location": "Hangar B",
     "next_overhaul_due_fh": 17849,
-    "next_overhaul_due_fc": null
+    "next_overhaul_due_fc": null,
+    "purchase_price": 54115,
+    "repair_cost_estimate": 14532,
+    "overhaul_cost": 36401,
+    "replacement_cost": 75104,
+    "market_value": 17957,
+    "scrap_value": 2048
   },
   {
     "id": 29,
@@ -548,7 +716,13 @@
     "current_status": "scrapped",
     "location": "Line DPS",
     "next_overhaul_due_fh": 4207,
-    "next_overhaul_due_fc": null
+    "next_overhaul_due_fc": null,
+    "purchase_price": 509324,
+    "repair_cost_estimate": 117206,
+    "overhaul_cost": 291430,
+    "replacement_cost": 673653,
+    "market_value": 195103,
+    "scrap_value": 29756
   },
   {
     "id": 30,
@@ -567,7 +741,13 @@
     "current_status": "in_stock",
     "location": "Line DPS",
     "next_overhaul_due_fh": null,
-    "next_overhaul_due_fc": 2779
+    "next_overhaul_due_fc": 2779,
+    "purchase_price": 261326,
+    "repair_cost_estimate": 103337,
+    "overhaul_cost": 155635,
+    "replacement_cost": 291290,
+    "market_value": 163916,
+    "scrap_value": 6416
   },
   {
     "id": 31,
@@ -586,7 +766,13 @@
     "current_status": "in_stock",
     "location": "Shop 2",
     "next_overhaul_due_fh": 3154,
-    "next_overhaul_due_fc": 1664
+    "next_overhaul_due_fc": 1664,
+    "purchase_price": 43848,
+    "repair_cost_estimate": 16260,
+    "overhaul_cost": 28435,
+    "replacement_cost": 54197,
+    "market_value": 26487,
+    "scrap_value": 1060
   },
   {
     "id": 32,
@@ -605,7 +791,13 @@
     "current_status": "in_stock",
     "location": "Hangar B",
     "next_overhaul_due_fh": 9279,
-    "next_overhaul_due_fc": null
+    "next_overhaul_due_fc": null,
+    "purchase_price": 567433,
+    "repair_cost_estimate": 220159,
+    "overhaul_cost": 349585,
+    "replacement_cost": 730813,
+    "market_value": 263367,
+    "scrap_value": 18015
   },
   {
     "id": 33,
@@ -624,7 +816,13 @@
     "current_status": "repair",
     "location": "Line CGK",
     "next_overhaul_due_fh": 14481,
-    "next_overhaul_due_fc": 328
+    "next_overhaul_due_fc": 328,
+    "purchase_price": 51987,
+    "repair_cost_estimate": 13682,
+    "overhaul_cost": 34669,
+    "replacement_cost": 67598,
+    "market_value": 16485,
+    "scrap_value": 4274
   },
   {
     "id": 34,
@@ -643,7 +841,13 @@
     "current_status": "in_stock",
     "location": "Line DPS",
     "next_overhaul_due_fh": 5355,
-    "next_overhaul_due_fc": 848
+    "next_overhaul_due_fc": 848,
+    "purchase_price": 55680,
+    "repair_cost_estimate": 12903,
+    "overhaul_cost": 27629,
+    "replacement_cost": 77504,
+    "market_value": 29287,
+    "scrap_value": 1606
   },
   {
     "id": 35,
@@ -662,7 +866,13 @@
     "current_status": "repair",
     "location": "Line DPS",
     "next_overhaul_due_fh": null,
-    "next_overhaul_due_fc": null
+    "next_overhaul_due_fc": null,
+    "purchase_price": 44544,
+    "repair_cost_estimate": 9736,
+    "overhaul_cost": 22281,
+    "replacement_cost": 55438,
+    "market_value": 27257,
+    "scrap_value": 1430
   },
   {
     "id": 36,
@@ -681,7 +891,13 @@
     "current_status": "in_stock",
     "location": "Line CGK",
     "next_overhaul_due_fh": null,
-    "next_overhaul_due_fc": 1847
+    "next_overhaul_due_fc": 1847,
+    "purchase_price": 40774,
+    "repair_cost_estimate": 8314,
+    "overhaul_cost": 18345,
+    "replacement_cost": 55365,
+    "market_value": 15873,
+    "scrap_value": 3758
   },
   {
     "id": 37,
@@ -700,7 +916,13 @@
     "current_status": "overhaul",
     "location": "Shop 2",
     "next_overhaul_due_fh": 29364,
-    "next_overhaul_due_fc": 3508
+    "next_overhaul_due_fc": 3508,
+    "purchase_price": 51199,
+    "repair_cost_estimate": 15217,
+    "overhaul_cost": 25740,
+    "replacement_cost": 56652,
+    "market_value": 33012,
+    "scrap_value": 1804
   },
   {
     "id": 38,
@@ -719,7 +941,13 @@
     "current_status": "in_stock",
     "location": "Shop 1",
     "next_overhaul_due_fh": null,
-    "next_overhaul_due_fc": 2296
+    "next_overhaul_due_fc": 2296,
+    "purchase_price": 571032,
+    "repair_cost_estimate": 151274,
+    "overhaul_cost": 315196,
+    "replacement_cost": 763684,
+    "market_value": 247638,
+    "scrap_value": 52996
   },
   {
     "id": 39,
@@ -738,7 +966,13 @@
     "current_status": "installed",
     "location": "Hangar A",
     "next_overhaul_due_fh": 13543,
-    "next_overhaul_due_fc": 1848
+    "next_overhaul_due_fc": 1848,
+    "purchase_price": 226429,
+    "repair_cost_estimate": 38751,
+    "overhaul_cost": 102941,
+    "replacement_cost": 272766,
+    "market_value": 74930,
+    "scrap_value": 6313
   },
   {
     "id": 40,
@@ -757,7 +991,13 @@
     "current_status": "scrapped",
     "location": "Hangar B",
     "next_overhaul_due_fh": 1975,
-    "next_overhaul_due_fc": 633
+    "next_overhaul_due_fc": 633,
+    "purchase_price": 1192716,
+    "repair_cost_estimate": 383245,
+    "overhaul_cost": 631259,
+    "replacement_cost": 1346167,
+    "market_value": 850156,
+    "scrap_value": 71923
   },
   {
     "id": 41,
@@ -776,7 +1016,13 @@
     "current_status": "installed",
     "location": "Hangar A",
     "next_overhaul_due_fh": 12688,
-    "next_overhaul_due_fc": 2624
+    "next_overhaul_due_fc": 2624,
+    "purchase_price": 7664088,
+    "repair_cost_estimate": 3530705,
+    "overhaul_cost": 5360372,
+    "replacement_cost": 10107091,
+    "market_value": 4842295,
+    "scrap_value": 519860
   },
   {
     "id": 42,
@@ -795,7 +1041,13 @@
     "current_status": "installed",
     "location": "Line CGK",
     "next_overhaul_due_fh": 19286,
-    "next_overhaul_due_fc": 958
+    "next_overhaul_due_fc": 958,
+    "purchase_price": 54463,
+    "repair_cost_estimate": 13926,
+    "overhaul_cost": 34946,
+    "replacement_cost": 69286,
+    "market_value": 35885,
+    "scrap_value": 1566
   },
   {
     "id": 43,
@@ -814,7 +1066,13 @@
     "current_status": "scrapped",
     "location": "Line DPS",
     "next_overhaul_due_fh": null,
-    "next_overhaul_due_fc": null
+    "next_overhaul_due_fc": null,
+    "purchase_price": 6701066,
+    "repair_cost_estimate": 1552939,
+    "overhaul_cost": 3103869,
+    "replacement_cost": 7594097,
+    "market_value": 2175597,
+    "scrap_value": 508123
   },
   {
     "id": 44,
@@ -833,7 +1091,13 @@
     "current_status": "installed",
     "location": "Line CGK",
     "next_overhaul_due_fh": 6662,
-    "next_overhaul_due_fc": 5903
+    "next_overhaul_due_fc": 5903,
+    "purchase_price": 460743,
+    "repair_cost_estimate": 76832,
+    "overhaul_cost": 186327,
+    "replacement_cost": 566815,
+    "market_value": 173253,
+    "scrap_value": 17210
   },
   {
     "id": 45,
@@ -852,7 +1116,13 @@
     "current_status": "overhaul",
     "location": "Line DPS",
     "next_overhaul_due_fh": null,
-    "next_overhaul_due_fc": null
+    "next_overhaul_due_fc": null,
+    "purchase_price": 55084,
+    "repair_cost_estimate": 17844,
+    "overhaul_cost": 32757,
+    "replacement_cost": 66844,
+    "market_value": 24961,
+    "scrap_value": 3485
   },
   {
     "id": 46,
@@ -871,7 +1141,13 @@
     "current_status": "repair",
     "location": "Line DPS",
     "next_overhaul_due_fh": null,
-    "next_overhaul_due_fc": 632
+    "next_overhaul_due_fc": 632,
+    "purchase_price": 217876,
+    "repair_cost_estimate": 34832,
+    "overhaul_cost": 109992,
+    "replacement_cost": 259228,
+    "market_value": 157803,
+    "scrap_value": 21048
   },
   {
     "id": 47,
@@ -890,7 +1166,13 @@
     "current_status": "in_stock",
     "location": "Line CGK",
     "next_overhaul_due_fh": 4504,
-    "next_overhaul_due_fc": 4507
+    "next_overhaul_due_fc": 4507,
+    "purchase_price": 49422,
+    "repair_cost_estimate": 16710,
+    "overhaul_cost": 24725,
+    "replacement_cost": 60595,
+    "market_value": 36140,
+    "scrap_value": 2892
   },
   {
     "id": 48,
@@ -909,7 +1191,13 @@
     "current_status": "scrapped",
     "location": "Line CGK",
     "next_overhaul_due_fh": 4738,
-    "next_overhaul_due_fc": 244
+    "next_overhaul_due_fc": 244,
+    "purchase_price": 400150,
+    "repair_cost_estimate": 120584,
+    "overhaul_cost": 260645,
+    "replacement_cost": 449907,
+    "market_value": 222009,
+    "scrap_value": 10031
   },
   {
     "id": 49,
@@ -928,7 +1216,13 @@
     "current_status": "overhaul",
     "location": "Line CGK",
     "next_overhaul_due_fh": 7618,
-    "next_overhaul_due_fc": 3265
+    "next_overhaul_due_fc": 3265,
+    "purchase_price": 43803,
+    "repair_cost_estimate": 18819,
+    "overhaul_cost": 30045,
+    "replacement_cost": 59052,
+    "market_value": 31107,
+    "scrap_value": 1121
   },
   {
     "id": 50,
@@ -947,7 +1241,13 @@
     "current_status": "repair",
     "location": "Shop 1",
     "next_overhaul_due_fh": 6036,
-    "next_overhaul_due_fc": 2716
+    "next_overhaul_due_fc": 2716,
+    "purchase_price": 44497,
+    "repair_cost_estimate": 8028,
+    "overhaul_cost": 20760,
+    "replacement_cost": 52810,
+    "market_value": 27911,
+    "scrap_value": 1924
   },
   {
     "id": 51,
@@ -966,7 +1266,13 @@
     "current_status": "in_stock",
     "location": "Hangar B",
     "next_overhaul_due_fh": 26314,
-    "next_overhaul_due_fc": 1256
+    "next_overhaul_due_fc": 1256,
+    "purchase_price": 59657,
+    "repair_cost_estimate": 8929,
+    "overhaul_cost": 25595,
+    "replacement_cost": 77810,
+    "market_value": 43626,
+    "scrap_value": 5219
   },
   {
     "id": 52,
@@ -985,7 +1291,13 @@
     "current_status": "overhaul",
     "location": "Shop 2",
     "next_overhaul_due_fh": null,
-    "next_overhaul_due_fc": 1749
+    "next_overhaul_due_fc": 1749,
+    "purchase_price": 58748,
+    "repair_cost_estimate": 19802,
+    "overhaul_cost": 29231,
+    "replacement_cost": 66219,
+    "market_value": 46953,
+    "scrap_value": 1486
   },
   {
     "id": 53,
@@ -1004,7 +1316,13 @@
     "current_status": "repair",
     "location": "Shop 1",
     "next_overhaul_due_fh": null,
-    "next_overhaul_due_fc": 5479
+    "next_overhaul_due_fc": 5479,
+    "purchase_price": 6472563,
+    "repair_cost_estimate": 2202078,
+    "overhaul_cost": 3390890,
+    "replacement_cost": 7560574,
+    "market_value": 5102138,
+    "scrap_value": 631360
   },
   {
     "id": 54,
@@ -1023,7 +1341,13 @@
     "current_status": "installed",
     "location": "Shop 1",
     "next_overhaul_due_fh": 10703,
-    "next_overhaul_due_fc": null
+    "next_overhaul_due_fc": null,
+    "purchase_price": 55211,
+    "repair_cost_estimate": 14645,
+    "overhaul_cost": 26237,
+    "replacement_cost": 68270,
+    "market_value": 28845,
+    "scrap_value": 2432
   },
   {
     "id": 55,
@@ -1042,7 +1366,13 @@
     "current_status": "overhaul",
     "location": "Hangar B",
     "next_overhaul_due_fh": 15165,
-    "next_overhaul_due_fc": 1902
+    "next_overhaul_due_fc": 1902,
+    "purchase_price": 239513,
+    "repair_cost_estimate": 89155,
+    "overhaul_cost": 147399,
+    "replacement_cost": 285868,
+    "market_value": 118795,
+    "scrap_value": 19727
   },
   {
     "id": 56,
@@ -1061,7 +1391,13 @@
     "current_status": "overhaul",
     "location": "Hangar A",
     "next_overhaul_due_fh": 4101,
-    "next_overhaul_due_fc": 3571
+    "next_overhaul_due_fc": 3571,
+    "purchase_price": 434279,
+    "repair_cost_estimate": 128677,
+    "overhaul_cost": 299570,
+    "replacement_cost": 579634,
+    "market_value": 212003,
+    "scrap_value": 14654
   },
   {
     "id": 57,
@@ -1080,7 +1416,13 @@
     "current_status": "installed",
     "location": "Hangar B",
     "next_overhaul_due_fh": 4026,
-    "next_overhaul_due_fc": null
+    "next_overhaul_due_fc": null,
+    "purchase_price": 224714,
+    "repair_cost_estimate": 42002,
+    "overhaul_cost": 135132,
+    "replacement_cost": 283379,
+    "market_value": 83528,
+    "scrap_value": 9739
   },
   {
     "id": 58,
@@ -1099,7 +1441,13 @@
     "current_status": "repair",
     "location": "Hangar B",
     "next_overhaul_due_fh": 6349,
-    "next_overhaul_due_fc": 292
+    "next_overhaul_due_fc": 292,
+    "purchase_price": 48259,
+    "repair_cost_estimate": 12128,
+    "overhaul_cost": 21682,
+    "replacement_cost": 61674,
+    "market_value": 31776,
+    "scrap_value": 2800
   },
   {
     "id": 59,
@@ -1118,7 +1466,13 @@
     "current_status": "overhaul",
     "location": "Line DPS",
     "next_overhaul_due_fh": 23944,
-    "next_overhaul_due_fc": 3386
+    "next_overhaul_due_fc": 3386,
+    "purchase_price": 48901,
+    "repair_cost_estimate": 13206,
+    "overhaul_cost": 28345,
+    "replacement_cost": 55613,
+    "market_value": 26011,
+    "scrap_value": 4007
   },
   {
     "id": 60,
@@ -1137,7 +1491,13 @@
     "current_status": "repair",
     "location": "Shop 1",
     "next_overhaul_due_fh": null,
-    "next_overhaul_due_fc": 602
+    "next_overhaul_due_fc": 602,
+    "purchase_price": 44076,
+    "repair_cost_estimate": 8860,
+    "overhaul_cost": 22360,
+    "replacement_cost": 60403,
+    "market_value": 31439,
+    "scrap_value": 3117
   },
   {
     "id": 61,
@@ -1156,7 +1516,13 @@
     "current_status": "installed",
     "location": "Shop 2",
     "next_overhaul_due_fh": 3197,
-    "next_overhaul_due_fc": 522
+    "next_overhaul_due_fc": 522,
+    "purchase_price": 50423,
+    "repair_cost_estimate": 24142,
+    "overhaul_cost": 34668,
+    "replacement_cost": 57369,
+    "market_value": 17633,
+    "scrap_value": 4963
   },
   {
     "id": 62,
@@ -1175,7 +1541,13 @@
     "current_status": "overhaul",
     "location": "Line CGK",
     "next_overhaul_due_fh": 25760,
-    "next_overhaul_due_fc": 798
+    "next_overhaul_due_fc": 798,
+    "purchase_price": 1191700,
+    "repair_cost_estimate": 408169,
+    "overhaul_cost": 750353,
+    "replacement_cost": 1616554,
+    "market_value": 943957,
+    "scrap_value": 86942
   },
   {
     "id": 63,
@@ -1194,7 +1566,13 @@
     "current_status": "overhaul",
     "location": "Line CGK",
     "next_overhaul_due_fh": null,
-    "next_overhaul_due_fc": 1756
+    "next_overhaul_due_fc": 1756,
+    "purchase_price": 44552,
+    "repair_cost_estimate": 18388,
+    "overhaul_cost": 29065,
+    "replacement_cost": 57890,
+    "market_value": 24115,
+    "scrap_value": 1078
   },
   {
     "id": 64,
@@ -1213,7 +1591,13 @@
     "current_status": "installed",
     "location": "Line CGK",
     "next_overhaul_due_fh": 6615,
-    "next_overhaul_due_fc": 2050
+    "next_overhaul_due_fc": 2050,
+    "purchase_price": 1378730,
+    "repair_cost_estimate": 348247,
+    "overhaul_cost": 686795,
+    "replacement_cost": 1680971,
+    "market_value": 872735,
+    "scrap_value": 133255
   },
   {
     "id": 65,
@@ -1232,7 +1616,13 @@
     "current_status": "scrapped",
     "location": "Line CGK",
     "next_overhaul_due_fh": 2367,
-    "next_overhaul_due_fc": 1425
+    "next_overhaul_due_fc": 1425,
+    "purchase_price": 8087035,
+    "repair_cost_estimate": 1690321,
+    "overhaul_cost": 4134262,
+    "replacement_cost": 10174314,
+    "market_value": 2761030,
+    "scrap_value": 358608
   },
   {
     "id": 66,
@@ -1251,7 +1641,13 @@
     "current_status": "installed",
     "location": "Hangar A",
     "next_overhaul_due_fh": 3844,
-    "next_overhaul_due_fc": 2555
+    "next_overhaul_due_fc": 2555,
+    "purchase_price": 55644,
+    "repair_cost_estimate": 13754,
+    "overhaul_cost": 38877,
+    "replacement_cost": 64841,
+    "market_value": 25563,
+    "scrap_value": 3910
   },
   {
     "id": 67,
@@ -1270,7 +1666,13 @@
     "current_status": "scrapped",
     "location": "Shop 2",
     "next_overhaul_due_fh": 12059,
-    "next_overhaul_due_fc": 278
+    "next_overhaul_due_fc": 278,
+    "purchase_price": 48969,
+    "repair_cost_estimate": 9733,
+    "overhaul_cost": 29520,
+    "replacement_cost": 63690,
+    "market_value": 20761,
+    "scrap_value": 1792
   },
   {
     "id": 68,
@@ -1289,7 +1691,13 @@
     "current_status": "scrapped",
     "location": "Hangar B",
     "next_overhaul_due_fh": 5053,
-    "next_overhaul_due_fc": 4473
+    "next_overhaul_due_fc": 4473,
+    "purchase_price": 6684461,
+    "repair_cost_estimate": 2414147,
+    "overhaul_cost": 4427135,
+    "replacement_cost": 7794010,
+    "market_value": 3706327,
+    "scrap_value": 223142
   },
   {
     "id": 69,
@@ -1308,7 +1716,13 @@
     "current_status": "overhaul",
     "location": "Hangar B",
     "next_overhaul_due_fh": 29091,
-    "next_overhaul_due_fc": null
+    "next_overhaul_due_fc": null,
+    "purchase_price": 48074,
+    "repair_cost_estimate": 6992,
+    "overhaul_cost": 19256,
+    "replacement_cost": 62208,
+    "market_value": 18959,
+    "scrap_value": 3516
   },
   {
     "id": 70,
@@ -1327,7 +1741,13 @@
     "current_status": "overhaul",
     "location": "Hangar A",
     "next_overhaul_due_fh": 7603,
-    "next_overhaul_due_fc": 707
+    "next_overhaul_due_fc": 707,
+    "purchase_price": 409061,
+    "repair_cost_estimate": 60232,
+    "overhaul_cost": 168115,
+    "replacement_cost": 550464,
+    "market_value": 312373,
+    "scrap_value": 32353
   },
   {
     "id": 71,
@@ -1346,7 +1766,13 @@
     "current_status": "installed",
     "location": "Shop 1",
     "next_overhaul_due_fh": 18203,
-    "next_overhaul_due_fc": 3215
+    "next_overhaul_due_fc": 3215,
+    "purchase_price": 7535249,
+    "repair_cost_estimate": 2530930,
+    "overhaul_cost": 3793447,
+    "replacement_cost": 9284527,
+    "market_value": 3239853,
+    "scrap_value": 261852
   },
   {
     "id": 72,
@@ -1365,7 +1791,13 @@
     "current_status": "installed",
     "location": "Hangar B",
     "next_overhaul_due_fh": 2471,
-    "next_overhaul_due_fc": 5065
+    "next_overhaul_due_fc": 5065,
+    "purchase_price": 58288,
+    "repair_cost_estimate": 13116,
+    "overhaul_cost": 25289,
+    "replacement_cost": 80969,
+    "market_value": 29807,
+    "scrap_value": 1415
   },
   {
     "id": 73,
@@ -1384,7 +1816,13 @@
     "current_status": "overhaul",
     "location": "Hangar B",
     "next_overhaul_due_fh": 5514,
-    "next_overhaul_due_fc": 3827
+    "next_overhaul_due_fc": 3827,
+    "purchase_price": 523010,
+    "repair_cost_estimate": 141586,
+    "overhaul_cost": 354922,
+    "replacement_cost": 666542,
+    "market_value": 379159,
+    "scrap_value": 47902
   },
   {
     "id": 74,
@@ -1403,7 +1841,13 @@
     "current_status": "repair",
     "location": "Line DPS",
     "next_overhaul_due_fh": 4917,
-    "next_overhaul_due_fc": 429
+    "next_overhaul_due_fc": 429,
+    "purchase_price": 46195,
+    "repair_cost_estimate": 17456,
+    "overhaul_cost": 30129,
+    "replacement_cost": 52404,
+    "market_value": 26589,
+    "scrap_value": 4147
   },
   {
     "id": 75,
@@ -1422,7 +1866,13 @@
     "current_status": "repair",
     "location": "Line DPS",
     "next_overhaul_due_fh": 26453,
-    "next_overhaul_due_fc": 1362
+    "next_overhaul_due_fc": 1362,
+    "purchase_price": 48189,
+    "repair_cost_estimate": 12867,
+    "overhaul_cost": 33357,
+    "replacement_cost": 58289,
+    "market_value": 36947,
+    "scrap_value": 3803
   },
   {
     "id": 76,
@@ -1441,7 +1891,13 @@
     "current_status": "scrapped",
     "location": "Shop 1",
     "next_overhaul_due_fh": 4514,
-    "next_overhaul_due_fc": 1185
+    "next_overhaul_due_fc": 1185,
+    "purchase_price": 456860,
+    "repair_cost_estimate": 137509,
+    "overhaul_cost": 213106,
+    "replacement_cost": 570132,
+    "market_value": 288859,
+    "scrap_value": 36869
   },
   {
     "id": 77,
@@ -1460,7 +1916,13 @@
     "current_status": "in_stock",
     "location": "Line DPS",
     "next_overhaul_due_fh": 2971,
-    "next_overhaul_due_fc": 8720
+    "next_overhaul_due_fc": 8720,
+    "purchase_price": 46060,
+    "repair_cost_estimate": 8936,
+    "overhaul_cost": 22024,
+    "replacement_cost": 61217,
+    "market_value": 24617,
+    "scrap_value": 3316
   },
   {
     "id": 78,
@@ -1479,7 +1941,13 @@
     "current_status": "in_stock",
     "location": "Shop 2",
     "next_overhaul_due_fh": 23255,
-    "next_overhaul_due_fc": 1133
+    "next_overhaul_due_fc": 1133,
+    "purchase_price": 48200,
+    "repair_cost_estimate": 15816,
+    "overhaul_cost": 24289,
+    "replacement_cost": 61967,
+    "market_value": 22351,
+    "scrap_value": 2546
   },
   {
     "id": 79,
@@ -1498,7 +1966,13 @@
     "current_status": "in_stock",
     "location": "Shop 2",
     "next_overhaul_due_fh": 9898,
-    "next_overhaul_due_fc": 884
+    "next_overhaul_due_fc": 884,
+    "purchase_price": 43574,
+    "repair_cost_estimate": 15734,
+    "overhaul_cost": 22891,
+    "replacement_cost": 60980,
+    "market_value": 20453,
+    "scrap_value": 3649
   },
   {
     "id": 80,
@@ -1517,7 +1991,13 @@
     "current_status": "overhaul",
     "location": "Shop 2",
     "next_overhaul_due_fh": 2995,
-    "next_overhaul_due_fc": 2395
+    "next_overhaul_due_fc": 2395,
+    "purchase_price": 48954,
+    "repair_cost_estimate": 12076,
+    "overhaul_cost": 31124,
+    "replacement_cost": 58898,
+    "market_value": 28871,
+    "scrap_value": 4303
   },
   {
     "id": 81,
@@ -1536,7 +2016,13 @@
     "current_status": "repair",
     "location": "Hangar A",
     "next_overhaul_due_fh": 6696,
-    "next_overhaul_due_fc": 701
+    "next_overhaul_due_fc": 701,
+    "purchase_price": 41251,
+    "repair_cost_estimate": 10895,
+    "overhaul_cost": 28052,
+    "replacement_cost": 56465,
+    "market_value": 13988,
+    "scrap_value": 1123
   },
   {
     "id": 82,
@@ -1555,7 +2041,13 @@
     "current_status": "scrapped",
     "location": "Hangar B",
     "next_overhaul_due_fh": 6272,
-    "next_overhaul_due_fc": 780
+    "next_overhaul_due_fc": 780,
+    "purchase_price": 47064,
+    "repair_cost_estimate": 17406,
+    "overhaul_cost": 29247,
+    "replacement_cost": 60388,
+    "market_value": 15869,
+    "scrap_value": 2050
   },
   {
     "id": 83,
@@ -1574,7 +2066,13 @@
     "current_status": "in_stock",
     "location": "Shop 2",
     "next_overhaul_due_fh": 6789,
-    "next_overhaul_due_fc": 3772
+    "next_overhaul_due_fc": 3772,
+    "purchase_price": 40363,
+    "repair_cost_estimate": 7514,
+    "overhaul_cost": 19317,
+    "replacement_cost": 55774,
+    "market_value": 18709,
+    "scrap_value": 3610
   },
   {
     "id": 84,
@@ -1593,7 +2091,13 @@
     "current_status": "in_stock",
     "location": "Line DPS",
     "next_overhaul_due_fh": 14372,
-    "next_overhaul_due_fc": 9990
+    "next_overhaul_due_fc": 9990,
+    "purchase_price": 562421,
+    "repair_cost_estimate": 132818,
+    "overhaul_cost": 302288,
+    "replacement_cost": 743390,
+    "market_value": 191719,
+    "scrap_value": 26868
   },
   {
     "id": 85,
@@ -1612,7 +2116,13 @@
     "current_status": "repair",
     "location": "Shop 2",
     "next_overhaul_due_fh": null,
-    "next_overhaul_due_fc": 7513
+    "next_overhaul_due_fc": 7513,
+    "purchase_price": 288040,
+    "repair_cost_estimate": 92406,
+    "overhaul_cost": 148639,
+    "replacement_cost": 393554,
+    "market_value": 130507,
+    "scrap_value": 15420
   },
   {
     "id": 86,
@@ -1631,7 +2141,13 @@
     "current_status": "overhaul",
     "location": "Shop 2",
     "next_overhaul_due_fh": 3167,
-    "next_overhaul_due_fc": 3167
+    "next_overhaul_due_fc": 3167,
+    "purchase_price": 51163,
+    "repair_cost_estimate": 10598,
+    "overhaul_cost": 24569,
+    "replacement_cost": 66680,
+    "market_value": 16653,
+    "scrap_value": 1454
   },
   {
     "id": 87,
@@ -1650,7 +2166,13 @@
     "current_status": "overhaul",
     "location": "Line CGK",
     "next_overhaul_due_fh": 10139,
-    "next_overhaul_due_fc": 1599
+    "next_overhaul_due_fc": 1599,
+    "purchase_price": 42748,
+    "repair_cost_estimate": 8595,
+    "overhaul_cost": 25294,
+    "replacement_cost": 51957,
+    "market_value": 21992,
+    "scrap_value": 2587
   },
   {
     "id": 88,
@@ -1669,7 +2191,13 @@
     "current_status": "in_stock",
     "location": "Line CGK",
     "next_overhaul_due_fh": null,
-    "next_overhaul_due_fc": 8977
+    "next_overhaul_due_fc": 8977,
+    "purchase_price": 410263,
+    "repair_cost_estimate": 100994,
+    "overhaul_cost": 249637,
+    "replacement_cost": 471490,
+    "market_value": 194211,
+    "scrap_value": 26815
   },
   {
     "id": 89,
@@ -1688,7 +2216,13 @@
     "current_status": "repair",
     "location": "Line CGK",
     "next_overhaul_due_fh": 2305,
-    "next_overhaul_due_fc": 4562
+    "next_overhaul_due_fc": 4562,
+    "purchase_price": 570395,
+    "repair_cost_estimate": 150548,
+    "overhaul_cost": 389096,
+    "replacement_cost": 781474,
+    "market_value": 374903,
+    "scrap_value": 14060
   },
   {
     "id": 90,
@@ -1707,7 +2241,13 @@
     "current_status": "repair",
     "location": "Hangar B",
     "next_overhaul_due_fh": 2633,
-    "next_overhaul_due_fc": 2190
+    "next_overhaul_due_fc": 2190,
+    "purchase_price": 7045042,
+    "repair_cost_estimate": 1873833,
+    "overhaul_cost": 4037508,
+    "replacement_cost": 9170242,
+    "market_value": 4999232,
+    "scrap_value": 157800
   },
   {
     "id": 91,
@@ -1726,7 +2266,13 @@
     "current_status": "scrapped",
     "location": "Line CGK",
     "next_overhaul_due_fh": 2848,
-    "next_overhaul_due_fc": 1563
+    "next_overhaul_due_fc": 1563,
+    "purchase_price": 208536,
+    "repair_cost_estimate": 60077,
+    "overhaul_cost": 91878,
+    "replacement_cost": 288124,
+    "market_value": 102040,
+    "scrap_value": 19599
   },
   {
     "id": 92,
@@ -1745,7 +2291,13 @@
     "current_status": "overhaul",
     "location": "Line DPS",
     "next_overhaul_due_fh": null,
-    "next_overhaul_due_fc": 3150
+    "next_overhaul_due_fc": 3150,
+    "purchase_price": 57968,
+    "repair_cost_estimate": 13630,
+    "overhaul_cost": 24260,
+    "replacement_cost": 75597,
+    "market_value": 42262,
+    "scrap_value": 5273
   },
   {
     "id": 93,
@@ -1764,7 +2316,13 @@
     "current_status": "scrapped",
     "location": "Line CGK",
     "next_overhaul_due_fh": null,
-    "next_overhaul_due_fc": null
+    "next_overhaul_due_fc": null,
+    "purchase_price": 243729,
+    "repair_cost_estimate": 65129,
+    "overhaul_cost": 146589,
+    "replacement_cost": 309962,
+    "market_value": 169822,
+    "scrap_value": 9185
   },
   {
     "id": 94,
@@ -1783,7 +2341,13 @@
     "current_status": "scrapped",
     "location": "Shop 2",
     "next_overhaul_due_fh": 3540,
-    "next_overhaul_due_fc": 281
+    "next_overhaul_due_fc": 281,
+    "purchase_price": 55178,
+    "repair_cost_estimate": 13362,
+    "overhaul_cost": 26661,
+    "replacement_cost": 69548,
+    "market_value": 43111,
+    "scrap_value": 3377
   },
   {
     "id": 95,
@@ -1802,7 +2366,13 @@
     "current_status": "repair",
     "location": "Shop 1",
     "next_overhaul_due_fh": 6755,
-    "next_overhaul_due_fc": 1777
+    "next_overhaul_due_fc": 1777,
+    "purchase_price": 1129910,
+    "repair_cost_estimate": 265043,
+    "overhaul_cost": 462209,
+    "replacement_cost": 1564193,
+    "market_value": 639283,
+    "scrap_value": 103798
   },
   {
     "id": 96,
@@ -1821,7 +2391,13 @@
     "current_status": "overhaul",
     "location": "Line DPS",
     "next_overhaul_due_fh": 6694,
-    "next_overhaul_due_fc": 358
+    "next_overhaul_due_fc": 358,
+    "purchase_price": 49892,
+    "repair_cost_estimate": 9351,
+    "overhaul_cost": 22769,
+    "replacement_cost": 55377,
+    "market_value": 31010,
+    "scrap_value": 4870
   },
   {
     "id": 97,
@@ -1840,7 +2416,13 @@
     "current_status": "in_stock",
     "location": "Hangar B",
     "next_overhaul_due_fh": null,
-    "next_overhaul_due_fc": null
+    "next_overhaul_due_fc": null,
+    "purchase_price": 7233051,
+    "repair_cost_estimate": 1643216,
+    "overhaul_cost": 3288665,
+    "replacement_cost": 8988032,
+    "market_value": 5650115,
+    "scrap_value": 542630
   },
   {
     "id": 98,
@@ -1859,7 +2441,13 @@
     "current_status": "scrapped",
     "location": "Line DPS",
     "next_overhaul_due_fh": 6908,
-    "next_overhaul_due_fc": 267
+    "next_overhaul_due_fc": 267,
+    "purchase_price": 40247,
+    "repair_cost_estimate": 9180,
+    "overhaul_cost": 24374,
+    "replacement_cost": 45412,
+    "market_value": 27934,
+    "scrap_value": 3586
   },
   {
     "id": 99,
@@ -1878,7 +2466,13 @@
     "current_status": "overhaul",
     "location": "Hangar A",
     "next_overhaul_due_fh": 3255,
-    "next_overhaul_due_fc": 871
+    "next_overhaul_due_fc": 871,
+    "purchase_price": 7197908,
+    "repair_cost_estimate": 1583307,
+    "overhaul_cost": 4165567,
+    "replacement_cost": 9979047,
+    "market_value": 2274151,
+    "scrap_value": 186081
   },
   {
     "id": 100,
@@ -1897,7 +2491,13 @@
     "current_status": "repair",
     "location": "Hangar B",
     "next_overhaul_due_fh": 7180,
-    "next_overhaul_due_fc": 2008
+    "next_overhaul_due_fc": 2008,
+    "purchase_price": 46605,
+    "repair_cost_estimate": 12228,
+    "overhaul_cost": 28320,
+    "replacement_cost": 53741,
+    "market_value": 28462,
+    "scrap_value": 3128
   },
   {
     "id": 101,
@@ -1916,7 +2516,13 @@
     "current_status": "installed",
     "location": "Line CGK",
     "next_overhaul_due_fh": 4158,
-    "next_overhaul_due_fc": null
+    "next_overhaul_due_fc": null,
+    "purchase_price": 8828882,
+    "repair_cost_estimate": 1675111,
+    "overhaul_cost": 3792272,
+    "replacement_cost": 10951056,
+    "market_value": 2661185,
+    "scrap_value": 313258
   },
   {
     "id": 102,
@@ -1935,7 +2541,13 @@
     "current_status": "scrapped",
     "location": "Hangar B",
     "next_overhaul_due_fh": null,
-    "next_overhaul_due_fc": 7083
+    "next_overhaul_due_fc": 7083,
+    "purchase_price": 248733,
+    "repair_cost_estimate": 106676,
+    "overhaul_cost": 157141,
+    "replacement_cost": 293188,
+    "market_value": 159407,
+    "scrap_value": 9400
   },
   {
     "id": 103,
@@ -1954,7 +2566,13 @@
     "current_status": "scrapped",
     "location": "Line CGK",
     "next_overhaul_due_fh": 24665,
-    "next_overhaul_due_fc": 1681
+    "next_overhaul_due_fc": 1681,
+    "purchase_price": 245545,
+    "repair_cost_estimate": 92601,
+    "overhaul_cost": 162189,
+    "replacement_cost": 291820,
+    "market_value": 140233,
+    "scrap_value": 18650
   },
   {
     "id": 104,
@@ -1973,7 +2591,13 @@
     "current_status": "overhaul",
     "location": "Hangar B",
     "next_overhaul_due_fh": 2989,
-    "next_overhaul_due_fc": 6968
+    "next_overhaul_due_fc": 6968,
+    "purchase_price": 49222,
+    "repair_cost_estimate": 11840,
+    "overhaul_cost": 25304,
+    "replacement_cost": 66267,
+    "market_value": 38495,
+    "scrap_value": 4510
   },
   {
     "id": 105,
@@ -1992,7 +2616,13 @@
     "current_status": "overhaul",
     "location": "Shop 2",
     "next_overhaul_due_fh": 5255,
-    "next_overhaul_due_fc": 2864
+    "next_overhaul_due_fc": 2864,
+    "purchase_price": 56029,
+    "repair_cost_estimate": 13672,
+    "overhaul_cost": 27595,
+    "replacement_cost": 64702,
+    "market_value": 24552,
+    "scrap_value": 1477
   },
   {
     "id": 106,
@@ -2011,7 +2641,13 @@
     "current_status": "scrapped",
     "location": "Hangar A",
     "next_overhaul_due_fh": 4073,
-    "next_overhaul_due_fc": 2803
+    "next_overhaul_due_fc": 2803,
+    "purchase_price": 48339,
+    "repair_cost_estimate": 13990,
+    "overhaul_cost": 31234,
+    "replacement_cost": 56841,
+    "market_value": 27833,
+    "scrap_value": 3118
   },
   {
     "id": 107,
@@ -2030,7 +2666,13 @@
     "current_status": "installed",
     "location": "Hangar B",
     "next_overhaul_due_fh": 4832,
-    "next_overhaul_due_fc": 2962
+    "next_overhaul_due_fc": 2962,
+    "purchase_price": 985805,
+    "repair_cost_estimate": 277542,
+    "overhaul_cost": 590841,
+    "replacement_cost": 1186899,
+    "market_value": 486871,
+    "scrap_value": 26534
   },
   {
     "id": 108,
@@ -2049,7 +2691,13 @@
     "current_status": "in_stock",
     "location": "Line CGK",
     "next_overhaul_due_fh": 9258,
-    "next_overhaul_due_fc": 321
+    "next_overhaul_due_fc": 321,
+    "purchase_price": 41459,
+    "repair_cost_estimate": 11175,
+    "overhaul_cost": 28178,
+    "replacement_cost": 47637,
+    "market_value": 27461,
+    "scrap_value": 2975
   },
   {
     "id": 109,
@@ -2068,7 +2716,13 @@
     "current_status": "scrapped",
     "location": "Line DPS",
     "next_overhaul_due_fh": 4386,
-    "next_overhaul_due_fc": 9694
+    "next_overhaul_due_fc": 9694,
+    "purchase_price": 510495,
+    "repair_cost_estimate": 143676,
+    "overhaul_cost": 217377,
+    "replacement_cost": 572713,
+    "market_value": 370376,
+    "scrap_value": 12520
   },
   {
     "id": 110,
@@ -2087,7 +2741,13 @@
     "current_status": "in_stock",
     "location": "Line CGK",
     "next_overhaul_due_fh": null,
-    "next_overhaul_due_fc": 2490
+    "next_overhaul_due_fc": 2490,
+    "purchase_price": 8245117,
+    "repair_cost_estimate": 2186613,
+    "overhaul_cost": 3360083,
+    "replacement_cost": 11380568,
+    "market_value": 2494078,
+    "scrap_value": 744999
   },
   {
     "id": 111,
@@ -2106,7 +2766,13 @@
     "current_status": "repair",
     "location": "Shop 2",
     "next_overhaul_due_fh": 3397,
-    "next_overhaul_due_fc": 6841
+    "next_overhaul_due_fc": 6841,
+    "purchase_price": 47896,
+    "repair_cost_estimate": 16188,
+    "overhaul_cost": 27005,
+    "replacement_cost": 59008,
+    "market_value": 18781,
+    "scrap_value": 3723
   },
   {
     "id": 112,
@@ -2125,7 +2791,13 @@
     "current_status": "installed",
     "location": "Shop 2",
     "next_overhaul_due_fh": 7830,
-    "next_overhaul_due_fc": 1187
+    "next_overhaul_due_fc": 1187,
+    "purchase_price": 53005,
+    "repair_cost_estimate": 12203,
+    "overhaul_cost": 21748,
+    "replacement_cost": 66499,
+    "market_value": 22889,
+    "scrap_value": 3397
   },
   {
     "id": 113,
@@ -2144,7 +2816,13 @@
     "current_status": "overhaul",
     "location": "Line DPS",
     "next_overhaul_due_fh": 17892,
-    "next_overhaul_due_fc": 990
+    "next_overhaul_due_fc": 990,
+    "purchase_price": 9058448,
+    "repair_cost_estimate": 2824876,
+    "overhaul_cost": 4088497,
+    "replacement_cost": 11798864,
+    "market_value": 6204107,
+    "scrap_value": 258559
   },
   {
     "id": 114,
@@ -2163,7 +2841,13 @@
     "current_status": "scrapped",
     "location": "Line CGK",
     "next_overhaul_due_fh": 11456,
-    "next_overhaul_due_fc": null
+    "next_overhaul_due_fc": null,
+    "purchase_price": 263919,
+    "repair_cost_estimate": 94265,
+    "overhaul_cost": 153538,
+    "replacement_cost": 353937,
+    "market_value": 103415,
+    "scrap_value": 11756
   },
   {
     "id": 115,
@@ -2182,7 +2866,13 @@
     "current_status": "overhaul",
     "location": "Shop 2",
     "next_overhaul_due_fh": 7563,
-    "next_overhaul_due_fc": 202
+    "next_overhaul_due_fc": 202,
+    "purchase_price": 56309,
+    "repair_cost_estimate": 12964,
+    "overhaul_cost": 37513,
+    "replacement_cost": 76481,
+    "market_value": 18641,
+    "scrap_value": 3564
   },
   {
     "id": 116,
@@ -2201,7 +2891,13 @@
     "current_status": "installed",
     "location": "Line CGK",
     "next_overhaul_due_fh": 5844,
-    "next_overhaul_due_fc": null
+    "next_overhaul_due_fc": null,
+    "purchase_price": 47089,
+    "repair_cost_estimate": 9123,
+    "overhaul_cost": 22567,
+    "replacement_cost": 63482,
+    "market_value": 27020,
+    "scrap_value": 1333
   },
   {
     "id": 117,
@@ -2220,7 +2916,13 @@
     "current_status": "repair",
     "location": "Shop 1",
     "next_overhaul_due_fh": 20004,
-    "next_overhaul_due_fc": 2031
+    "next_overhaul_due_fc": 2031,
+    "purchase_price": 45822,
+    "repair_cost_estimate": 12887,
+    "overhaul_cost": 25076,
+    "replacement_cost": 54448,
+    "market_value": 14986,
+    "scrap_value": 2993
   },
   {
     "id": 118,
@@ -2239,7 +2941,13 @@
     "current_status": "repair",
     "location": "Hangar B",
     "next_overhaul_due_fh": 3531,
-    "next_overhaul_due_fc": 1174
+    "next_overhaul_due_fc": 1174,
+    "purchase_price": 422321,
+    "repair_cost_estimate": 92592,
+    "overhaul_cost": 205110,
+    "replacement_cost": 508135,
+    "market_value": 286978,
+    "scrap_value": 41053
   },
   {
     "id": 119,
@@ -2258,7 +2966,13 @@
     "current_status": "in_stock",
     "location": "Hangar B",
     "next_overhaul_due_fh": 8346,
-    "next_overhaul_due_fc": 971
+    "next_overhaul_due_fc": 971,
+    "purchase_price": 46333,
+    "repair_cost_estimate": 16247,
+    "overhaul_cost": 30391,
+    "replacement_cost": 58196,
+    "market_value": 16166,
+    "scrap_value": 1894
   },
   {
     "id": 120,
@@ -2277,7 +2991,13 @@
     "current_status": "scrapped",
     "location": "Shop 2",
     "next_overhaul_due_fh": 4594,
-    "next_overhaul_due_fc": 2895
+    "next_overhaul_due_fc": 2895,
+    "purchase_price": 591826,
+    "repair_cost_estimate": 240976,
+    "overhaul_cost": 345453,
+    "replacement_cost": 746033,
+    "market_value": 333340,
+    "scrap_value": 55282
   },
   {
     "id": 121,
@@ -2296,7 +3016,13 @@
     "current_status": "installed",
     "location": "Shop 2",
     "next_overhaul_due_fh": null,
-    "next_overhaul_due_fc": 2525
+    "next_overhaul_due_fc": 2525,
+    "purchase_price": 56866,
+    "repair_cost_estimate": 21948,
+    "overhaul_cost": 33226,
+    "replacement_cost": 70069,
+    "market_value": 43603,
+    "scrap_value": 2805
   },
   {
     "id": 122,
@@ -2315,7 +3041,13 @@
     "current_status": "installed",
     "location": "Shop 2",
     "next_overhaul_due_fh": null,
-    "next_overhaul_due_fc": 9937
+    "next_overhaul_due_fc": 9937,
+    "purchase_price": 57261,
+    "repair_cost_estimate": 16277,
+    "overhaul_cost": 27096,
+    "replacement_cost": 66972,
+    "market_value": 19987,
+    "scrap_value": 2804
   },
   {
     "id": 123,
@@ -2334,7 +3066,13 @@
     "current_status": "overhaul",
     "location": "Hangar B",
     "next_overhaul_due_fh": 5583,
-    "next_overhaul_due_fc": 264
+    "next_overhaul_due_fc": 264,
+    "purchase_price": 46045,
+    "repair_cost_estimate": 15968,
+    "overhaul_cost": 27445,
+    "replacement_cost": 52771,
+    "market_value": 33855,
+    "scrap_value": 3436
   },
   {
     "id": 124,
@@ -2353,7 +3091,13 @@
     "current_status": "overhaul",
     "location": "Line DPS",
     "next_overhaul_due_fh": null,
-    "next_overhaul_due_fc": 2751
+    "next_overhaul_due_fc": 2751,
+    "purchase_price": 8228305,
+    "repair_cost_estimate": 1365041,
+    "overhaul_cost": 4494071,
+    "replacement_cost": 11514712,
+    "market_value": 4175674,
+    "scrap_value": 519385
   },
   {
     "id": 125,
@@ -2372,7 +3116,13 @@
     "current_status": "scrapped",
     "location": "Line DPS",
     "next_overhaul_due_fh": 4156,
-    "next_overhaul_due_fc": 1730
+    "next_overhaul_due_fc": 1730,
+    "purchase_price": 48959,
+    "repair_cost_estimate": 9765,
+    "overhaul_cost": 28475,
+    "replacement_cost": 64148,
+    "market_value": 37573,
+    "scrap_value": 2528
   },
   {
     "id": 126,
@@ -2391,7 +3141,13 @@
     "current_status": "scrapped",
     "location": "Hangar B",
     "next_overhaul_due_fh": 14179,
-    "next_overhaul_due_fc": 4024
+    "next_overhaul_due_fc": 4024,
+    "purchase_price": 55046,
+    "repair_cost_estimate": 11354,
+    "overhaul_cost": 29110,
+    "replacement_cost": 64560,
+    "market_value": 32601,
+    "scrap_value": 4556
   },
   {
     "id": 127,
@@ -2410,7 +3166,13 @@
     "current_status": "overhaul",
     "location": "Line CGK",
     "next_overhaul_due_fh": 21045,
-    "next_overhaul_due_fc": 2515
+    "next_overhaul_due_fc": 2515,
+    "purchase_price": 51836,
+    "repair_cost_estimate": 10717,
+    "overhaul_cost": 20762,
+    "replacement_cost": 64083,
+    "market_value": 18395,
+    "scrap_value": 3704
   },
   {
     "id": 128,
@@ -2429,7 +3191,13 @@
     "current_status": "scrapped",
     "location": "Shop 2",
     "next_overhaul_due_fh": null,
-    "next_overhaul_due_fc": null
+    "next_overhaul_due_fc": null,
+    "purchase_price": 6816878,
+    "repair_cost_estimate": 2162652,
+    "overhaul_cost": 3436649,
+    "replacement_cost": 7942003,
+    "market_value": 4189488,
+    "scrap_value": 282234
   },
   {
     "id": 129,
@@ -2448,7 +3216,13 @@
     "current_status": "repair",
     "location": "Hangar B",
     "next_overhaul_due_fh": 5294,
-    "next_overhaul_due_fc": 1050
+    "next_overhaul_due_fc": 1050,
+    "purchase_price": 55281,
+    "repair_cost_estimate": 10620,
+    "overhaul_cost": 28753,
+    "replacement_cost": 74876,
+    "market_value": 18833,
+    "scrap_value": 4135
   },
   {
     "id": 130,
@@ -2467,7 +3241,13 @@
     "current_status": "in_stock",
     "location": "Hangar B",
     "next_overhaul_due_fh": 9982,
-    "next_overhaul_due_fc": 761
+    "next_overhaul_due_fc": 761,
+    "purchase_price": 1055649,
+    "repair_cost_estimate": 345455,
+    "overhaul_cost": 507824,
+    "replacement_cost": 1439837,
+    "market_value": 431898,
+    "scrap_value": 42395
   },
   {
     "id": 131,
@@ -2486,7 +3266,13 @@
     "current_status": "installed",
     "location": "Hangar B",
     "next_overhaul_due_fh": 9633,
-    "next_overhaul_due_fc": null
+    "next_overhaul_due_fc": null,
+    "purchase_price": 41642,
+    "repair_cost_estimate": 9734,
+    "overhaul_cost": 21193,
+    "replacement_cost": 47355,
+    "market_value": 17726,
+    "scrap_value": 1719
   },
   {
     "id": 132,
@@ -2505,7 +3291,13 @@
     "current_status": "in_stock",
     "location": "Hangar A",
     "next_overhaul_due_fh": 11817,
-    "next_overhaul_due_fc": 8559
+    "next_overhaul_due_fc": 8559,
+    "purchase_price": 46249,
+    "repair_cost_estimate": 13815,
+    "overhaul_cost": 31362,
+    "replacement_cost": 60632,
+    "market_value": 15166,
+    "scrap_value": 1469
   },
   {
     "id": 133,
@@ -2524,7 +3316,13 @@
     "current_status": "repair",
     "location": "Line DPS",
     "next_overhaul_due_fh": 9498,
-    "next_overhaul_due_fc": 2209
+    "next_overhaul_due_fc": 2209,
+    "purchase_price": 7861544,
+    "repair_cost_estimate": 2758106,
+    "overhaul_cost": 5439331,
+    "replacement_cost": 9522249,
+    "market_value": 3258276,
+    "scrap_value": 715429
   },
   {
     "id": 134,
@@ -2543,7 +3341,13 @@
     "current_status": "repair",
     "location": "Shop 1",
     "next_overhaul_due_fh": null,
-    "next_overhaul_due_fc": 2946
+    "next_overhaul_due_fc": 2946,
+    "purchase_price": 58481,
+    "repair_cost_estimate": 13108,
+    "overhaul_cost": 25554,
+    "replacement_cost": 74218,
+    "market_value": 22464,
+    "scrap_value": 4675
   },
   {
     "id": 135,
@@ -2562,7 +3366,13 @@
     "current_status": "scrapped",
     "location": "Shop 1",
     "next_overhaul_due_fh": 19015,
-    "next_overhaul_due_fc": 1959
+    "next_overhaul_due_fc": 1959,
+    "purchase_price": 40285,
+    "repair_cost_estimate": 6785,
+    "overhaul_cost": 19922,
+    "replacement_cost": 54128,
+    "market_value": 17504,
+    "scrap_value": 2654
   },
   {
     "id": 136,
@@ -2581,7 +3391,13 @@
     "current_status": "installed",
     "location": "Line CGK",
     "next_overhaul_due_fh": 6969,
-    "next_overhaul_due_fc": 306
+    "next_overhaul_due_fc": 306,
+    "purchase_price": 262236,
+    "repair_cost_estimate": 107042,
+    "overhaul_cost": 165803,
+    "replacement_cost": 319411,
+    "market_value": 154305,
+    "scrap_value": 16484
   },
   {
     "id": 137,
@@ -2600,7 +3416,13 @@
     "current_status": "scrapped",
     "location": "Line DPS",
     "next_overhaul_due_fh": 4968,
-    "next_overhaul_due_fc": null
+    "next_overhaul_due_fc": null,
+    "purchase_price": 241534,
+    "repair_cost_estimate": 106289,
+    "overhaul_cost": 159130,
+    "replacement_cost": 298292,
+    "market_value": 141757,
+    "scrap_value": 22471
   },
   {
     "id": 138,
@@ -2619,7 +3441,13 @@
     "current_status": "installed",
     "location": "Line DPS",
     "next_overhaul_due_fh": 25218,
-    "next_overhaul_due_fc": 2560
+    "next_overhaul_due_fc": 2560,
+    "purchase_price": 1213026,
+    "repair_cost_estimate": 353945,
+    "overhaul_cost": 749717,
+    "replacement_cost": 1334823,
+    "market_value": 790839,
+    "scrap_value": 36362
   },
   {
     "id": 139,
@@ -2638,7 +3466,13 @@
     "current_status": "overhaul",
     "location": "Shop 2",
     "next_overhaul_due_fh": 12163,
-    "next_overhaul_due_fc": 1771
+    "next_overhaul_due_fc": 1771,
+    "purchase_price": 40811,
+    "repair_cost_estimate": 15624,
+    "overhaul_cost": 24372,
+    "replacement_cost": 46310,
+    "market_value": 13505,
+    "scrap_value": 1738
   },
   {
     "id": 140,
@@ -2657,7 +3491,13 @@
     "current_status": "scrapped",
     "location": "Hangar A",
     "next_overhaul_due_fh": 13721,
-    "next_overhaul_due_fc": null
+    "next_overhaul_due_fc": null,
+    "purchase_price": 40991,
+    "repair_cost_estimate": 12185,
+    "overhaul_cost": 27374,
+    "replacement_cost": 56509,
+    "market_value": 19389,
+    "scrap_value": 3925
   },
   {
     "id": 141,
@@ -2676,7 +3516,13 @@
     "current_status": "overhaul",
     "location": "Hangar A",
     "next_overhaul_due_fh": 2165,
-    "next_overhaul_due_fc": 460
+    "next_overhaul_due_fc": 460,
+    "purchase_price": 56269,
+    "repair_cost_estimate": 27264,
+    "overhaul_cost": 39232,
+    "replacement_cost": 76152,
+    "market_value": 18118,
+    "scrap_value": 2319
   },
   {
     "id": 142,
@@ -2695,7 +3541,13 @@
     "current_status": "overhaul",
     "location": "Hangar B",
     "next_overhaul_due_fh": null,
-    "next_overhaul_due_fc": 421
+    "next_overhaul_due_fc": 421,
+    "purchase_price": 486020,
+    "repair_cost_estimate": 134228,
+    "overhaul_cost": 283906,
+    "replacement_cost": 560011,
+    "market_value": 303717,
+    "scrap_value": 32919
   },
   {
     "id": 143,
@@ -2714,7 +3566,13 @@
     "current_status": "scrapped",
     "location": "Line DPS",
     "next_overhaul_due_fh": 1992,
-    "next_overhaul_due_fc": 3451
+    "next_overhaul_due_fc": 3451,
+    "purchase_price": 52553,
+    "repair_cost_estimate": 9009,
+    "overhaul_cost": 25165,
+    "replacement_cost": 71059,
+    "market_value": 39079,
+    "scrap_value": 2365
   },
   {
     "id": 144,
@@ -2733,7 +3591,13 @@
     "current_status": "overhaul",
     "location": "Line CGK",
     "next_overhaul_due_fh": 8037,
-    "next_overhaul_due_fc": 981
+    "next_overhaul_due_fc": 981,
+    "purchase_price": 58774,
+    "repair_cost_estimate": 24512,
+    "overhaul_cost": 37509,
+    "replacement_cost": 78752,
+    "market_value": 42370,
+    "scrap_value": 3423
   },
   {
     "id": 145,
@@ -2752,7 +3616,13 @@
     "current_status": "overhaul",
     "location": "Hangar B",
     "next_overhaul_due_fh": 4128,
-    "next_overhaul_due_fc": 3276
+    "next_overhaul_due_fc": 3276,
+    "purchase_price": 493575,
+    "repair_cost_estimate": 153278,
+    "overhaul_cost": 323915,
+    "replacement_cost": 559237,
+    "market_value": 296805,
+    "scrap_value": 47517
   },
   {
     "id": 146,
@@ -2771,7 +3641,13 @@
     "current_status": "repair",
     "location": "Line DPS",
     "next_overhaul_due_fh": 4471,
-    "next_overhaul_due_fc": null
+    "next_overhaul_due_fc": null,
+    "purchase_price": 52946,
+    "repair_cost_estimate": 7623,
+    "overhaul_cost": 21719,
+    "replacement_cost": 70519,
+    "market_value": 25702,
+    "scrap_value": 2352
   },
   {
     "id": 147,
@@ -2790,7 +3666,13 @@
     "current_status": "scrapped",
     "location": "Line CGK",
     "next_overhaul_due_fh": 1348,
-    "next_overhaul_due_fc": 1410
+    "next_overhaul_due_fc": 1410,
+    "purchase_price": 8722183,
+    "repair_cost_estimate": 2648675,
+    "overhaul_cost": 4363900,
+    "replacement_cost": 10041117,
+    "market_value": 5744919,
+    "scrap_value": 677253
   },
   {
     "id": 148,
@@ -2809,7 +3691,13 @@
     "current_status": "overhaul",
     "location": "Shop 2",
     "next_overhaul_due_fh": 3747,
-    "next_overhaul_due_fc": null
+    "next_overhaul_due_fc": null,
+    "purchase_price": 234805,
+    "repair_cost_estimate": 75270,
+    "overhaul_cost": 124847,
+    "replacement_cost": 310169,
+    "market_value": 154655,
+    "scrap_value": 21627
   },
   {
     "id": 149,
@@ -2828,7 +3716,13 @@
     "current_status": "overhaul",
     "location": "Line CGK",
     "next_overhaul_due_fh": 1042,
-    "next_overhaul_due_fc": 4457
+    "next_overhaul_due_fc": 4457,
+    "purchase_price": 1321145,
+    "repair_cost_estimate": 393103,
+    "overhaul_cost": 713515,
+    "replacement_cost": 1492832,
+    "market_value": 431543,
+    "scrap_value": 57876
   },
   {
     "id": 150,
@@ -2847,7 +3741,13 @@
     "current_status": "repair",
     "location": "Line CGK",
     "next_overhaul_due_fh": null,
-    "next_overhaul_due_fc": 900
+    "next_overhaul_due_fc": 900,
+    "purchase_price": 476434,
+    "repair_cost_estimate": 119557,
+    "overhaul_cost": 251806,
+    "replacement_cost": 538156,
+    "market_value": 206571,
+    "scrap_value": 10205
   },
   {
     "id": 151,
@@ -2866,7 +3766,13 @@
     "current_status": "overhaul",
     "location": "Line DPS",
     "next_overhaul_due_fh": 2990,
-    "next_overhaul_due_fc": null
+    "next_overhaul_due_fc": null,
+    "purchase_price": 59263,
+    "repair_cost_estimate": 17468,
+    "overhaul_cost": 32669,
+    "replacement_cost": 79448,
+    "market_value": 42791,
+    "scrap_value": 1646
   },
   {
     "id": 152,
@@ -2885,7 +3791,13 @@
     "current_status": "scrapped",
     "location": "Line CGK",
     "next_overhaul_due_fh": null,
-    "next_overhaul_due_fc": 2890
+    "next_overhaul_due_fc": 2890,
+    "purchase_price": 45408,
+    "repair_cost_estimate": 15446,
+    "overhaul_cost": 28818,
+    "replacement_cost": 59947,
+    "market_value": 20391,
+    "scrap_value": 3317
   },
   {
     "id": 153,
@@ -2904,7 +3816,13 @@
     "current_status": "repair",
     "location": "Hangar B",
     "next_overhaul_due_fh": 3446,
-    "next_overhaul_due_fc": 6225
+    "next_overhaul_due_fc": 6225,
+    "purchase_price": 54014,
+    "repair_cost_estimate": 7416,
+    "overhaul_cost": 22741,
+    "replacement_cost": 68501,
+    "market_value": 17356,
+    "scrap_value": 5066
   },
   {
     "id": 154,
@@ -2923,7 +3841,13 @@
     "current_status": "installed",
     "location": "Shop 2",
     "next_overhaul_due_fh": 3366,
-    "next_overhaul_due_fc": 3551
+    "next_overhaul_due_fc": 3551,
+    "purchase_price": 51566,
+    "repair_cost_estimate": 15107,
+    "overhaul_cost": 23916,
+    "replacement_cost": 62035,
+    "market_value": 27275,
+    "scrap_value": 2579
   },
   {
     "id": 155,
@@ -2942,7 +3866,13 @@
     "current_status": "scrapped",
     "location": "Shop 1",
     "next_overhaul_due_fh": 14249,
-    "next_overhaul_due_fc": 1000
+    "next_overhaul_due_fc": 1000,
+    "purchase_price": 7098956,
+    "repair_cost_estimate": 2833718,
+    "overhaul_cost": 4256393,
+    "replacement_cost": 8562256,
+    "market_value": 5408292,
+    "scrap_value": 432851
   },
   {
     "id": 156,
@@ -2961,7 +3891,13 @@
     "current_status": "overhaul",
     "location": "Shop 2",
     "next_overhaul_due_fh": null,
-    "next_overhaul_due_fc": 1412
+    "next_overhaul_due_fc": 1412,
+    "purchase_price": 54046,
+    "repair_cost_estimate": 14387,
+    "overhaul_cost": 24731,
+    "replacement_cost": 64138,
+    "market_value": 37009,
+    "scrap_value": 5163
   },
   {
     "id": 157,
@@ -2980,7 +3916,13 @@
     "current_status": "installed",
     "location": "Line DPS",
     "next_overhaul_due_fh": 3726,
-    "next_overhaul_due_fc": 404
+    "next_overhaul_due_fc": 404,
+    "purchase_price": 1115575,
+    "repair_cost_estimate": 292482,
+    "overhaul_cost": 671099,
+    "replacement_cost": 1429444,
+    "market_value": 606460,
+    "scrap_value": 61811
   },
   {
     "id": 158,
@@ -2999,7 +3941,13 @@
     "current_status": "installed",
     "location": "Line CGK",
     "next_overhaul_due_fh": null,
-    "next_overhaul_due_fc": 963
+    "next_overhaul_due_fc": 963,
+    "purchase_price": 990838,
+    "repair_cost_estimate": 251787,
+    "overhaul_cost": 399559,
+    "replacement_cost": 1183762,
+    "market_value": 374324,
+    "scrap_value": 28993
   },
   {
     "id": 159,
@@ -3018,7 +3966,13 @@
     "current_status": "scrapped",
     "location": "Line DPS",
     "next_overhaul_due_fh": 4615,
-    "next_overhaul_due_fc": 5343
+    "next_overhaul_due_fc": 5343,
+    "purchase_price": 55760,
+    "repair_cost_estimate": 10720,
+    "overhaul_cost": 32545,
+    "replacement_cost": 63921,
+    "market_value": 17127,
+    "scrap_value": 3567
   },
   {
     "id": 160,
@@ -3037,7 +3991,13 @@
     "current_status": "in_stock",
     "location": "Line CGK",
     "next_overhaul_due_fh": 1925,
-    "next_overhaul_due_fc": 2460
+    "next_overhaul_due_fc": 2460,
+    "purchase_price": 525737,
+    "repair_cost_estimate": 115913,
+    "overhaul_cost": 316074,
+    "replacement_cost": 590233,
+    "market_value": 321548,
+    "scrap_value": 20263
   },
   {
     "id": 161,
@@ -3056,7 +4016,13 @@
     "current_status": "overhaul",
     "location": "Line DPS",
     "next_overhaul_due_fh": 10303,
-    "next_overhaul_due_fc": 5716
+    "next_overhaul_due_fc": 5716,
+    "purchase_price": 50465,
+    "repair_cost_estimate": 6640,
+    "overhaul_cost": 21580,
+    "replacement_cost": 63335,
+    "market_value": 30223,
+    "scrap_value": 4404
   },
   {
     "id": 162,
@@ -3075,7 +4041,13 @@
     "current_status": "overhaul",
     "location": "Shop 1",
     "next_overhaul_due_fh": 13134,
-    "next_overhaul_due_fc": 1278
+    "next_overhaul_due_fc": 1278,
+    "purchase_price": 297159,
+    "repair_cost_estimate": 105347,
+    "overhaul_cost": 199832,
+    "replacement_cost": 356712,
+    "market_value": 144477,
+    "scrap_value": 16356
   },
   {
     "id": 163,
@@ -3094,7 +4066,13 @@
     "current_status": "repair",
     "location": "Line DPS",
     "next_overhaul_due_fh": null,
-    "next_overhaul_due_fc": null
+    "next_overhaul_due_fc": null,
+    "purchase_price": 247359,
+    "repair_cost_estimate": 37927,
+    "overhaul_cost": 107667,
+    "replacement_cost": 290654,
+    "market_value": 88813,
+    "scrap_value": 11321
   },
   {
     "id": 164,
@@ -3113,7 +4091,13 @@
     "current_status": "scrapped",
     "location": "Hangar A",
     "next_overhaul_due_fh": 6242,
-    "next_overhaul_due_fc": 3591
+    "next_overhaul_due_fc": 3591,
+    "purchase_price": 562571,
+    "repair_cost_estimate": 176148,
+    "overhaul_cost": 377427,
+    "replacement_cost": 628385,
+    "market_value": 406218,
+    "scrap_value": 25512
   },
   {
     "id": 165,
@@ -3132,7 +4116,13 @@
     "current_status": "scrapped",
     "location": "Hangar A",
     "next_overhaul_due_fh": 24900,
-    "next_overhaul_due_fc": 6082
+    "next_overhaul_due_fc": 6082,
+    "purchase_price": 7647724,
+    "repair_cost_estimate": 2394937,
+    "overhaul_cost": 3621725,
+    "replacement_cost": 10173800,
+    "market_value": 4495986,
+    "scrap_value": 154259
   },
   {
     "id": 166,
@@ -3151,7 +4141,13 @@
     "current_status": "repair",
     "location": "Hangar A",
     "next_overhaul_due_fh": 8745,
-    "next_overhaul_due_fc": 2495
+    "next_overhaul_due_fc": 2495,
+    "purchase_price": 47904,
+    "repair_cost_estimate": 15513,
+    "overhaul_cost": 30931,
+    "replacement_cost": 59852,
+    "market_value": 30020,
+    "scrap_value": 3884
   },
   {
     "id": 167,
@@ -3170,7 +4166,13 @@
     "current_status": "installed",
     "location": "Hangar B",
     "next_overhaul_due_fh": 16850,
-    "next_overhaul_due_fc": 5716
+    "next_overhaul_due_fc": 5716,
+    "purchase_price": 41748,
+    "repair_cost_estimate": 15752,
+    "overhaul_cost": 26240,
+    "replacement_cost": 50040,
+    "market_value": 24936,
+    "scrap_value": 3160
   },
   {
     "id": 168,
@@ -3189,7 +4191,13 @@
     "current_status": "installed",
     "location": "Shop 1",
     "next_overhaul_due_fh": 4275,
-    "next_overhaul_due_fc": 279
+    "next_overhaul_due_fc": 279,
+    "purchase_price": 56874,
+    "repair_cost_estimate": 15564,
+    "overhaul_cost": 29652,
+    "replacement_cost": 77279,
+    "market_value": 38271,
+    "scrap_value": 4725
   },
   {
     "id": 169,
@@ -3208,7 +4216,13 @@
     "current_status": "overhaul",
     "location": "Hangar A",
     "next_overhaul_due_fh": 15575,
-    "next_overhaul_due_fc": 4080
+    "next_overhaul_due_fc": 4080,
+    "purchase_price": 55199,
+    "repair_cost_estimate": 7081,
+    "overhaul_cost": 22317,
+    "replacement_cost": 70238,
+    "market_value": 40414,
+    "scrap_value": 4611
   },
   {
     "id": 170,
@@ -3227,7 +4241,13 @@
     "current_status": "overhaul",
     "location": "Hangar B",
     "next_overhaul_due_fh": 5416,
-    "next_overhaul_due_fc": 724
+    "next_overhaul_due_fc": 724,
+    "purchase_price": 226136,
+    "repair_cost_estimate": 72187,
+    "overhaul_cost": 107524,
+    "replacement_cost": 280177,
+    "market_value": 150738,
+    "scrap_value": 12839
   },
   {
     "id": 171,
@@ -3246,7 +4266,13 @@
     "current_status": "scrapped",
     "location": "Line DPS",
     "next_overhaul_due_fh": 12969,
-    "next_overhaul_due_fc": 561
+    "next_overhaul_due_fc": 561,
+    "purchase_price": 478706,
+    "repair_cost_estimate": 137344,
+    "overhaul_cost": 256056,
+    "replacement_cost": 590062,
+    "market_value": 368567,
+    "scrap_value": 20576
   },
   {
     "id": 172,
@@ -3265,7 +4291,13 @@
     "current_status": "scrapped",
     "location": "Line CGK",
     "next_overhaul_due_fh": 10427,
-    "next_overhaul_due_fc": 9201
+    "next_overhaul_due_fc": 9201,
+    "purchase_price": 204575,
+    "repair_cost_estimate": 60868,
+    "overhaul_cost": 104610,
+    "replacement_cost": 275257,
+    "market_value": 71841,
+    "scrap_value": 18820
   },
   {
     "id": 173,
@@ -3284,7 +4316,13 @@
     "current_status": "repair",
     "location": "Hangar B",
     "next_overhaul_due_fh": null,
-    "next_overhaul_due_fc": 5692
+    "next_overhaul_due_fc": 5692,
+    "purchase_price": 43636,
+    "repair_cost_estimate": 11288,
+    "overhaul_cost": 26064,
+    "replacement_cost": 49883,
+    "market_value": 21825,
+    "scrap_value": 1501
   },
   {
     "id": 174,
@@ -3303,7 +4341,13 @@
     "current_status": "overhaul",
     "location": "Shop 2",
     "next_overhaul_due_fh": 4354,
-    "next_overhaul_due_fc": null
+    "next_overhaul_due_fc": null,
+    "purchase_price": 45304,
+    "repair_cost_estimate": 6675,
+    "overhaul_cost": 18738,
+    "replacement_cost": 56781,
+    "market_value": 31841,
+    "scrap_value": 1360
   },
   {
     "id": 175,
@@ -3322,7 +4366,13 @@
     "current_status": "repair",
     "location": "Line DPS",
     "next_overhaul_due_fh": null,
-    "next_overhaul_due_fc": 2382
+    "next_overhaul_due_fc": 2382,
+    "purchase_price": 57465,
+    "repair_cost_estimate": 13255,
+    "overhaul_cost": 23282,
+    "replacement_cost": 72177,
+    "market_value": 43394,
+    "scrap_value": 2022
   },
   {
     "id": 176,
@@ -3341,7 +4391,13 @@
     "current_status": "installed",
     "location": "Line DPS",
     "next_overhaul_due_fh": 4716,
-    "next_overhaul_due_fc": 1709
+    "next_overhaul_due_fc": 1709,
+    "purchase_price": 8462323,
+    "repair_cost_estimate": 1820496,
+    "overhaul_cost": 4997361,
+    "replacement_cost": 11450707,
+    "market_value": 5115872,
+    "scrap_value": 436592
   },
   {
     "id": 177,
@@ -3360,7 +4416,13 @@
     "current_status": "scrapped",
     "location": "Hangar A",
     "next_overhaul_due_fh": 9470,
-    "next_overhaul_due_fc": 771
+    "next_overhaul_due_fc": 771,
+    "purchase_price": 55239,
+    "repair_cost_estimate": 25271,
+    "overhaul_cost": 37475,
+    "replacement_cost": 69476,
+    "market_value": 25533,
+    "scrap_value": 3687
   },
   {
     "id": 178,
@@ -3379,7 +4441,13 @@
     "current_status": "overhaul",
     "location": "Line DPS",
     "next_overhaul_due_fh": 1585,
-    "next_overhaul_due_fc": null
+    "next_overhaul_due_fc": null,
+    "purchase_price": 426694,
+    "repair_cost_estimate": 176422,
+    "overhaul_cost": 268436,
+    "replacement_cost": 496900,
+    "market_value": 284769,
+    "scrap_value": 32294
   },
   {
     "id": 179,
@@ -3398,7 +4466,13 @@
     "current_status": "overhaul",
     "location": "Line DPS",
     "next_overhaul_due_fh": 4780,
-    "next_overhaul_due_fc": 320
+    "next_overhaul_due_fc": 320,
+    "purchase_price": 251675,
+    "repair_cost_estimate": 79576,
+    "overhaul_cost": 124845,
+    "replacement_cost": 317145,
+    "market_value": 148786,
+    "scrap_value": 20876
   },
   {
     "id": 180,
@@ -3417,7 +4491,13 @@
     "current_status": "overhaul",
     "location": "Line CGK",
     "next_overhaul_due_fh": 18383,
-    "next_overhaul_due_fc": 8408
+    "next_overhaul_due_fc": 8408,
+    "purchase_price": 42949,
+    "repair_cost_estimate": 10157,
+    "overhaul_cost": 25787,
+    "replacement_cost": 59649,
+    "market_value": 19223,
+    "scrap_value": 3934
   },
   {
     "id": 181,
@@ -3436,7 +4516,13 @@
     "current_status": "overhaul",
     "location": "Line CGK",
     "next_overhaul_due_fh": 2200,
-    "next_overhaul_due_fc": 746
+    "next_overhaul_due_fc": 746,
+    "purchase_price": 56270,
+    "repair_cost_estimate": 9550,
+    "overhaul_cost": 26874,
+    "replacement_cost": 63578,
+    "market_value": 42538,
+    "scrap_value": 2403
   },
   {
     "id": 182,
@@ -3455,7 +4541,13 @@
     "current_status": "in_stock",
     "location": "Line DPS",
     "next_overhaul_due_fh": 4795,
-    "next_overhaul_due_fc": 393
+    "next_overhaul_due_fc": 393,
+    "purchase_price": 217611,
+    "repair_cost_estimate": 38393,
+    "overhaul_cost": 89230,
+    "replacement_cost": 246945,
+    "market_value": 146574,
+    "scrap_value": 10141
   },
   {
     "id": 183,
@@ -3474,7 +4566,13 @@
     "current_status": "in_stock",
     "location": "Shop 1",
     "next_overhaul_due_fh": 6149,
-    "next_overhaul_due_fc": null
+    "next_overhaul_due_fc": null,
+    "purchase_price": 53223,
+    "repair_cost_estimate": 17977,
+    "overhaul_cost": 26861,
+    "replacement_cost": 61716,
+    "market_value": 26696,
+    "scrap_value": 1582
   },
   {
     "id": 184,
@@ -3493,7 +4591,13 @@
     "current_status": "repair",
     "location": "Hangar A",
     "next_overhaul_due_fh": 3595,
-    "next_overhaul_due_fc": 1878
+    "next_overhaul_due_fc": 1878,
+    "purchase_price": 54455,
+    "repair_cost_estimate": 17377,
+    "overhaul_cost": 32830,
+    "replacement_cost": 67413,
+    "market_value": 27920,
+    "scrap_value": 1923
   },
   {
     "id": 185,
@@ -3512,7 +4616,13 @@
     "current_status": "repair",
     "location": "Shop 2",
     "next_overhaul_due_fh": 11221,
-    "next_overhaul_due_fc": 3861
+    "next_overhaul_due_fc": 3861,
+    "purchase_price": 48795,
+    "repair_cost_estimate": 16752,
+    "overhaul_cost": 24300,
+    "replacement_cost": 60208,
+    "market_value": 16946,
+    "scrap_value": 2556
   },
   {
     "id": 186,
@@ -3531,7 +4641,13 @@
     "current_status": "scrapped",
     "location": "Hangar A",
     "next_overhaul_due_fh": null,
-    "next_overhaul_due_fc": null
+    "next_overhaul_due_fc": null,
+    "purchase_price": 40926,
+    "repair_cost_estimate": 12224,
+    "overhaul_cost": 25927,
+    "replacement_cost": 53859,
+    "market_value": 31899,
+    "scrap_value": 1468
   },
   {
     "id": 187,
@@ -3550,7 +4666,13 @@
     "current_status": "installed",
     "location": "Hangar A",
     "next_overhaul_due_fh": 8434,
-    "next_overhaul_due_fc": 894
+    "next_overhaul_due_fc": 894,
+    "purchase_price": 57811,
+    "repair_cost_estimate": 16687,
+    "overhaul_cost": 25872,
+    "replacement_cost": 77956,
+    "market_value": 21966,
+    "scrap_value": 4447
   },
   {
     "id": 188,
@@ -3569,7 +4691,13 @@
     "current_status": "scrapped",
     "location": "Shop 2",
     "next_overhaul_due_fh": 7275,
-    "next_overhaul_due_fc": 5810
+    "next_overhaul_due_fc": 5810,
+    "purchase_price": 42763,
+    "repair_cost_estimate": 9814,
+    "overhaul_cost": 26956,
+    "replacement_cost": 57514,
+    "market_value": 16761,
+    "scrap_value": 3303
   },
   {
     "id": 189,
@@ -3588,7 +4716,13 @@
     "current_status": "repair",
     "location": "Hangar B",
     "next_overhaul_due_fh": 23852,
-    "next_overhaul_due_fc": 790
+    "next_overhaul_due_fc": 790,
+    "purchase_price": 1183934,
+    "repair_cost_estimate": 370231,
+    "overhaul_cost": 632563,
+    "replacement_cost": 1479250,
+    "market_value": 490528,
+    "scrap_value": 83133
   },
   {
     "id": 190,
@@ -3607,7 +4741,13 @@
     "current_status": "scrapped",
     "location": "Hangar B",
     "next_overhaul_due_fh": 8089,
-    "next_overhaul_due_fc": 9994
+    "next_overhaul_due_fc": 9994,
+    "purchase_price": 1003212,
+    "repair_cost_estimate": 183919,
+    "overhaul_cost": 403932,
+    "replacement_cost": 1249556,
+    "market_value": 430410,
+    "scrap_value": 51762
   },
   {
     "id": 191,
@@ -3626,7 +4766,13 @@
     "current_status": "repair",
     "location": "Shop 2",
     "next_overhaul_due_fh": null,
-    "next_overhaul_due_fc": 4586
+    "next_overhaul_due_fc": 4586,
+    "purchase_price": 1055134,
+    "repair_cost_estimate": 239287,
+    "overhaul_cost": 507446,
+    "replacement_cost": 1361236,
+    "market_value": 413168,
+    "scrap_value": 80054
   },
   {
     "id": 192,
@@ -3645,7 +4791,13 @@
     "current_status": "repair",
     "location": "Hangar A",
     "next_overhaul_due_fh": 7093,
-    "next_overhaul_due_fc": 5577
+    "next_overhaul_due_fc": 5577,
+    "purchase_price": 49575,
+    "repair_cost_estimate": 18587,
+    "overhaul_cost": 33498,
+    "replacement_cost": 55306,
+    "market_value": 18502,
+    "scrap_value": 2052
   },
   {
     "id": 193,
@@ -3664,7 +4816,13 @@
     "current_status": "in_stock",
     "location": "Hangar A",
     "next_overhaul_due_fh": 11546,
-    "next_overhaul_due_fc": 1025
+    "next_overhaul_due_fc": 1025,
+    "purchase_price": 44348,
+    "repair_cost_estimate": 7354,
+    "overhaul_cost": 22776,
+    "replacement_cost": 56694,
+    "market_value": 33016,
+    "scrap_value": 3955
   },
   {
     "id": 194,
@@ -3683,7 +4841,13 @@
     "current_status": "installed",
     "location": "Line CGK",
     "next_overhaul_due_fh": 12615,
-    "next_overhaul_due_fc": 1516
+    "next_overhaul_due_fc": 1516,
+    "purchase_price": 52769,
+    "repair_cost_estimate": 17833,
+    "overhaul_cost": 27654,
+    "replacement_cost": 72808,
+    "market_value": 35486,
+    "scrap_value": 5061
   },
   {
     "id": 195,
@@ -3702,7 +4866,13 @@
     "current_status": "scrapped",
     "location": "Shop 1",
     "next_overhaul_due_fh": 12560,
-    "next_overhaul_due_fc": null
+    "next_overhaul_due_fc": null,
+    "purchase_price": 7469798,
+    "repair_cost_estimate": 2375556,
+    "overhaul_cost": 4410122,
+    "replacement_cost": 8728158,
+    "market_value": 5862479,
+    "scrap_value": 517970
   },
   {
     "id": 196,
@@ -3721,7 +4891,13 @@
     "current_status": "scrapped",
     "location": "Shop 1",
     "next_overhaul_due_fh": 10877,
-    "next_overhaul_due_fc": 2149
+    "next_overhaul_due_fc": 2149,
+    "purchase_price": 496187,
+    "repair_cost_estimate": 119244,
+    "overhaul_cost": 309394,
+    "replacement_cost": 560986,
+    "market_value": 150149,
+    "scrap_value": 45350
   },
   {
     "id": 197,
@@ -3740,7 +4916,13 @@
     "current_status": "in_stock",
     "location": "Hangar B",
     "next_overhaul_due_fh": 2532,
-    "next_overhaul_due_fc": 2597
+    "next_overhaul_due_fc": 2597,
+    "purchase_price": 41991,
+    "repair_cost_estimate": 10681,
+    "overhaul_cost": 21205,
+    "replacement_cost": 52028,
+    "market_value": 30201,
+    "scrap_value": 1471
   },
   {
     "id": 198,
@@ -3759,7 +4941,13 @@
     "current_status": "overhaul",
     "location": "Line DPS",
     "next_overhaul_due_fh": 14915,
-    "next_overhaul_due_fc": 2552
+    "next_overhaul_due_fc": 2552,
+    "purchase_price": 46533,
+    "repair_cost_estimate": 13806,
+    "overhaul_cost": 29589,
+    "replacement_cost": 60544,
+    "market_value": 14220,
+    "scrap_value": 1844
   },
   {
     "id": 199,
@@ -3778,7 +4966,13 @@
     "current_status": "repair",
     "location": "Shop 2",
     "next_overhaul_due_fh": null,
-    "next_overhaul_due_fc": 648
+    "next_overhaul_due_fc": 648,
+    "purchase_price": 46788,
+    "repair_cost_estimate": 16173,
+    "overhaul_cost": 23703,
+    "replacement_cost": 58814,
+    "market_value": 14324,
+    "scrap_value": 4635
   },
   {
     "id": 200,
@@ -3797,6 +4991,12 @@
     "current_status": "in_stock",
     "location": "Line DPS",
     "next_overhaul_due_fh": 10988,
-    "next_overhaul_due_fc": 2738
+    "next_overhaul_due_fc": 2738,
+    "purchase_price": 579320,
+    "repair_cost_estimate": 174945,
+    "overhaul_cost": 306975,
+    "replacement_cost": 711740,
+    "market_value": 317470,
+    "scrap_value": 50663
   }
 ]

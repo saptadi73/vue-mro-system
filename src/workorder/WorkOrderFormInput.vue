@@ -309,7 +309,33 @@
               <p class="text-xs text-gray-500 mt-1">Enter part IDs separated by commas</p>
               
               <!-- Parts Preview -->
-              <div v-if="formData.required_parts.length > 0" class="mt-4 flex flex-wrap gap-2">
+              <div v-if="partsList.length > 0" class="mt-4 overflow-x-auto border border-purple-100 rounded-lg">
+                <table class="min-w-full divide-y divide-gray-200">
+                  <thead class="bg-purple-50">
+                    <tr>
+                      <th class="px-3 py-2 text-left text-xs font-semibold text-gray-700">Part Number</th>
+                      <th class="px-3 py-2 text-left text-xs font-semibold text-gray-700">Product Code</th>
+                      <th class="px-3 py-2 text-left text-xs font-semibold text-gray-700">Type</th>
+                      <th class="px-3 py-2 text-left text-xs font-semibold text-gray-700">Manufacturer</th>
+                      <th class="px-3 py-2 text-center text-xs font-semibold text-gray-700">Qty</th>
+                      <th class="px-3 py-2 text-right text-xs font-semibold text-gray-700">Unit Price</th>
+                      <th class="px-3 py-2 text-right text-xs font-semibold text-gray-700">Subtotal</th>
+                    </tr>
+                  </thead>
+                  <tbody class="bg-white divide-y divide-gray-100">
+                    <tr v-for="(part, index) in partsList" :key="part.id || index" class="hover:bg-purple-50/60">
+                      <td class="px-3 py-2 text-sm font-medium text-gray-900">{{ part.partNumber }}</td>
+                      <td class="px-3 py-2 text-sm text-gray-700">{{ part.productCode }}</td>
+                      <td class="px-3 py-2 text-sm text-gray-700 uppercase">{{ part.componentType }}</td>
+                      <td class="px-3 py-2 text-sm text-gray-700">{{ part.manufacturer }}</td>
+                      <td class="px-3 py-2 text-sm text-center text-gray-900">{{ part.quantity }}</td>
+                      <td class="px-3 py-2 text-sm text-right text-gray-900">${{ part.unitPrice?.toLocaleString() }}</td>
+                      <td class="px-3 py-2 text-sm text-right font-semibold text-purple-700">${{ (part.subtotal ?? (part.unitPrice * part.quantity)).toLocaleString() }}</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <div v-else-if="formData.required_parts.length > 0" class="mt-4 flex flex-wrap gap-2">
                 <span
                   v-for="(partId, index) in formData.required_parts"
                   :key="index"
@@ -390,6 +416,10 @@ const formData = ref({
 });
 
 // Required parts input helper
+// Parts list for integrated component data  
+const partsList = ref([]);
+
+// Required parts input helper
 const requiredPartsInput = ref('');
 
 // Watch required parts input to update formData
@@ -446,7 +476,21 @@ onMounted(() => {
         cost_actual: wo.cost_actual,
         create_date: wo.create_date
       };
-      requiredPartsInput.value = wo.required_parts.join(', ');
+      if (wo.parts_list && wo.parts_list.length > 0) {
+        partsList.value = wo.parts_list.map(part => ({
+          id: Math.random(),
+          componentId: part.component_id,
+          partNumber: part.part_number,
+          productCode: part.product_code,
+          componentType: part.component_type,
+          manufacturer: part.manufacturer,
+          quantity: part.quantity,
+          unitPrice: part.unit_price,
+          subtotal: part.subtotal
+        }));
+        formData.value.required_parts = wo.parts_list.map(p => p.component_id);
+      }
+      requiredPartsInput.value = formData.value.required_parts.join(', ');
     } else {
       alert('Work Order not found');
       router.push('/workorder/list');

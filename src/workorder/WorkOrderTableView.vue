@@ -95,6 +95,20 @@
       <div class="bg-white rounded-xl p-4 shadow-sm border border-gray-100 hover:shadow-md transition-shadow">
         <div class="flex items-center justify-between">
           <div>
+            <p class="text-sm text-gray-600">Invoiced</p>
+            <p class="text-2xl font-bold text-purple-600">{{ invoicedCount }}</p>
+          </div>
+          <div class="w-12 h-12 bg-purple-100 rounded-lg flex items-center justify-center">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-purple-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+            </svg>
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-xl p-4 shadow-sm border border-gray-100 hover:shadow-md transition-shadow">
+        <div class="flex items-center justify-between">
+          <div>
             <p class="text-sm text-gray-600">AOG</p>
             <p class="text-2xl font-bold text-red-600">{{ aogCount }}</p>
           </div>
@@ -149,6 +163,7 @@
             <option value="new">New</option>
             <option value="progress">In Progress</option>
             <option value="completed">Completed</option>
+            <option value="invoiced">Invoiced</option>
             <option value="cancelled">Cancelled</option>
           </select>
         </div>
@@ -196,6 +211,7 @@
               <th class="px-4 py-3 text-left text-sm font-semibold">Assigned To</th>
               <th class="px-4 py-3 text-left text-sm font-semibold">Status</th>
               <th class="px-4 py-3 text-left text-sm font-semibold">Est. Hours</th>
+              <th class="px-4 py-3 text-right text-sm font-semibold">Estimated Cost</th>
               <th class="px-4 py-3 text-center text-sm font-semibold">Actions</th>
             </tr>
           </thead>
@@ -231,6 +247,10 @@
                 </span>
               </td>
               <td class="px-4 py-3 text-sm text-gray-700">{{ wo.estimated_hours }}h</td>
+              <td class="px-4 py-3 text-right">
+                <div class="font-semibold text-gray-900">${{ wo.cost_breakdown.total_estimated.toLocaleString('en-US', { minimumFractionDigits: 0, maximumFractionDigits: 0 }) }}</div>
+                <div class="text-xs text-gray-500">Parts: ${{ wo.cost_breakdown.parts_cost.toLocaleString('en-US', { minimumFractionDigits: 0, maximumFractionDigits: 0 }) }}</div>
+              </td>
               <td class="px-4 py-3">
                 <div class="flex items-center justify-center gap-2">
                   <button
@@ -440,22 +460,34 @@
               </div>
             </div>
 
+            <!-- Detailed Cost Breakdown -->
             <div class="bg-gradient-to-br from-green-50 to-emerald-50 rounded-xl p-6 border border-green-100">
-              <h3 class="text-lg font-bold text-gray-900 mb-4">Cost</h3>
-              <div class="space-y-3">
-                <div class="flex justify-between">
-                  <span class="text-gray-600">Estimated:</span>
-                  <span class="font-semibold text-gray-900">${{ selectedWorkOrder.cost_estimate.toLocaleString() }}</span>
+              <h3 class="text-lg font-bold text-gray-900 mb-4">Cost Breakdown</h3>
+              <div class="space-y-2 text-sm">
+                <!-- Labor Cost -->
+                <div class="flex justify-between pb-2 border-b border-green-100">
+                  <span class="text-gray-600">
+                    Labor ({{ selectedWorkOrder.cost_breakdown.labor_hours }}h @ ${{ selectedWorkOrder.cost_breakdown.labor_rate }}/h):
+                  </span>
+                  <span class="font-semibold text-gray-900">${{ selectedWorkOrder.cost_breakdown.labor_cost.toLocaleString() }}</span>
                 </div>
-                <div class="flex justify-between">
-                  <span class="text-gray-600">Actual:</span>
-                  <span class="font-semibold text-gray-900">{{ selectedWorkOrder.cost_actual ? `$${selectedWorkOrder.cost_actual.toLocaleString()}` : 'TBD' }}</span>
+                
+                <!-- Parts Cost -->
+                <div class="flex justify-between pb-2 border-b border-green-100">
+                  <span class="text-gray-600">Parts Cost:</span>
+                  <span class="font-semibold text-gray-900">${{ selectedWorkOrder.cost_breakdown.parts_cost.toLocaleString('en-US', { minimumFractionDigits: 0, maximumFractionDigits: 0 }) }}</span>
                 </div>
-                <div v-if="selectedWorkOrder.completion_date" class="pt-3 border-t border-green-200">
-                  <div class="flex justify-between">
-                    <span class="text-gray-600">Completion Date:</span>
-                    <span class="font-semibold text-gray-900">{{ formatDate(selectedWorkOrder.completion_date) }}</span>
-                  </div>
+                
+                <!-- Overhead -->
+                <div class="flex justify-between pb-2 border-b border-green-100">
+                  <span class="text-gray-600">Overhead ({{ selectedWorkOrder.cost_breakdown.overhead_percentage }}%):</span>
+                  <span class="font-semibold text-gray-900">${{ Math.round(selectedWorkOrder.cost_breakdown.overhead_cost).toLocaleString() }}</span>
+                </div>
+                
+                <!-- Total Estimated -->
+                <div class="flex justify-between pt-2 bg-white rounded px-2 py-2">
+                  <span class="text-gray-700 font-semibold">Total Estimated:</span>
+                  <span class="font-bold text-emerald-600 text-lg">${{ selectedWorkOrder.cost_breakdown.total_estimated.toLocaleString('en-US', { minimumFractionDigits: 0, maximumFractionDigits: 0 }) }}</span>
                 </div>
               </div>
             </div>
@@ -463,21 +495,77 @@
 
           <!-- Required Parts -->
           <div class="bg-gradient-to-br from-purple-50 to-pink-50 rounded-xl p-6 border border-purple-100">
-            <h3 class="text-lg font-bold text-gray-900 mb-4">Required Parts</h3>
-            <div class="flex flex-wrap gap-2">
-              <span
-                v-for="(partId, index) in selectedWorkOrder.required_parts"
-                :key="index"
-                class="px-3 py-1 bg-purple-100 text-purple-800 rounded-full text-sm font-medium"
-              >
-                Part ID: {{ partId }}
-              </span>
+            <h3 class="text-lg font-bold text-gray-900 mb-4 flex items-center gap-2">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-purple-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 8h14M5 8a2 2 0 110-4h14a2 2 0 110 4M5 8v10a2 2 0 002 2h10a2 2 0 002-2V8m-9-4v4m0 0v4" />
+              </svg>
+              Required Parts & Components
+            </h3>
+            
+            <div v-if="selectedWorkOrder.parts_list && selectedWorkOrder.parts_list.length > 0">
+              <div class="overflow-x-auto">
+                <table class="w-full text-sm">
+                  <thead class="bg-white border-b-2 border-purple-200">
+                    <tr>
+                      <th class="px-3 py-2 text-left text-xs font-semibold text-gray-700">Part Number</th>
+                      <th class="px-3 py-2 text-left text-xs font-semibold text-gray-700">Product Code</th>
+                      <th class="px-3 py-2 text-left text-xs font-semibold text-gray-700">Manufacturer</th>
+                      <th class="px-3 py-2 text-center text-xs font-semibold text-gray-700">Qty</th>
+                      <th class="px-3 py-2 text-right text-xs font-semibold text-gray-700">Unit Price</th>
+                      <th class="px-3 py-2 text-right text-xs font-semibold text-gray-700">Subtotal</th>
+                    </tr>
+                  </thead>
+                  <tbody class="divide-y divide-purple-100">
+                    <tr v-for="(part, idx) in selectedWorkOrder.parts_list" :key="idx" class="hover:bg-white/50 transition-colors">
+                      <td class="px-3 py-2 text-gray-900 font-medium">{{ part.part_number }}</td>
+                      <td class="px-3 py-2 text-gray-700">{{ part.product_code }}</td>
+                      <td class="px-3 py-2 text-gray-700">{{ part.manufacturer }}</td>
+                      <td class="px-3 py-2 text-center font-semibold text-gray-900">{{ part.quantity }}</td>
+                      <td class="px-3 py-2 text-right text-gray-700">${{ part.unit_price.toLocaleString() }}</td>
+                      <td class="px-3 py-2 text-right font-semibold text-purple-700">${{ part.subtotal.toLocaleString() }}</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              
+              <!-- Parts Summary -->
+              <div class="mt-4 pt-4 border-t border-purple-200 flex justify-end">
+                <div class="space-y-2 w-48">
+                  <div class="flex justify-between text-sm">
+                    <span class="text-gray-700">Total Parts Cost:</span>
+                    <span class="font-semibold text-gray-900">${{ selectedWorkOrder.cost_breakdown.parts_cost.toLocaleString('en-US', { minimumFractionDigits: 0, maximumFractionDigits: 0 }) }}</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            
+            <div v-else class="text-center py-6 text-gray-600">
+              <p class="text-sm">No parts specified for this work order</p>
             </div>
           </div>
         </div>
 
         <!-- Modal Footer -->
         <div class="sticky bottom-0 bg-gray-50 px-6 py-4 rounded-b-2xl border-t border-gray-200 flex justify-end gap-3">
+          <button
+            @click="handleMarkAsInvoiced(selectedWorkOrder.id)"
+            :disabled="selectedWorkOrder.status === 'invoiced'"
+            class="px-6 py-2 bg-gradient-to-r from-amber-500 to-orange-600 text-white rounded-lg hover:shadow-lg transition-all flex items-center gap-2 disabled:opacity-60 disabled:cursor-not-allowed"
+          >
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+            </svg>
+            {{ selectedWorkOrder.status === 'invoiced' ? 'Already Invoiced' : 'Mark as Invoiced' }}
+          </button>
+          <button
+            @click="handleViewInvoice(selectedWorkOrder.id)"
+            class="px-6 py-2 bg-gradient-to-r from-green-600 to-emerald-600 text-white rounded-lg hover:shadow-lg transition-all flex items-center gap-2"
+          >
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+            </svg>
+            View Invoice
+          </button>
           <button
             @click="handleCreateReport(selectedWorkOrder.id, selectedWorkOrder.aircraft_id)"
             class="px-6 py-2 bg-gradient-to-r from-cyan-600 to-teal-600 text-white rounded-lg hover:shadow-lg transition-all flex items-center gap-2"
@@ -531,6 +619,7 @@ const totalWorkOrders = computed(() => workOrders.value.length);
 const newCount = computed(() => workOrders.value.filter(wo => wo.status === 'new').length);
 const inProgressCount = computed(() => workOrders.value.filter(wo => wo.status === 'progress').length);
 const completedCount = computed(() => workOrders.value.filter(wo => wo.status === 'completed').length);
+const invoicedCount = computed(() => workOrders.value.filter(wo => wo.status === 'invoiced').length);
 const cancelledCount = computed(() => workOrders.value.filter(wo => wo.status === 'cancelled').length);
 const aogCount = computed(() => workOrders.value.filter(wo => wo.priority === 'AOG').length);
 
@@ -612,6 +701,7 @@ const formatStatus = (status) => {
     new: 'New',
     progress: 'In Progress',
     completed: 'Completed',
+    invoiced: 'Invoiced',
     cancelled: 'Cancelled'
   };
   return statuses[status] || status;
@@ -644,9 +734,33 @@ const getStatusClass = (status) => {
     new: 'bg-blue-100 text-blue-800',
     progress: 'bg-yellow-100 text-yellow-800',
     completed: 'bg-green-100 text-green-800',
+    invoiced: 'bg-purple-100 text-purple-800',
     cancelled: 'bg-gray-100 text-gray-800'
   };
   return classes[status] || 'bg-gray-100 text-gray-800';
+};
+
+const handleMarkAsInvoiced = (workOrderId) => {
+  const index = workOrders.value.findIndex(wo => wo.id === workOrderId);
+  if (index === -1) {
+    alert('Work Order not found');
+    return;
+  }
+
+  const updated = {
+    ...workOrders.value[index],
+    status: 'invoiced',
+    invoice_date: new Date().toISOString()
+  };
+
+  workOrders.value.splice(index, 1, updated);
+
+  if (selectedWorkOrder.value && selectedWorkOrder.value.id === workOrderId) {
+    selectedWorkOrder.value = updated;
+  }
+
+  // Redirect to invoice page
+  handleViewInvoice(workOrderId);
 };
 
 const formatDate = (dateString) => {
@@ -709,6 +823,11 @@ const handleCreateReport = (workOrderId, aircraftId) => {
       from: 'workorder'
     }
   });
+};
+
+const handleViewInvoice = (workOrderId) => {
+  closeDetailModal();
+  router.push(`/workorder/${workOrderId}/invoice`);
 };
 
 const handleDeleteWorkOrder = (workOrderId, woNumber) => {

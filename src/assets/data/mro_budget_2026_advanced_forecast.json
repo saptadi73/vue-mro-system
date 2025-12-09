@@ -1,0 +1,1530 @@
+{
+  "meta": {
+    "company": "AeroMRO Systems",
+    "year": 2025,
+    "generated_on": "2025-12-09"
+  },
+  "cost_centers": [
+    {
+      "code": "1100",
+      "name": "Line Maintenance",
+      "department": "Maintenance"
+    },
+    {
+      "code": "1200",
+      "name": "Base Maintenance",
+      "department": "Maintenance"
+    },
+    {
+      "code": "1300",
+      "name": "Component Shop",
+      "department": "Maintenance"
+    },
+    {
+      "code": "1400",
+      "name": "Engine Shop",
+      "department": "Maintenance"
+    },
+    {
+      "code": "2000",
+      "name": "Engineering & Planning",
+      "department": "Engineering"
+    },
+    {
+      "code": "3000",
+      "name": "Ground Support Equipment",
+      "department": "GSE"
+    },
+    {
+      "code": "4000",
+      "name": "Facility & Buildings",
+      "department": "Facilities"
+    },
+    {
+      "code": "5000",
+      "name": "Safety & QA",
+      "department": "Quality"
+    },
+    {
+      "code": "6000",
+      "name": "IT & Digital Systems",
+      "department": "IT"
+    },
+    {
+      "code": "7000",
+      "name": "Procurement & Logistics",
+      "department": "Supply Chain"
+    },
+    {
+      "code": "8000",
+      "name": "Finance & Administration",
+      "department": "Finance"
+    }
+  ],
+  "budget_allocation": [
+    {
+      "cost_center": "1100",
+      "name": "Line Maintenance",
+      "annual_budget": 7594734,
+      "monthly_breakdown": {
+        "jan": 617860,
+        "feb": 635904,
+        "mar": 620076,
+        "apr": 611706,
+        "may": 611334,
+        "jun": 611730,
+        "jul": 650768,
+        "aug": 628244,
+        "sep": 624258,
+        "oct": 646460,
+        "nov": 635664,
+        "dec": 652906
+      },
+      "category_allocation": {
+        "labour": 3037893,
+        "materials": 1518946,
+        "tools": 759473,
+        "facility": 1139210,
+        "misc": 1139211
+      }
+    },
+    {
+      "cost_center": "1200",
+      "name": "Base Maintenance",
+      "annual_budget": 5061958,
+      "monthly_breakdown": {
+        "jan": 417158,
+        "feb": 405595,
+        "mar": 430772,
+        "apr": 413306,
+        "may": 395463,
+        "jun": 429155,
+        "jul": 420906,
+        "aug": 409221,
+        "sep": 423658,
+        "oct": 406803,
+        "nov": 443201,
+        "dec": 397720
+      },
+      "category_allocation": {
+        "labour": 2024783,
+        "materials": 1012391,
+        "tools": 506195,
+        "facility": 759293,
+        "misc": 759294
+      }
+    },
+    {
+      "cost_center": "1300",
+      "name": "Component Shop",
+      "annual_budget": 2562772,
+      "monthly_breakdown": {
+        "jan": 207589,
+        "feb": 229588,
+        "mar": 204991,
+        "apr": 199392,
+        "may": 187139,
+        "jun": 238313,
+        "jul": 188774,
+        "aug": 231324,
+        "sep": 191377,
+        "oct": 198081,
+        "nov": 192788,
+        "dec": 238634
+      },
+      "category_allocation": {
+        "labour": 1025108,
+        "materials": 512554,
+        "tools": 256277,
+        "facility": 384415,
+        "misc": 384416
+      }
+    },
+    {
+      "cost_center": "1400",
+      "name": "Engine Shop",
+      "annual_budget": 7509430,
+      "monthly_breakdown": {
+        "jan": 623851,
+        "feb": 630087,
+        "mar": 600168,
+        "apr": 625522,
+        "may": 630257,
+        "jun": 626408,
+        "jul": 651867,
+        "aug": 651964,
+        "sep": 629414,
+        "oct": 646887,
+        "nov": 606929,
+        "dec": 631181
+      },
+      "category_allocation": {
+        "labour": 3003772,
+        "materials": 1501886,
+        "tools": 750943,
+        "facility": 1126414,
+        "misc": 1126415
+      }
+    },
+    {
+      "cost_center": "2000",
+      "name": "Engineering & Planning",
+      "annual_budget": 8481199,
+      "monthly_breakdown": {
+        "jan": 684159,
+        "feb": 696466,
+        "mar": 699377,
+        "apr": 680218,
+        "may": 681517,
+        "jun": 698725,
+        "jul": 713973,
+        "aug": 703335,
+        "sep": 718623,
+        "oct": 689964,
+        "nov": 713234,
+        "dec": 705616
+      },
+      "category_allocation": {
+        "labour": 3392479,
+        "materials": 1696239,
+        "tools": 848119,
+        "facility": 1272179,
+        "misc": 1272180
+      }
+    },
+    {
+      "cost_center": "3000",
+      "name": "Ground Support Equipment",
+      "annual_budget": 4977042,
+      "monthly_breakdown": {
+        "jan": 416906,
+        "feb": 444144,
+        "mar": 393260,
+        "apr": 405472,
+        "may": 387804,
+        "jun": 443316,
+        "jul": 434080,
+        "aug": 423184,
+        "sep": 401188,
+        "oct": 401568,
+        "nov": 417866,
+        "dec": 411160
+      },
+      "category_allocation": {
+        "labour": 1990816,
+        "materials": 995408,
+        "tools": 497704,
+        "facility": 746556,
+        "misc": 746557
+      }
+    },
+    {
+      "cost_center": "4000",
+      "name": "Facility & Buildings",
+      "annual_budget": 3798931,
+      "monthly_breakdown": {
+        "jan": 317639,
+        "feb": 330802,
+        "mar": 336107,
+        "apr": 317883,
+        "may": 303831,
+        "jun": 322118,
+        "jul": 287288,
+        "aug": 311620,
+        "sep": 310510,
+        "oct": 335764,
+        "nov": 288952,
+        "dec": 309115
+      },
+      "category_allocation": {
+        "labour": 1519572,
+        "materials": 759786,
+        "tools": 379893,
+        "facility": 569839,
+        "misc": 569840
+      }
+    },
+    {
+      "cost_center": "5000",
+      "name": "Safety & QA",
+      "annual_budget": 4093373,
+      "monthly_breakdown": {
+        "jan": 323489,
+        "feb": 329550,
+        "mar": 331324,
+        "apr": 325619,
+        "may": 357972,
+        "jun": 354231,
+        "jul": 336656,
+        "aug": 368571,
+        "sep": 315041,
+        "oct": 320730,
+        "nov": 351186,
+        "dec": 314580
+      },
+      "category_allocation": {
+        "labour": 1637349,
+        "materials": 818674,
+        "tools": 409337,
+        "facility": 614005,
+        "misc": 614006
+      }
+    },
+    {
+      "cost_center": "6000",
+      "name": "IT & Digital Systems",
+      "annual_budget": 8029740,
+      "monthly_breakdown": {
+        "jan": 656941,
+        "feb": 652826,
+        "mar": 641533,
+        "apr": 694454,
+        "may": 698669,
+        "jun": 666864,
+        "jul": 698234,
+        "aug": 651732,
+        "sep": 643006,
+        "oct": 650129,
+        "nov": 649242,
+        "dec": 653209
+      },
+      "category_allocation": {
+        "labour": 3211896,
+        "materials": 1605948,
+        "tools": 802974,
+        "facility": 1204461,
+        "misc": 1204461
+      }
+    },
+    {
+      "cost_center": "7000",
+      "name": "Procurement & Logistics",
+      "annual_budget": 1861464,
+      "monthly_breakdown": {
+        "jan": 175164,
+        "feb": 135352,
+        "mar": 160169,
+        "apr": 129141,
+        "may": 164735,
+        "jun": 141775,
+        "jul": 152600,
+        "aug": 178830,
+        "sep": 177376,
+        "oct": 167884,
+        "nov": 131376,
+        "dec": 139949
+      },
+      "category_allocation": {
+        "labour": 744585,
+        "materials": 372292,
+        "tools": 186146,
+        "facility": 279219,
+        "misc": 279220
+      }
+    },
+    {
+      "cost_center": "8000",
+      "name": "Finance & Administration",
+      "annual_budget": 11140009,
+      "monthly_breakdown": {
+        "jan": 931874,
+        "feb": 905298,
+        "mar": 913815,
+        "apr": 918376,
+        "may": 905871,
+        "jun": 923926,
+        "jul": 911468,
+        "aug": 955860,
+        "sep": 952676,
+        "oct": 942634,
+        "nov": 945068,
+        "dec": 927917
+      },
+      "category_allocation": {
+        "labour": 4456003,
+        "materials": 2228001,
+        "tools": 1114000,
+        "facility": 1671001,
+        "misc": 1671002
+      }
+    }
+  ],
+  "actual_spending_monthly": [
+    {
+      "cost_center": "1100",
+      "actual": {
+        "jan": 605184,
+        "feb": 638080,
+        "mar": 638623,
+        "apr": 619170,
+        "may": 626181,
+        "jun": 594770,
+        "jul": 670413,
+        "aug": 641566,
+        "sep": 643537,
+        "oct": 653560,
+        "nov": 632863,
+        "dec": 639114
+      }
+    },
+    {
+      "cost_center": "1200",
+      "actual": {
+        "jan": 400932,
+        "feb": 416663,
+        "mar": 429131,
+        "apr": 426249,
+        "may": 381905,
+        "jun": 429773,
+        "jul": 424367,
+        "aug": 395884,
+        "sep": 411554,
+        "oct": 415207,
+        "nov": 432900,
+        "dec": 415458
+      }
+    },
+    {
+      "cost_center": "1300",
+      "actual": {
+        "jan": 202394,
+        "feb": 222522,
+        "mar": 213939,
+        "apr": 211040,
+        "may": 188912,
+        "jun": 250623,
+        "jul": 169485,
+        "aug": 242703,
+        "sep": 187532,
+        "oct": 202750,
+        "nov": 194239,
+        "dec": 220924
+      }
+    },
+    {
+      "cost_center": "1400",
+      "actual": {
+        "jan": 626169,
+        "feb": 644300,
+        "mar": 599531,
+        "apr": 636269,
+        "may": 629830,
+        "jun": 623373,
+        "jul": 637495,
+        "aug": 653028,
+        "sep": 609461,
+        "oct": 634854,
+        "nov": 600135,
+        "dec": 647670
+      }
+    },
+    {
+      "cost_center": "2000",
+      "actual": {
+        "jan": 665565,
+        "feb": 701663,
+        "mar": 690505,
+        "apr": 690883,
+        "may": 698819,
+        "jun": 697433,
+        "jul": 717675,
+        "aug": 683792,
+        "sep": 735208,
+        "oct": 704313,
+        "nov": 723193,
+        "dec": 701043
+      }
+    },
+    {
+      "cost_center": "3000",
+      "actual": {
+        "jan": 419932,
+        "feb": 463084,
+        "mar": 389102,
+        "apr": 424617,
+        "may": 385095,
+        "jun": 425347,
+        "jul": 430963,
+        "aug": 425897,
+        "sep": 399492,
+        "oct": 400079,
+        "nov": 416360,
+        "dec": 404169
+      }
+    },
+    {
+      "cost_center": "4000",
+      "actual": {
+        "jan": 312090,
+        "feb": 319625,
+        "mar": 340698,
+        "apr": 329250,
+        "may": 308897,
+        "jun": 331995,
+        "jul": 282044,
+        "aug": 301507,
+        "sep": 316901,
+        "oct": 339503,
+        "nov": 269798,
+        "dec": 314749
+      }
+    },
+    {
+      "cost_center": "5000",
+      "actual": {
+        "jan": 335000,
+        "feb": 330277,
+        "mar": 327575,
+        "apr": 311686,
+        "may": 359553,
+        "jun": 340531,
+        "jul": 352601,
+        "aug": 388314,
+        "sep": 304685,
+        "oct": 315582,
+        "nov": 352184,
+        "dec": 305621
+      }
+    },
+    {
+      "cost_center": "6000",
+      "actual": {
+        "jan": 673505,
+        "feb": 639092,
+        "mar": 635031,
+        "apr": 691303,
+        "may": 688391,
+        "jun": 657583,
+        "jul": 699042,
+        "aug": 647675,
+        "sep": 638545,
+        "oct": 640593,
+        "nov": 662360,
+        "dec": 663690
+      }
+    },
+    {
+      "cost_center": "7000",
+      "actual": {
+        "jan": 177244,
+        "feb": 125556,
+        "mar": 166119,
+        "apr": 127855,
+        "may": 180324,
+        "jun": 138625,
+        "jul": 150246,
+        "aug": 174207,
+        "sep": 194104,
+        "oct": 148691,
+        "nov": 124700,
+        "dec": 121564
+      }
+    },
+    {
+      "cost_center": "8000",
+      "actual": {
+        "jan": 934909,
+        "feb": 925064,
+        "mar": 922324,
+        "apr": 925339,
+        "may": 913333,
+        "jun": 912864,
+        "jul": 901916,
+        "aug": 972101,
+        "sep": 950960,
+        "oct": 951357,
+        "nov": 947782,
+        "dec": 913173
+      }
+    }
+  ],
+  "variance_summary": [
+    {
+      "cost_center": "1100",
+      "budget": 7546910,
+      "actual": 7603061,
+      "variance": -56151,
+      "variance_pct": -0.74
+    },
+    {
+      "cost_center": "1200",
+      "budget": 4992958,
+      "actual": 4980023,
+      "variance": 12935,
+      "variance_pct": 0.26
+    },
+    {
+      "cost_center": "1300",
+      "budget": 2507990,
+      "actual": 2507063,
+      "variance": 927,
+      "variance_pct": 0.04
+    },
+    {
+      "cost_center": "1400",
+      "budget": 7554535,
+      "actual": 7542115,
+      "variance": 12420,
+      "variance_pct": 0.16
+    },
+    {
+      "cost_center": "2000",
+      "budget": 8385207,
+      "actual": 8410092,
+      "variance": -24885,
+      "variance_pct": -0.3
+    },
+    {
+      "cost_center": "3000",
+      "budget": 4979948,
+      "actual": 4984137,
+      "variance": -4189,
+      "variance_pct": -0.08
+    },
+    {
+      "cost_center": "4000",
+      "budget": 3771629,
+      "actual": 3767057,
+      "variance": 4572,
+      "variance_pct": 0.12
+    },
+    {
+      "cost_center": "5000",
+      "budget": 4028949,
+      "actual": 4023609,
+      "variance": 5340,
+      "variance_pct": 0.13
+    },
+    {
+      "cost_center": "6000",
+      "budget": 7956839,
+      "actual": 7936810,
+      "variance": 20029,
+      "variance_pct": 0.25
+    },
+    {
+      "cost_center": "7000",
+      "budget": 1854351,
+      "actual": 1829235,
+      "variance": 25116,
+      "variance_pct": 1.35
+    },
+    {
+      "cost_center": "8000",
+      "budget": 11134783,
+      "actual": 11171122,
+      "variance": -36339,
+      "variance_pct": -0.33
+    }
+  ],
+  "forecast_2026": [
+    {
+      "cost_center": "1100",
+      "monthly_forecast_2026": {
+        "jan": 621691,
+        "feb": 691114,
+        "mar": 692291,
+        "apr": 650758,
+        "may": 665579,
+        "jun": 600479,
+        "jul": 762930,
+        "aug": 698686,
+        "sep": 702986,
+        "oct": 725054,
+        "nov": 679859,
+        "dec": 693356
+      },
+      "total_2025_actual": 7603061,
+      "total_2026_forecast": 8184783,
+      "avg_monthly_growth_rate": 0.0061
+    },
+    {
+      "cost_center": "1200",
+      "monthly_forecast_2026": {
+        "jan": 411155,
+        "feb": 444052,
+        "mar": 471025,
+        "apr": 464719,
+        "may": 373056,
+        "jun": 472435,
+        "jul": 460625,
+        "aug": 400867,
+        "sep": 433229,
+        "oct": 440954,
+        "nov": 479335,
+        "dec": 441487
+      },
+      "total_2025_actual": 4980023,
+      "total_2026_forecast": 5292939,
+      "avg_monthly_growth_rate": 0.005
+    },
+    {
+      "cost_center": "1300",
+      "monthly_forecast_2026": {
+        "jan": 278554,
+        "feb": 336713,
+        "mar": 311239,
+        "apr": 302861,
+        "may": 242679,
+        "jun": 427125,
+        "jul": 195333,
+        "aug": 400557,
+        "sep": 239147,
+        "oct": 279534,
+        "nov": 256559,
+        "dec": 331894
+      },
+      "total_2025_actual": 2507063,
+      "total_2026_forecast": 3602195,
+      "avg_monthly_growth_rate": 0.0297
+    },
+    {
+      "cost_center": "1400",
+      "monthly_forecast_2026": {
+        "jan": 656489,
+        "feb": 695057,
+        "mar": 601821,
+        "apr": 677838,
+        "may": 664188,
+        "jun": 650639,
+        "jul": 680453,
+        "aug": 714016,
+        "sep": 621922,
+        "oct": 674826,
+        "nov": 603035,
+        "dec": 702347
+      },
+      "total_2025_actual": 7542115,
+      "total_2026_forecast": 7942631,
+      "avg_monthly_growth_rate": 0.0043
+    },
+    {
+      "cost_center": "2000",
+      "monthly_forecast_2026": {
+        "jan": 674367,
+        "feb": 749502,
+        "mar": 725854,
+        "apr": 726649,
+        "may": 743438,
+        "jun": 740492,
+        "jul": 784099,
+        "aug": 711809,
+        "sep": 822879,
+        "oct": 755174,
+        "nov": 796203,
+        "dec": 748178
+      },
+      "total_2025_actual": 8410092,
+      "total_2026_forecast": 8978644,
+      "avg_monthly_growth_rate": 0.0054
+    },
+    {
+      "cost_center": "3000",
+      "monthly_forecast_2026": {
+        "jan": 423670,
+        "feb": 515216,
+        "mar": 363745,
+        "apr": 433177,
+        "may": 356292,
+        "jun": 434667,
+        "jul": 446221,
+        "aug": 435792,
+        "sep": 383430,
+        "oct": 384558,
+        "nov": 416493,
+        "dec": 392461
+      },
+      "total_2025_actual": 4984137,
+      "total_2026_forecast": 4985722,
+      "avg_monthly_growth_rate": -0.0002
+    },
+    {
+      "cost_center": "4000",
+      "monthly_forecast_2026": {
+        "jan": 335411,
+        "feb": 351803,
+        "mar": 399721,
+        "apr": 373310,
+        "may": 328583,
+        "jun": 379560,
+        "jul": 273937,
+        "aug": 313049,
+        "sep": 345832,
+        "oct": 396922,
+        "nov": 250666,
+        "dec": 341151
+      },
+      "total_2025_actual": 3767057,
+      "total_2026_forecast": 4089945,
+      "avg_monthly_growth_rate": 0.0065
+    },
+    {
+      "cost_center": "5000",
+      "monthly_forecast_2026": {
+        "jan": 324187,
+        "feb": 315110,
+        "mar": 309975,
+        "apr": 280634,
+        "may": 373449,
+        "jun": 334980,
+        "jul": 359148,
+        "aug": 435584,
+        "sep": 268169,
+        "oct": 287694,
+        "nov": 358299,
+        "dec": 269819
+      },
+      "total_2025_actual": 4023609,
+      "total_2026_forecast": 3917048,
+      "avg_monthly_growth_rate": -0.0027
+    },
+    {
+      "cost_center": "6000",
+      "monthly_forecast_2026": {
+        "jan": 683486,
+        "feb": 615424,
+        "mar": 607628,
+        "apr": 720087,
+        "may": 714033,
+        "jun": 651552,
+        "jul": 736299,
+        "aug": 632066,
+        "sep": 614371,
+        "oct": 618319,
+        "nov": 661053,
+        "dec": 663710
+      },
+      "total_2025_actual": 7936810,
+      "total_2026_forecast": 7918028,
+      "avg_monthly_growth_rate": -0.0003
+    },
+    {
+      "cost_center": "7000",
+      "monthly_forecast_2026": {
+        "jan": 188247,
+        "feb": 94463,
+        "mar": 165357,
+        "apr": 97954,
+        "may": 194846,
+        "jun": 115151,
+        "jul": 135267,
+        "aug": 181851,
+        "sep": 225763,
+        "oct": 132481,
+        "nov": 93179,
+        "dec": 88551
+      },
+      "total_2025_actual": 1829235,
+      "total_2026_forecast": 1713110,
+      "avg_monthly_growth_rate": -0.0075
+    },
+    {
+      "cost_center": "8000",
+      "monthly_forecast_2026": {
+        "jan": 919138,
+        "feb": 899882,
+        "mar": 894559,
+        "apr": 900417,
+        "may": 877203,
+        "jun": 876303,
+        "jul": 855410,
+        "aug": 993722,
+        "sep": 950969,
+        "oct": 951763,
+        "nov": 944624,
+        "dec": 876896
+      },
+      "total_2025_actual": 11171122,
+      "total_2026_forecast": 10940886,
+      "avg_monthly_growth_rate": -0.0018
+    }
+  ],
+  "advanced_forecasting": {
+    "model": "Moving Average + Trend + Seasonal Factors",
+    "generated_on": "2025-12-09",
+    "forecasts": [
+      {
+        "cost_center": "1100",
+        "forecast_2026": {
+          "best_case": {
+            "jan": 680238,
+            "feb": 716539,
+            "mar": 729257,
+            "apr": 739810,
+            "may": 730827,
+            "jun": 698195,
+            "jul": 736399,
+            "aug": 748068,
+            "sep": 785661,
+            "oct": 772566,
+            "nov": 765846,
+            "dec": 762442
+          },
+          "likely_case": {
+            "jan": 630766,
+            "feb": 664427,
+            "mar": 676220,
+            "apr": 686005,
+            "may": 677676,
+            "jun": 647417,
+            "jul": 682843,
+            "aug": 693663,
+            "sep": 728522,
+            "oct": 716379,
+            "nov": 710148,
+            "dec": 706992
+          },
+          "worst_case": {
+            "jan": 556558,
+            "feb": 586259,
+            "mar": 596665,
+            "apr": 605299,
+            "may": 597949,
+            "jun": 571250,
+            "jul": 602509,
+            "aug": 612056,
+            "sep": 642814,
+            "oct": 632099,
+            "nov": 626601,
+            "dec": 623816
+          }
+        },
+        "trend_per_month": 3332.88,
+        "seasonal_index": {
+          "jan": 0.958,
+          "feb": 0.985,
+          "mar": 0.994,
+          "apr": 1.001,
+          "may": 0.995,
+          "jun": 0.971,
+          "jul": 0.999,
+          "aug": 1.007,
+          "sep": 1.032,
+          "oct": 1.023,
+          "nov": 1.019,
+          "dec": 1.017
+        }
+      },
+      {
+        "cost_center": "1200",
+        "forecast_2026": {
+          "best_case": {
+            "jan": 451161,
+            "feb": 468565,
+            "mar": 483827,
+            "apr": 503170,
+            "may": 476710,
+            "jun": 477192,
+            "jul": 475779,
+            "aug": 486325,
+            "sep": 472604,
+            "oct": 465779,
+            "nov": 493662,
+            "dec": 496650
+          },
+          "likely_case": {
+            "jan": 418349,
+            "feb": 434488,
+            "mar": 448639,
+            "apr": 466576,
+            "may": 442040,
+            "jun": 442488,
+            "jul": 441177,
+            "aug": 450956,
+            "sep": 438232,
+            "oct": 431904,
+            "nov": 457759,
+            "dec": 460530
+          },
+          "worst_case": {
+            "jan": 369132,
+            "feb": 383371,
+            "mar": 395858,
+            "apr": 411684,
+            "may": 390036,
+            "jun": 390430,
+            "jul": 389274,
+            "aug": 397902,
+            "sep": 386676,
+            "oct": 381092,
+            "nov": 403905,
+            "dec": 406350
+          }
+        },
+        "trend_per_month": 1841.48,
+        "seasonal_index": {
+          "jan": 0.97,
+          "feb": 0.989,
+          "mar": 1.005,
+          "apr": 1.025,
+          "may": 0.997,
+          "jun": 0.998,
+          "jul": 0.996,
+          "aug": 1.008,
+          "sep": 0.993,
+          "oct": 0.986,
+          "nov": 1.015,
+          "dec": 1.019
+        }
+      },
+      {
+        "cost_center": "1300",
+        "forecast_2026": {
+          "best_case": {
+            "jan": 220387,
+            "feb": 242632,
+            "mar": 243750,
+            "apr": 250332,
+            "may": 225238,
+            "jun": 252694,
+            "jul": 221711,
+            "aug": 262203,
+            "sep": 215054,
+            "oct": 239332,
+            "nov": 204393,
+            "dec": 228171
+          },
+          "likely_case": {
+            "jan": 204359,
+            "feb": 224986,
+            "mar": 226023,
+            "apr": 232126,
+            "may": 208857,
+            "jun": 234316,
+            "jul": 205586,
+            "aug": 243134,
+            "sep": 199414,
+            "oct": 221926,
+            "nov": 189528,
+            "dec": 211577
+          },
+          "worst_case": {
+            "jan": 180316,
+            "feb": 198517,
+            "mar": 199432,
+            "apr": 204817,
+            "may": 184285,
+            "jun": 206749,
+            "jul": 181399,
+            "aug": 214530,
+            "sep": 175953,
+            "oct": 195817,
+            "nov": 167231,
+            "dec": 186685
+          }
+        },
+        "trend_per_month": 325.18,
+        "seasonal_index": {
+          "jan": 0.971,
+          "feb": 1.019,
+          "mar": 1.022,
+          "apr": 1.036,
+          "may": 0.982,
+          "jun": 1.041,
+          "jul": 0.974,
+          "aug": 1.06,
+          "sep": 0.959,
+          "oct": 1.012,
+          "nov": 0.935,
+          "dec": 0.988
+        }
+      },
+      {
+        "cost_center": "1400",
+        "forecast_2026": {
+          "best_case": {
+            "jan": 688115,
+            "feb": 708160,
+            "mar": 681904,
+            "apr": 689281,
+            "may": 678725,
+            "jun": 696162,
+            "jul": 697065,
+            "aug": 714254,
+            "sep": 703921,
+            "oct": 701967,
+            "nov": 663420,
+            "dec": 691157
+          },
+          "likely_case": {
+            "jan": 638071,
+            "feb": 656657,
+            "mar": 632311,
+            "apr": 639152,
+            "may": 629363,
+            "jun": 645532,
+            "jul": 646369,
+            "aug": 662309,
+            "sep": 652726,
+            "oct": 650915,
+            "nov": 615171,
+            "dec": 640891
+          },
+          "worst_case": {
+            "jan": 563003,
+            "feb": 579403,
+            "mar": 557922,
+            "apr": 563957,
+            "may": 555320,
+            "jun": 569587,
+            "jul": 570326,
+            "aug": 584390,
+            "sep": 575935,
+            "oct": 574337,
+            "nov": 542798,
+            "dec": 565492
+          }
+        },
+        "trend_per_month": 125.82,
+        "seasonal_index": {
+          "jan": 0.997,
+          "feb": 1.011,
+          "mar": 0.992,
+          "apr": 0.997,
+          "may": 0.99,
+          "jun": 1.002,
+          "jul": 1.003,
+          "aug": 1.015,
+          "sep": 1.008,
+          "oct": 1.007,
+          "nov": 0.979,
+          "dec": 0.999
+        }
+      },
+      {
+        "cost_center": "2000",
+        "forecast_2026": {
+          "best_case": {
+            "jan": 748637,
+            "feb": 788390,
+            "mar": 793523,
+            "apr": 812524,
+            "may": 810378,
+            "jun": 815610,
+            "jul": 836000,
+            "aug": 824533,
+            "sep": 853510,
+            "oct": 843203,
+            "nov": 873776,
+            "dec": 847235
+          },
+          "likely_case": {
+            "jan": 694191,
+            "feb": 731053,
+            "mar": 735812,
+            "apr": 753431,
+            "may": 751442,
+            "jun": 756293,
+            "jul": 775200,
+            "aug": 764567,
+            "sep": 791437,
+            "oct": 781879,
+            "nov": 810229,
+            "dec": 785618
+          },
+          "worst_case": {
+            "jan": 612521,
+            "feb": 645046,
+            "mar": 649246,
+            "apr": 664792,
+            "may": 663037,
+            "jun": 667317,
+            "jul": 684000,
+            "aug": 674618,
+            "sep": 698327,
+            "oct": 689893,
+            "nov": 714908,
+            "dec": 693192
+          }
+        },
+        "trend_per_month": 3995.58,
+        "seasonal_index": {
+          "jan": 0.954,
+          "feb": 0.98,
+          "mar": 0.983,
+          "apr": 0.995,
+          "may": 0.994,
+          "jun": 0.997,
+          "jul": 1.01,
+          "aug": 1.003,
+          "sep": 1.021,
+          "oct": 1.014,
+          "nov": 1.033,
+          "dec": 1.017
+        }
+      },
+      {
+        "cost_center": "3000",
+        "forecast_2026": {
+          "best_case": {
+            "jan": 449474,
+            "feb": 497702,
+            "mar": 458466,
+            "apr": 461908,
+            "may": 406286,
+            "jun": 431692,
+            "jul": 436220,
+            "aug": 465894,
+            "sep": 446977,
+            "oct": 424894,
+            "nov": 418188,
+            "dec": 421470
+          },
+          "likely_case": {
+            "jan": 416785,
+            "feb": 461505,
+            "mar": 425123,
+            "apr": 428315,
+            "may": 376737,
+            "jun": 400296,
+            "jul": 404495,
+            "aug": 432011,
+            "sep": 414470,
+            "oct": 393993,
+            "nov": 387774,
+            "dec": 390818
+          },
+          "worst_case": {
+            "jan": 367752,
+            "feb": 407210,
+            "mar": 375108,
+            "apr": 377925,
+            "may": 332415,
+            "jun": 353203,
+            "jul": 356907,
+            "aug": 381186,
+            "sep": 365709,
+            "oct": 347641,
+            "nov": 342154,
+            "dec": 344839
+          }
+        },
+        "trend_per_month": -1187.52,
+        "seasonal_index": {
+          "jan": 1.007,
+          "feb": 1.059,
+          "mar": 1.017,
+          "apr": 1.021,
+          "may": 0.958,
+          "jun": 0.987,
+          "jul": 0.993,
+          "aug": 1.025,
+          "sep": 1.004,
+          "oct": 0.98,
+          "nov": 0.972,
+          "dec": 0.976
+        }
+      },
+      {
+        "cost_center": "4000",
+        "forecast_2026": {
+          "best_case": {
+            "jan": 335228,
+            "feb": 343429,
+            "mar": 361803,
+            "apr": 374775,
+            "may": 366639,
+            "jun": 360103,
+            "jul": 325679,
+            "aug": 320447,
+            "sep": 309891,
+            "oct": 351018,
+            "nov": 328005,
+            "dec": 326472
+          },
+          "likely_case": {
+            "jan": 310847,
+            "feb": 318453,
+            "mar": 335490,
+            "apr": 347519,
+            "may": 339974,
+            "jun": 333914,
+            "jul": 301994,
+            "aug": 297142,
+            "sep": 287354,
+            "oct": 325490,
+            "nov": 304150,
+            "dec": 302728
+          },
+          "worst_case": {
+            "jan": 274277,
+            "feb": 280988,
+            "mar": 296021,
+            "apr": 306634,
+            "may": 299977,
+            "jun": 294630,
+            "jul": 266465,
+            "aug": 262184,
+            "sep": 253547,
+            "oct": 287197,
+            "nov": 268368,
+            "dec": 267113
+          }
+        },
+        "trend_per_month": -370.3,
+        "seasonal_index": {
+          "jan": 0.991,
+          "feb": 1.003,
+          "mar": 1.029,
+          "apr": 1.047,
+          "may": 1.036,
+          "jun": 1.026,
+          "jul": 0.976,
+          "aug": 0.969,
+          "sep": 0.953,
+          "oct": 1.013,
+          "nov": 0.98,
+          "dec": 0.978
+        }
+      },
+      {
+        "cost_center": "5000",
+        "forecast_2026": {
+          "best_case": {
+            "jan": 354384,
+            "feb": 349317,
+            "mar": 345718,
+            "apr": 329387,
+            "may": 349958,
+            "jun": 359260,
+            "jul": 389437,
+            "aug": 411378,
+            "sep": 384124,
+            "oct": 356959,
+            "nov": 331406,
+            "dec": 332056
+          },
+          "likely_case": {
+            "jan": 328610,
+            "feb": 323912,
+            "mar": 320575,
+            "apr": 305432,
+            "may": 324506,
+            "jun": 333132,
+            "jul": 361114,
+            "aug": 381460,
+            "sep": 356188,
+            "oct": 330998,
+            "nov": 307304,
+            "dec": 307906
+          },
+          "worst_case": {
+            "jan": 289950,
+            "feb": 285805,
+            "mar": 282860,
+            "apr": 269498,
+            "may": 286329,
+            "jun": 293940,
+            "jul": 318630,
+            "aug": 336582,
+            "sep": 314283,
+            "oct": 292057,
+            "nov": 271150,
+            "dec": 271682
+          }
+        },
+        "trend_per_month": -957.97,
+        "seasonal_index": {
+          "jan": 0.996,
+          "feb": 0.989,
+          "mar": 0.984,
+          "apr": 0.961,
+          "may": 0.99,
+          "jun": 1.003,
+          "jul": 1.043,
+          "aug": 1.072,
+          "sep": 1.036,
+          "oct": 0.999,
+          "nov": 0.964,
+          "dec": 0.965
+        }
+      },
+      {
+        "cost_center": "6000",
+        "forecast_2026": {
+          "best_case": {
+            "jan": 732053,
+            "feb": 694580,
+            "mar": 679428,
+            "apr": 692097,
+            "may": 727801,
+            "jun": 744433,
+            "jul": 750184,
+            "aug": 720176,
+            "sep": 706355,
+            "oct": 664759,
+            "nov": 675091,
+            "dec": 692967
+          },
+          "likely_case": {
+            "jan": 678813,
+            "feb": 644065,
+            "mar": 630015,
+            "apr": 641763,
+            "may": 674870,
+            "jun": 690292,
+            "jul": 695625,
+            "aug": 667799,
+            "sep": 654983,
+            "oct": 616413,
+            "nov": 625993,
+            "dec": 642570
+          },
+          "worst_case": {
+            "jan": 598952,
+            "feb": 568293,
+            "mar": 555895,
+            "apr": 566261,
+            "may": 595473,
+            "jun": 609081,
+            "jul": 613787,
+            "aug": 589235,
+            "sep": 577927,
+            "oct": 543894,
+            "nov": 552347,
+            "dec": 566973
+          }
+        },
+        "trend_per_month": -1632.48,
+        "seasonal_index": {
+          "jan": 1.018,
+          "feb": 0.992,
+          "mar": 0.981,
+          "apr": 0.99,
+          "may": 1.015,
+          "jun": 1.026,
+          "jul": 1.03,
+          "aug": 1.01,
+          "sep": 1.0,
+          "oct": 0.971,
+          "nov": 0.978,
+          "dec": 0.991
+        }
+      },
+      {
+        "cost_center": "7000",
+        "forecast_2026": {
+          "best_case": {
+            "jan": 159081,
+            "feb": 108343,
+            "mar": 117252,
+            "apr": 88697,
+            "may": 120592,
+            "jun": 103994,
+            "jul": 117422,
+            "aug": 113676,
+            "sep": 149796,
+            "oct": 148718,
+            "nov": 116375,
+            "dec": 75910
+          },
+          "likely_case": {
+            "jan": 147511,
+            "feb": 100463,
+            "mar": 108725,
+            "apr": 82246,
+            "may": 111822,
+            "jun": 96431,
+            "jul": 108882,
+            "aug": 105409,
+            "sep": 138901,
+            "oct": 137902,
+            "nov": 107912,
+            "dec": 70389
+          },
+          "worst_case": {
+            "jan": 130157,
+            "feb": 88644,
+            "mar": 95933,
+            "apr": 72570,
+            "may": 98666,
+            "jun": 85086,
+            "jul": 96073,
+            "aug": 93008,
+            "sep": 122560,
+            "oct": 121678,
+            "nov": 95216,
+            "dec": 62108
+          }
+        },
+        "trend_per_month": -4144.76,
+        "seasonal_index": {
+          "jan": 1.134,
+          "feb": 0.969,
+          "mar": 1.0,
+          "apr": 0.895,
+          "may": 1.012,
+          "jun": 0.953,
+          "jul": 1.001,
+          "aug": 0.988,
+          "sep": 1.106,
+          "oct": 1.103,
+          "nov": 0.997,
+          "dec": 0.842
+        }
+      },
+      {
+        "cost_center": "8000",
+        "forecast_2026": {
+          "best_case": {
+            "jan": 1035052,
+            "feb": 1024198,
+            "mar": 1018588,
+            "apr": 1011603,
+            "may": 1003074,
+            "jun": 996222,
+            "jul": 979359,
+            "aug": 1021942,
+            "sep": 1050030,
+            "oct": 1087051,
+            "nov": 1068761,
+            "dec": 1040650
+          },
+          "likely_case": {
+            "jan": 959776,
+            "feb": 949710,
+            "mar": 944509,
+            "apr": 938032,
+            "may": 930123,
+            "jun": 923770,
+            "jul": 908133,
+            "aug": 947619,
+            "sep": 973664,
+            "oct": 1007993,
+            "nov": 991033,
+            "dec": 964966
+          },
+          "worst_case": {
+            "jan": 846861,
+            "feb": 837980,
+            "mar": 833390,
+            "apr": 827675,
+            "may": 820697,
+            "jun": 815091,
+            "jul": 801293,
+            "aug": 836134,
+            "sep": 859116,
+            "oct": 889406,
+            "nov": 874441,
+            "dec": 851441
+          }
+        },
+        "trend_per_month": 229.85,
+        "seasonal_index": {
+          "jan": 1.004,
+          "feb": 0.998,
+          "mar": 0.995,
+          "apr": 0.992,
+          "may": 0.988,
+          "jun": 0.984,
+          "jul": 0.976,
+          "aug": 0.997,
+          "sep": 1.011,
+          "oct": 1.028,
+          "nov": 1.02,
+          "dec": 1.006
+        }
+      }
+    ]
+  }
+}

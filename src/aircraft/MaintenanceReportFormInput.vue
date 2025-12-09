@@ -1,5 +1,5 @@
 <template>
-  <div class="min-h-screen bg-gradient-to-br from-slate-50 via-teal-50 to-cyan-50 p-6">
+  <div class="w-[80vw] min-h-screen bg-gradient-to-br from-slate-50 via-teal-50 to-cyan-50 p-6">
     <div class="max-w-5xl mx-auto">
       <!-- Header -->
       <div class="mb-6">

@@ -419,7 +419,7 @@ const handleAddRequest = () => {
 };
 
 const handleViewRequest = (requestId) => {
-  alert(`View request ${requestId} - Feature coming soon!`);
+  router.push(`/maintenance-request/edit/${requestId}?mode=view`);
 };
 
 const handleEditRequest = (requestId) => {
